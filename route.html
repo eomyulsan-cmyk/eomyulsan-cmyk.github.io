@@ -369,6 +369,7 @@ h1.page-title{margin:0;font-size:clamp(26px,5vw,36px);line-height:1.3;font-weigh
   var norm = function(s){ return String(s == null ? '' : s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
   var KIND_ICON = {albergue: '🛏️', food: '🍽️', church: '⛪', service: '🧺', sight: '🏛️', office: 'ℹ️'};
   var KIND_LABEL = {albergue: '알베르게', food: '식당·바', church: '성당·미사', service: '편의·세탁', sight: '명소', office: '안내소'};
+  var STAGE_NAMES = {1: '피레네~나바라', 2: '라리오하', 3: '부르고스~메세타', 4: '레온~엘비에르소', 5: '갈리시아'};
   var fmtKm = function(n){ return (Math.round(Number(n) * 10) / 10).toString(); };
   var towns = [];
   var activeStage = 'all';
@@ -427,9 +428,28 @@ h1.page-title{margin:0;font-size:clamp(26px,5vw,36px);line-height:1.3;font-weigh
       el.hidden = !visible;
       if (visible) shown += 1;
     });
-    countEl.textContent = towns.length + '개 마을 중 ' + shown + '개 표시 · ' + (query ? '검색어 “' + query + '”' : '전체');
+    var parts = [];
+    if (activeStage !== 'all') parts.push(activeStage + '구간 ' + (STAGE_NAMES[activeStage] || ''));
+    if (query) parts.push('검색어 “' + query + '”');
+    countEl.textContent = towns.length + '개 마을 중 ' + shown + '개 표시 · ' + (parts.length ? parts.join(' · ') : '전체');
     emptyEl.hidden = shown !== 0;
   }
+
+  function openHashTown() {
+    var hash = location.hash;
+    if (!/^#town-\d+$/.test(hash)) return;
+    var el = document.getElementById(hash.slice(1));
+    if (!el) return;
+    if (el.hidden) {
+      if (input) input.value = '';
+      query = '';
+      setStage('all');
+    }
+    var btn = el.querySelector('[data-toggle]');
+    if (btn && btn.getAttribute('aria-expanded') === 'false') btn.click();
+    setTimeout(function(){ el.scrollIntoView({behavior: 'smooth', block: 'start'}); }, 60);
+  }
+  window.addEventListener('hashchange', openHashTown);
 
   function setStage(stage) {
     activeStage = stage;
@@ -480,15 +500,7 @@ h1.page-title{margin:0;font-size:clamp(26px,5vw,36px);line-height:1.3;font-weigh
     var ps = params.get('stage');
     if (ps && ['1','2','3','4','5'].indexOf(ps) !== -1) setStage(ps); else setStage('all');
 
-    var hash = location.hash;
-    if (/^#town-\d+$/.test(hash)) {
-      var el = document.getElementById(hash.slice(1));
-      if (el) {
-        var btn = el.querySelector('[data-toggle]');
-        if (btn && btn.getAttribute('aria-expanded') === 'false') btn.click();
-        setTimeout(function(){ el.scrollIntoView({behavior: 'smooth', block: 'start'}); }, 60);
-      }
-    }
+    if (location.hash) openHashTown();
   }).catch(function(){
     listEl.innerHTML = '<p class="load-err">마을 데이터를 불러오지 못했습니다. <a href="data/camino-stages.json">data/camino-stages.json</a>을 확인하세요.</p>';
     countEl.textContent = '';
