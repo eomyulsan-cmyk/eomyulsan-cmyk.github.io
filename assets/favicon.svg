@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="산티아고를 고발합니다">
+  <rect width="64" height="64" rx="14" fill="#b91c1c"/>
+  <g fill="none" stroke="#fde68a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 52V22"/>
+    <path d="M32 50 23 36"/>
+    <path d="M32 50 41 36"/>
+    <path d="M32 48 16 42"/>
+    <path d="M32 48 48 42"/>
+    <path d="M23 36c0-3.5 1.6-7 3.6-9.5"/>
+    <path d="M41 36c0-3.5-1.6-7-3.6-9.5"/>
+    <path d="M16 42c-.8-3.5.2-6.6 1.8-9.6"/>
+    <path d="M48 42c.8-3.5-.2-6.6-1.8-9.6"/>
+  </g>
+</svg>

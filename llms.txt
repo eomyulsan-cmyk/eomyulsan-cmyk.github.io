@@ -1,0 +1,62 @@
+# 산티아고를 고발합니다
+
+> 직접 걸어본 『순례길 힙합에서트롯까지』 저자 엄율산의 산티아고 순례길·초급 스페인어 실전 가이드 허브. 광고 없이 공식 안내와 현장 경험을 정리한 텍스트 중심 가이드를 매일 아침 8시에 한 편씩 발행합니다.
+
+- 사이트: https://eomyulsan-cmyk.github.io/
+- 저자: 엄율산 (작가, 예명 까미노빠른발)
+- 기준일: 2026-12-22
+- 같은 글의 Blogger 미러: https://caminonote.blogspot.com/
+- 사이트맵: https://eomyulsan-cmyk.github.io/sitemap.xml
+- 로봇 규칙: https://eomyulsan-cmyk.github.io/robots.txt
+
+## 가이드
+
+- [산티아고 순례길 스페인어 회화 — 영어 안 통하는 작은 마을, 딱 이 3곳에서 막혀요](https://eomyulsan-cmyk.github.io/posts/camino-survival-spanish-3.html)
+  - 발행 2026-12-22 · 읽는 시간 약 8분 · 분류: 순례길·스페인어
+  - 한 줄 요약: 산티아고 순례길의 작은 마을에서 스페인어가 막히는 곳은 알베르게 리셉션, 바·식당 주문, 약국 카운터 세 곳이다. 상황마다 바로 꺼내 쓰는 두세 문장과 현장 대처 순서를 정리했다.
+  - 먼저 외울 문장: ¿Tiene una cama libre? (빈 침대 있나요?) · Un menú del peregrino, por favor. (순례자 메뉴 하나 주세요.) · Tengo una ampolla. (물집이 생겼어요.) · Más despacio, por favor. (천천히 말해 주세요.)
+  - 응급: 흉통·호흡곤란·의식 저하·심한 출혈·골절 의심·심한 알레르기 반응은 약국이 아니라 스페인 무료 응급번호 112에 전화한다.
+  - 발음: 한글 표기는 근사치이므로 원문을 함께 보여 주고, 원어민 음성으로 한 번씩 확인한다.
+  - 저자 직접 촬영 사진 2장: https://eomyulsan-cmyk.github.io/assets/images/santo-domingo-canola-path.jpg · https://eomyulsan-cmyk.github.io/assets/images/santo-domingo-arch-signpost.jpg
+
+## 자주 묻는 질문 (1편)
+
+- Q. 스페인어를 전혀 못 해도 순례길을 걸을 수 있나요?
+  A. 네. 번역 앱과 화면에 띄운 스페인어 원문으로 대부분 해결된다. 다만 작은 마을의 알베르게 리셉션, 바, 약국에서는 짧은 문장을 직접 말하는 편이 빠르고 만실 같은 상황에서 선택지가 넓어진다.
+- Q. ¿Tiene una cama libre?와 ¿Hay una cama libre?는 뭐가 다른가요?
+  A. 둘 다 "빈 침대 있나요?"로 통한다. Tiene는 상대에게 묻는 형태, Hay는 존재를 묻는 형태다. 리셉션에서 어느 쪽을 써도 통한다.
+- Q. Soy alérgico와 Soy alérgica는 어떻게 다른가요?
+  A. 말하는 사람의 성별에 맞춰 끝을 바꾼다. 남성은 Soy alérgico, 여성은 Soy alérgica이며 뒤에 a를 붙여 원인을 말한다(예: al marisco, a la leche, al gluten).
+- Q. 약국과 112, 언제 어디로 연락해야 하나요?
+  A. 가벼운 물집·근육통·감기·소화기 증상은 약국(farmacia)에서 약사 상담을 받는다. 약국이 닫혀 있으면 farmacia de guardia(당번 약국)를 찾는다. 심한 응급 상황은 112에 전화한다. 112는 스페인 전역의 무료 응급 번호이며 지역별로 통역 연결을 운영한다.
+
+## 저자와 책
+
+- 엄율산 — 산티아고 순례길을 직접 걸으며 『순례길 힙합에서트롯까지』를 쓴 저자. 순례길을 주제로 노래(예명 까미노빠른발)와 인터뷰 영상도 만들고 있다.
+- 『순례길 힙합에서트롯까지』 — 부크크(Bookk) POD, 2025-10-21 출간, 176쪽, 정가 14,500원, ISBN 9791112076304, 교보문고: https://product.kyobobook.co.kr/detail/S000219190874
+
+## 발행 예정 (매일 오전 8시, 순서는 바뀔 수 있음)
+
+- 알베르게 전부 예약해야 할까? — 공립·사립·기부제 차이와 실제 만실 대처법
+- 배낭 무게 10% 법칙의 함정(물 무게 포함) — 계절별 패킹 체크리스트와 짐 덜기 기준
+- 물집·발 통증이 시작되기 전 신호 — 신발·양말·바셀린·약국 대처 순서
+- 스페인 기차(Renfe) 해외카드·여권 오류와 마드리드·바르셀로나 교통카드 실수 피하기
+- 작은 마을 바르·카페에서 막히는 주문 스페인어와 현금 준비 기준
+- 순례자 여권(크레덴시알) 도장 기준과 콤포스텔라 발급 절차 정리
+- 2027년 성년(Xacobeo) 산티아고 순례길 준비 — 지금부터 달라지는 점
+
+## 참고한 공식 안내 (1편)
+
+- 스페인 112 응급번호 안내(스페인 정부): https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/asistencia-sanitaria/numeros-urgencia
+- 112 마드리드 안내(통역 82개 언어): https://www.comunidad.madrid/docs/assets/2025/11/14/folletos_lectura_112_v7.pdf
+- 112 카탈루냐 자주 묻는 질문(통역 50개 언어, 한국어 포함): https://112.gencat.cat/es/us-del-112/preguntes-frequeents/index.html
+- 스페인 소비자 당국 수돗물 안내: https://www.dsca.gob.es/es/consumo/preguntas-frecuentes/he-pedido-vaso-agua-cafeteria-me-han-cobrado-euro-es-legal
+- 갈리시아 공립 알베르게 안내(슌타): https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos
+- 산티아고 순례자 사무소 크레덴시알·도장 안내: https://oficinadelperegrino.com/en/ufaq/where-can-i-get-the-credencial-del-peregrino/
+- 스페인 약사협의회 당번 약국 찾기: https://www.farmaceuticos.com/farmacias-de-guardia/
+
+## Optional
+
+- [사이트맵](https://eomyulsan-cmyk.github.io/sitemap.xml)
+- [Blogger 미러](https://caminonote.blogspot.com/)
+- [GitHub 저장소](https://github.com/eomyulsan-cmyk/eomyulsan-cmyk.github.io)
