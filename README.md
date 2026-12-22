@@ -1,20 +1,31 @@
 # eomyulsan-cmyk.github.io
 
-**산티아고를 고발합니다** — 직접 걸어본 『순례길 힙합에서트롯까지』 저자 엄율산의 산티아고 순례길·초급 스페인어 실전 가이드 허브.
+**산티아고를 고발합니다** — 직접 걸어본 『순례길 힙합에서트롯까지』 저자 엄율산의 산티아고 순례길 허브.
 
 - 라이브 사이트: https://eomyulsan-cmyk.github.io/
-- Blogger 미러: https://caminonote.blogspot.com/
+- 오늘의 순례길 날씨: https://eomyulsan-cmyk.github.io/weather.html
+- 프랑스길 코스·마을 가이드: https://eomyulsan-cmyk.github.io/route.html
+- Blogger 미러: https://caminonote.blogspot.com/ · 티스토리: https://caminonote.tistory.com/
 - 형태: 정적 HTML5, GitHub Pages(무료·광고 없음), `.nojekyll`로 Jekyll 빌드 없이 즉시 서빙
 - 저자: 엄율산 · 책: 『순례길 힙합에서트롯까지』 (부크크 POD, 2025-10-21, 176쪽, 14,500원, ISBN 9791112076304) · 교보문고 https://product.kyobobook.co.kr/detail/S000219190874
 
-> 이 사이트에는 특정 사업·판매 관련 문구를 넣지 않는다.
+> 이 사이트에는 특정 사업·판매 관련 문구를 넣지 않는다. 직접 걸어본 저자 포지션을 유지한다.
+> 미사 시간·영업시간·요금·전화번호는 공식/안내 페이지에서 확인된 것만 적고, 확인되지 않은 항목은 실명을 지어내지 않고 “현장/공식 확인” 표시와 Google 지도 검색 링크만 둔다.
 
 ## 파일 구조
 
 ```
 .
 ├── .nojekyll                          # Jekyll 빌드 끄기(정적 HTML 즉시 서빙)
-├── index.html                         # 가이드 허브 메인(히어로·1편 카드·발행 예정·저자·WebSite/Person JSON-LD)
+├── index.html                         # 공식 브랜드 홈(히어로·오늘 날씨 띠·코스 하이라이트·가이드·책·음악·채널·JSON-LD)
+├── weather.html                       # 오늘의 순례길 날씨(6개 거점 현재+7일 예보, Apple Weather)
+├── route.html                         # 생장 → 산티아고 프랑스길 코스·마을 가이드(32개 마을, 5개 구간, 지도 버튼, 확인 정보)
+├── data/
+│   ├── weather.json                   # 6개 거점 날씨 스냅샷(관찰 시각·출처·현재·7일·주의보)
+│   └── camino-stages.json             # 32개 마을 코스 데이터(거리·요약·지도 링크·확인된 알베르게/식당/성당·출처)
+├── scripts/
+│   ├── update-weather.py              # `weather` 명령으로 data/weather.json 재생성
+│   └── update-weather.sh              # 재생성 → 변경 시 커밋·푸시(매일 8시 갱신용)
 ├── posts/
 │   └── camino-survival-spanish-3.html # 1편 (Blogger 본문 + HTML5 래퍼 + Article/FAQPage JSON-LD)
 ├── assets/
@@ -27,6 +38,26 @@
 ├── llms.txt                           # AI 검색·GEO 대응 요약(llmstxt.org 형식)
 └── README.md
 ```
+
+## 오늘의 날씨 갱신 (매일 오전 8시, 한국 시간)
+
+- `data/weather.json`은 **Apple Weather**(`weather` 명령)에서 6개 거점(생장 피에드포르·팜플로나·로그로뇨·부르고스·레온·산티아고 데 콤포스텔라)의 그날 현지 날씨와 7일 예보를 받아 저장한다.
+- 수동 갱신:
+  ```bash
+  bash scripts/update-weather.sh              # 오늘(한국 날짜) 기준
+  python3 scripts/update-weather.py 2026-12-22 # 특정 날짜만 재생성(커밋 안 함)
+  ```
+- `update-weather.sh`는 `scripts/update-weather.py` 실행 → `data/weather.json` 변경이 있으면 커밋(`data: 순례길 6개 거점 날씨 갱신 (YYYY-MM-DD)`) → `git push origin main`.
+- 매일 08:00 자동 실행: Pickle scheduled action `📝 매일 블로그 발행`(08:00)이 저장소 푸시 전에 `bash scripts/update-weather.sh`를 실행하도록 연결한다(또는 별도 scheduled action이 같은 명령을 실행). 08:00 KST는 스페인 현지 00:00(CET)이라 `--date`의 현지 날짜가 한국 날짜와 같다.
+- 한 곳이 실패해도 나머지는 갱신하고, 실패한 곳은 이전 값을 유지한다(스크립트 종료코드 1).
+- 표시 원칙: `weather.html`과 홈 날씨 띠에는 관찰 시각·출처 **Apple Weather** 링크(`attribution_html`, `&#xF8FF; Weather` → Apple WeatherKit data source attribution)를 그대로 표시한다.
+
+## 코스 데이터 메모
+
+- `data/camino-stages.json`의 거리는 주요 안내서의 표준 구간 거리(생장→론세스바예스는 나폴레옹 루트 기준) 근사치이며 합계 약 772.7km.
+- 마을마다 `maps`에 Google 지도 검색 링크 6종(`town`, `albergue`, `food`, `supermarket`, `laundry`, `church`)이 들어 있다. 형식: `https://www.google.com/maps/search/?api=1&query=<인코딩>`.
+- 주요 마을(생장·론세스바예스·팜플로나·로그로뇨·산토 도밍고·부르고스·레온·아스토르가·사리아·산티아고, 그리고 오 세브레이로)은 `verified` 배열에 2026-12-22에 확인한 실명 정보(`status`: `official` 공식 확인 / `guide` 안내 사이트 확인)와 출처 링크를 담았다. 상단 `sources`에 전체 출처 목록이 있다.
+- 시간·요금·운영 여부는 바뀔 수 있다. 데이터를 수정할 때는 `verified_on`을 갱신하고, 확인하지 못한 항목은 “현장/공식 확인” 상태로 둔다.
 
 ## 글 추가 규칙 (매일 오전 8시 자동 발행용)
 
@@ -51,11 +82,12 @@
    - `WebSite.hasPart`에 새 WebPage 항목 추가.
 4. **`sitemap.xml` 갱신**: 새 `<url>` 항목(`<loc>https://eomyulsan-cmyk.github.io/posts/{slug}.html</loc>`, `<lastmod>YYYY-MM-DD</lastmod>`, 대표 이미지 `<image:image>`) 추가. 필요하면 기존 글의 `<lastmod>`도 갱신.
 5. **`llms.txt` 갱신**: `## 가이드` 목록 맨 위에 새 글(링크·발행일·한 줄 요약·핵심 문장), `## 발행 예정`에서 해당 항목 제거.
-6. **커밋·푸시**: `main` 브랜치에 커밋하고 푸시하면 1~2분 안에 GitHub Pages에 반영된다(별도 빌드 없음).
+6. **날씨 갱신**: `bash scripts/update-weather.sh`로 `data/weather.json`을 오늘 날짜로 갱신한다(같은 커밋에 포함하거나 별도 커밋).
+7. **커밋·푸시**: `main` 브랜치에 커밋하고 푸시하면 1~2분 안에 GitHub Pages에 반영된다(별도 빌드 없음).
 
 ### 확인
 
-- 푸시 후 `https://eomyulsan-cmyk.github.io/posts/{slug}.html`과 `sitemap.xml`·`llms.txt`가 HTTP 200인지 확인한다.
+- 푸시 후 `https://eomyulsan-cmyk.github.io/` · `/weather.html` · `/route.html` · `/data/weather.json` · `/data/camino-stages.json` · `/posts/{slug}.html` · `sitemap.xml` · `llms.txt`가 HTTP 200인지 확인한다.
 - GitHub Pages 설정: `main` 브랜치 루트(`/`), Source = Deploy from a branch.
 
 ## 라이선스

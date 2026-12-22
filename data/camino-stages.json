@@ -1,0 +1,1455 @@
+{
+  "schema_version": 1,
+  "title": "생장 피에드포르 → 산티아고 데 콤포스텔라 · 프랑스길 핵심 32개 마을",
+  "route": "Camino Francés (프랑스길)",
+  "total_km": 772.7,
+  "town_count": 32,
+  "verified_on": "2026-12-22",
+  "distance_note": "거리는 주요 안내서의 표준 구간 거리(생장→론세스바예스는 나폴레옹 루트 기준)를 소수 첫째 자리로 정리한 근사치입니다. 우회로·숙소 선택에 따라 실제 걸음 수가 달라질 수 있습니다.",
+  "verification_note": "이름·주소·시간·요금은 2026-12-22에 각 항목의 출처(공식 사이트 또는 안내 사이트)에서 확인한 내용입니다. 운영 시간·미사 시간·요금은 계절과 사정에 따라 바뀔 수 있으니 방문 전에 꼭 다시 확인하세요. 확인되지 않은 항목은 실명을 지어내지 않고 Google 지도 검색 버튼만 제공합니다.",
+  "stages": [
+    {
+      "id": 1,
+      "name": "피레네~나바라",
+      "sub": "생장 피에드포르 → 로스 아르코스",
+      "color": "#7c3aed",
+      "town_count": 7,
+      "km": 134.0,
+      "first": "생장 피에드포르",
+      "last": "로스 아르코스"
+    },
+    {
+      "id": 2,
+      "name": "라리오하",
+      "sub": "로그로뇨 → 산 후안 데 오르테가",
+      "color": "#b91c1c",
+      "town_count": 5,
+      "km": 125.2,
+      "first": "로그로뇨",
+      "last": "산 후안 데 오르테가"
+    },
+    {
+      "id": 3,
+      "name": "부르고스~메세타",
+      "sub": "부르고스 → 사아군",
+      "color": "#b45309",
+      "town_count": 6,
+      "km": 147.8,
+      "first": "부르고스",
+      "last": "사아군"
+    },
+    {
+      "id": 4,
+      "name": "레온~엘비에르소",
+      "sub": "레온 → 오 세브레이로",
+      "color": "#0f766e",
+      "town_count": 7,
+      "km": 211.3,
+      "first": "레온",
+      "last": "오 세브레이로"
+    },
+    {
+      "id": 5,
+      "name": "갈리시아",
+      "sub": "트리아카스텔라 → 산티아고",
+      "color": "#1d4ed8",
+      "town_count": 7,
+      "km": 154.4,
+      "first": "트리아카스텔라",
+      "last": "산티아고 데 콤포스텔라"
+    }
+  ],
+  "towns": [
+    {
+      "order": 1,
+      "id": "town-01",
+      "stage": 1,
+      "stage_name": "피레네~나바라",
+      "name_ko": "생장 피에드포르",
+      "name_local": "Saint-Jean-Pied-de-Port",
+      "region": "프랑스 바스크 · 피레네",
+      "province": "Pyrénées-Atlantiques",
+      "distance_from_prev_km": 0.0,
+      "distance_to_santiago_km": 772.7,
+      "summary": "프랑스길 0km 출발점. 피레네를 넘기 전 순례자 사무소에서 크레덴시알과 산악 날씨를 확인합니다.",
+      "practical": [
+        "피레네 횡단 두 갈래: 나폴레옹 루트(약 25km, 고도 1,400m 안팎 상승)와 발카를로스 루트(약 24km, 도로·마을 경유). 겨울·악천후엔 발카를로스 쪽이 안전할 수 있습니다.",
+        "마을 입구 생장 성문(Porte Saint-Jacques)과 rue de la Citadelle 중심가에 식당·바·빵집이 모여 있습니다."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Saint-Jean-Pied-de-Port%2C+France",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=g%C3%AEte+p%C3%A8lerin+Saint-Jean-Pied-de-Port+France",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurant+Saint-Jean-Pied-de-Port+France",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermarch%C3%A9+Saint-Jean-Pied-de-Port+France",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=laverie+Saint-Jean-Pied-de-Port+France",
+        "church": "https://www.google.com/maps/search/?api=1&query=%C3%A9glise+Saint-Jean-Pied-de-Port+France"
+      },
+      "verified": [
+        {
+          "kind": "albergue",
+          "name": "Gîte Beilari",
+          "detail": "17세기 바스크 가옥. 14침대(4개 방), 저녁·아침 포함 1박 약 €45, 예약 가능. 3월 중순~10월 말 운영으로 안내됨 — 겨울엔 휴관 가능 확인.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://www.beilari.info/",
+          "link_label": "공식 사이트",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=G%C3%AEte+Beilari+40+rue+de+la+Citadelle+Saint-Jean-Pied-de-Port"
+        },
+        {
+          "kind": "albergue",
+          "name": "Refuge Municipal (Ospitalia)",
+          "detail": "55 rue de la Citadelle. 시립, 32침대, 아침 포함 1인 약 €12~15, 순례자 전용, 예약 없이 선착순. 연중 운영(일부 일요일·12/25·1/1 휴관 안내).",
+          "status": "guide",
+          "status_ko": "안내 사이트 확인",
+          "checked": "2026-12-22",
+          "link": "https://saintjeantosantiago.com/location/1/",
+          "link_label": "안내 페이지",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Refuge+Municipal+Ospitalia+55+rue+de+la+Citadelle+Saint-Jean-Pied-de-Port"
+        },
+        {
+          "kind": "office",
+          "name": "Accueil Saint Jacques (순례자 사무소)",
+          "detail": "39 rue de la Citadelle. 크레덴시알 발급(약 €2)과 다음 날 피레네 날씨·루트 상담. 7:30~13:00·14:00~20:30 안내(계절 변동).",
+          "status": "guide",
+          "status_ko": "안내 사이트 확인",
+          "checked": "2026-12-22",
+          "link": "https://saintjeantosantiago.com/location/1/",
+          "link_label": "안내 페이지",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Accueil+Saint+Jacques+39+rue+de+la+Citadelle+Saint-Jean-Pied-de-Port"
+        },
+        {
+          "kind": "service",
+          "name": "Carrefour Market",
+          "detail": "68 Place Euskadi. 월~토 08:00~20:00, 일 08:30~12:30. 12/25·1/1 휴무(매장 페이지 기준).",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://www.carrefour.fr/magasin/market-saint-jean-pied-de-port",
+          "link_label": "매장 페이지",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Carrefour+Market+68+Place+Euskadi+Saint-Jean-Pied-de-Port"
+        },
+        {
+          "kind": "church",
+          "name": "Église Notre-Dame-du-Bout-du-Pont (Assomption)",
+          "detail": "미사: 월~금 18:00, 토 19:00, 일 11:00(08:30 바스크어). 순례자 축복: 부활절~11월 1일(투생) 월~토 미사 후 — 겨울 비수기 축복·시간은 현장 확인.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://www.paroisse-saint-jean-pied-de-port.com/eglises/saint-jean-pied-de-port",
+          "link_label": "본당 공식",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%C3%89glise+Notre-Dame-du-Bout-du-Pont+Saint-Jean-Pied-de-Port"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "id": "town-02",
+      "stage": 1,
+      "stage_name": "피레네~나바라",
+      "name_ko": "론세스바예스",
+      "name_local": "Roncesvalles",
+      "region": "나바라",
+      "province": "Navarra",
+      "distance_from_prev_km": 25.3,
+      "distance_to_santiago_km": 747.4,
+      "summary": "피레네를 넘어 만나는 첫 나바라 거점. 레알 코레히아타 성당의 저녁 미사 끝에 순례자 축복이 있습니다.",
+      "practical": [
+        "마을 안에 슈퍼마켓이 없습니다 — 물·간식은 생장에서 미리 준비하고, 저녁은 알베르게·식당의 순례자 메뉴를 이용합니다."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Roncesvalles%2C+Navarra%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Roncesvalles%2C+Navarra%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Roncesvalles%2C+Navarra%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Roncesvalles%2C+Navarra%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Roncesvalles%2C+Navarra%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Roncesvalles%2C+Navarra%2C+Spain"
+      },
+      "verified": [
+        {
+          "kind": "albergue",
+          "name": "Albergue de Peregrinos de la Real Colegiata",
+          "detail": "183침대(겨울에는 34침대로 축소), 1인 €14, 연중 개방. 체크인 14:00~22:00, 크레덴시알 필요, 예약 가능.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://roncesvalles.es/albergue-de-peregrinos-de-roncesvalles/",
+          "link_label": "공식 사이트",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Albergue+de+Peregrinos+de+Roncesvalles+Navarra"
+        },
+        {
+          "kind": "food",
+          "name": "Casa Sabina",
+          "detail": "바·식당·호스탈 — 순례자 메뉴 저녁 제공.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://casasabina.roncesvalles.es/",
+          "link_label": "공식 사이트",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Casa+Sabina+Roncesvalles"
+        },
+        {
+          "kind": "food",
+          "name": "La Posada",
+          "detail": "식당·바 — 순례자 메뉴 저녁 제공. 48침대 숙소 병설.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://laposada.roncesvalles.es/",
+          "link_label": "공식 사이트",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=La+Posada+Roncesvalles"
+        },
+        {
+          "kind": "church",
+          "name": "Real Colegiata de Santa María",
+          "detail": "겨울(11/3~부활절): 월~토 18:00, 일·축일 12:00·18:00. 여름: 월~금 20:00, 토 18:00, 일·축일 12:00·18:00. 매일 저녁 미사 끝에 출신지별 순례자 축복.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://roncesvalles.es/espiritualidad/",
+          "link_label": "공식 사이트",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Real+Colegiata+de+Santa+Mar%C3%ADa+de+Roncesvalles"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "id": "town-03",
+      "stage": 1,
+      "stage_name": "피레네~나바라",
+      "name_ko": "수비리",
+      "name_local": "Zubiri",
+      "region": "나바라",
+      "province": "Navarra",
+      "distance_from_prev_km": 21.5,
+      "distance_to_santiago_km": 725.9,
+      "summary": "아르가 강가의 작은 마을. 피레네에서 내려온 다음 날, 강과 다리 옆에서 쉬어 가기 좋습니다.",
+      "practical": [
+        "숙소·식당 수가 적은 작은 마을 — 성수기엔 이른 도착이 안전합니다."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Zubiri%2C+Navarra%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Zubiri%2C+Navarra%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Zubiri%2C+Navarra%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Zubiri%2C+Navarra%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Zubiri%2C+Navarra%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Zubiri%2C+Navarra%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 4,
+      "id": "town-04",
+      "stage": 1,
+      "stage_name": "피레네~나바라",
+      "name_ko": "팜플로나",
+      "name_local": "Pamplona",
+      "region": "나바라",
+      "province": "Navarra",
+      "distance_from_prev_km": 20.3,
+      "distance_to_santiago_km": 705.6,
+      "summary": "나바라의 수도. 구시가지 핀초 바와 산타 마리아 대성당이 있는 큰 도시 — 보급·휴식을 여기서 챙기기 좋습니다.",
+      "practical": [
+        "구시가지(카스코 비에호)의 에스타페타·산 니콜라스·메르카데레스 거리에 핀초 바가 밀집해 있습니다.",
+        "연말연시(12월 하순~1월 초)에는 시립 알베르게가 휴관하므로 도착 전에 확인하세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Pamplona%2C+Navarra%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Pamplona%2C+Navarra%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Pamplona%2C+Navarra%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Pamplona%2C+Navarra%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Pamplona%2C+Navarra%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Pamplona%2C+Navarra%2C+Spain"
+      },
+      "verified": [
+        {
+          "kind": "albergue",
+          "name": "Albergue Turístico del Camino – Jesús y María",
+          "detail": "C/ Compañía 4. 112침대, 시 소유·ASPACE 나바라 운영, 12:00~23:00. 연말연시 휴관: 시 안내 12/24~1/15, 운영재단 안내 12/23~1/7 — 방문 전 전화(+34 948 222 644) 확인. 5~9월은 예약 없이 선착순.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://www.pamplona.es/entidades/albergue-turistico-del-camino-de-santiago-jesus-y-maria",
+          "link_label": "시청 공식",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Albergue+Jes%C3%BAs+y+Mar%C3%ADa+Calle+Compa%C3%B1%C3%ADa+4+Pamplona"
+        },
+        {
+          "kind": "food",
+          "name": "Bar Gaucho",
+          "detail": "C/ Espoz y Mina 7. 1968년부터 이어온 핀초 바 — 트러플 달걀·푸아그라 토스트가 대표 메뉴.",
+          "status": "guide",
+          "status_ko": "안내 사이트 확인",
+          "checked": "2026-12-22",
+          "link": "https://www.eldiario.es/viajes/pintxos-pamplona-10-bares-imprescindibles_1_11485608.html",
+          "link_label": "소개 기사",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Bar+Gaucho+Espoz+y+Mina+7+Pamplona"
+        },
+        {
+          "kind": "food",
+          "name": "La Vieja Iruña",
+          "detail": "C/ San Nicolás 40. 핀초 바·레스토랑 — 에구스킬로레(아티초크 튀김)와 트러플 오믈렛.",
+          "status": "guide",
+          "status_ko": "안내 사이트 확인",
+          "checked": "2026-12-22",
+          "link": "https://viajes.nationalgeographic.com.es/gastronomia/mejores-bares-y-barras-pintxos-pamplona_20774",
+          "link_label": "소개 기사",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=La+Vieja+Iru%C3%B1a+Calle+San+Nicol%C3%A1s+40+Pamplona"
+        },
+        {
+          "kind": "church",
+          "name": "Catedral de Santa María de Pamplona",
+          "detail": "C/ Dormitalería 1. 미사: 평일 09:30(라우데스·장상 미사), 토 09:30·20:00, 일·축일 10:00·12:00(11:30 삼시 기도). 순례자 축복 전용 시간은 확인되지 않음 — 현장/공식 확인.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://www.catedraldepamplona.com/catedral/horarios-de-culto/",
+          "link_label": "대성당 공식",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Catedral+de+Santa+Mar%C3%ADa+de+Pamplona"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "id": "town-05",
+      "stage": 1,
+      "stage_name": "피레네~나바라",
+      "name_ko": "푸엔테 라 레이나",
+      "name_local": "Puente la Reina",
+      "region": "나바라",
+      "province": "Navarra",
+      "distance_from_prev_km": 23.8,
+      "distance_to_santiago_km": 681.8,
+      "summary": "아르가 강 위 11세기 로마네스크 다리가 있는 마을. 아라곤 길과 프랑스길이 합류하는 지점입니다.",
+      "practical": [
+        "다리 위에서 아침 햇살을 보기 좋은 마을 — 식당·상점이 작은 중심가에 모여 있습니다."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Puente+la+Reina%2C+Navarra%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Puente+la+Reina%2C+Navarra%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Puente+la+Reina%2C+Navarra%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Puente+la+Reina%2C+Navarra%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Puente+la+Reina%2C+Navarra%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Puente+la+Reina%2C+Navarra%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 6,
+      "id": "town-06",
+      "stage": 1,
+      "stage_name": "피레네~나바라",
+      "name_ko": "에스테야",
+      "name_local": "Estella",
+      "region": "나바라",
+      "province": "Navarra",
+      "distance_from_prev_km": 21.8,
+      "distance_to_santiago_km": 660.0,
+      "summary": "에가 강변 중세 마을. 산 페드로 데 라 루아 등 로마네스크 건축이 남아 있습니다.",
+      "practical": [
+        "강 주변 오르내리막이 있는 마을 — 짐 정리와 보급에 좋은 거점."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Estella%2C+Navarra%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Estella%2C+Navarra%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Estella%2C+Navarra%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Estella%2C+Navarra%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Estella%2C+Navarra%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Estella%2C+Navarra%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 7,
+      "id": "town-07",
+      "stage": 1,
+      "stage_name": "피레네~나바라",
+      "name_ko": "로스 아르코스",
+      "name_local": "Los Arcos",
+      "region": "나바라",
+      "province": "Navarra",
+      "distance_from_prev_km": 21.3,
+      "distance_to_santiago_km": 638.7,
+      "summary": "나바라 남부의 작은 마을. 산타 마리아 교회와 광장을 중심으로 식당·바가 모여 있습니다.",
+      "practical": [
+        "다음 날 로그로뇨까지 약 28km — 출발을 일찍 하는 편이 좋습니다."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Los+Arcos%2C+Navarra%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Los+Arcos%2C+Navarra%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Los+Arcos%2C+Navarra%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Los+Arcos%2C+Navarra%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Los+Arcos%2C+Navarra%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Los+Arcos%2C+Navarra%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 8,
+      "id": "town-08",
+      "stage": 2,
+      "stage_name": "라리오하",
+      "name_ko": "로그로뇨",
+      "name_local": "Logroño",
+      "region": "라리오하",
+      "province": "La Rioja",
+      "distance_from_prev_km": 27.9,
+      "distance_to_santiago_km": 610.8,
+      "summary": "라리오하의 수도. 라우렐 거리의 핀초와 와인, 레돈다 공동성당이 있는 고도(古道)의 도시입니다.",
+      "practical": [
+        "라우렐(Calle Laurel) 거리와 산 후안 거리 일대에 핀초·와인 바가 밀집 — 대부분 바마다 대표 타파가 있습니다.",
+        "석회질 포도밭 고원으로 들어가는 첫 도시 — 물·간식을 넉넉히 챙기세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Logro%C3%B1o%2C+La+Rioja%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Logro%C3%B1o%2C+La+Rioja%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Logro%C3%B1o%2C+La+Rioja%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Logro%C3%B1o%2C+La+Rioja%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Logro%C3%B1o%2C+La+Rioja%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Logro%C3%B1o%2C+La+Rioja%2C+Spain"
+      },
+      "verified": [
+        {
+          "kind": "albergue",
+          "name": "Albergue Municipal de Peregrinos de Logroño",
+          "detail": "Ruavieja 32. 68침대. 시 소유, 2026-07-01 재개관 후 산티아고 친구협회 연합(FEAACS) 운영. 연중 개방, 입실 13:00~22:00(마감 23:00), 예약 없이 선착순.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://logrono.es/-/albergue-municipal-de-peregrinos",
+          "link_label": "시청 공식",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Albergue+Municipal+de+Peregrinos+Ruavieja+32+Logro%C3%B1o"
+        },
+        {
+          "kind": "food",
+          "name": "Calle Laurel (라우렐 거리)",
+          "detail": "핀초·와인 바 밀집 거리 — 리오하 와인과 바별 대표 타파. 가이드 안내 기준.",
+          "status": "guide",
+          "status_ko": "안내 사이트 확인",
+          "checked": "2026-12-22",
+          "link": "https://www.gronze.com/rioja/logrono",
+          "link_label": "안내 페이지",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Calle+Laurel+Logro%C3%B1o"
+        },
+        {
+          "kind": "church",
+          "name": "Concatedral de Santa María de la Redonda",
+          "detail": "Calle Portales 14. 미사 09:00·11:00·12:00·20:00 — 20:00 순례자 축복 안내. 제3자 안내(2026-08-15 갱신) 기준이므로 공식 시간은 현장/공식 확인.",
+          "status": "guide",
+          "status_ko": "안내 사이트 확인",
+          "checked": "2026-12-22",
+          "link": "https://misas.org/p/concatedral-de-santa-maria-de-la-redonda-logrono",
+          "link_label": "안내 페이지",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Concatedral+de+Santa+Mar%C3%ADa+de+la+Redonda+Logro%C3%B1o"
+        },
+        {
+          "kind": "church",
+          "name": "Iglesia de Santiago el Real",
+          "detail": "미사 매일 08:30·19:30(일 10:30·19:30) — 안내 사이트 기준. 정면의 산티아고 상이 유명.",
+          "status": "guide",
+          "status_ko": "안내 사이트 확인",
+          "checked": "2026-12-22",
+          "link": "https://saintjeantosantiago.com/es/location/55/",
+          "link_label": "안내 페이지",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Iglesia+de+Santiago+el+Real+Logro%C3%B1o"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "id": "town-09",
+      "stage": 2,
+      "stage_name": "라리오하",
+      "name_ko": "나헤라",
+      "name_local": "Nájera",
+      "region": "라리오하",
+      "province": "La Rioja",
+      "distance_from_prev_km": 29.3,
+      "distance_to_santiago_km": 581.5,
+      "summary": "나헤리야 강변 도시. 산타 마리아 라 레알 수도원과 나바라·카스티야 왕들의 묘가 있습니다.",
+      "practical": [
+        "구시가지 강변 산책로 — 다음 날 산토 도밍고까지 완만한 구간."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=N%C3%A1jera%2C+La+Rioja%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+N%C3%A1jera%2C+La+Rioja%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+N%C3%A1jera%2C+La+Rioja%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+N%C3%A1jera%2C+La+Rioja%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+N%C3%A1jera%2C+La+Rioja%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+N%C3%A1jera%2C+La+Rioja%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 10,
+      "id": "town-10",
+      "stage": 2,
+      "stage_name": "라리오하",
+      "name_ko": "산토 도밍고 데 라 칼사다",
+      "name_local": "Santo Domingo de la Calzada",
+      "region": "라리오하",
+      "province": "La Rioja",
+      "distance_from_prev_km": 21.0,
+      "distance_to_santiago_km": 560.5,
+      "summary": "'구운 닭이 울었다'는 기적의 성당이 있는 마을. 12세기부터 이어진 순례자 환대 전통이 남아 있습니다.",
+      "practical": [
+        "성당 안 갈리네로에는 살아 있는 암탉·수탉이 있습니다 — '구운 닭이 울었다' 전설의 상징.",
+        "Casa del Santo 주변에 약국·상점·식당·세탁소가 모여 있다고 안내됩니다."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Santo+Domingo+de+la+Calzada%2C+La+Rioja%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Santo+Domingo+de+la+Calzada%2C+La+Rioja%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Santo+Domingo+de+la+Calzada%2C+La+Rioja%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Santo+Domingo+de+la+Calzada%2C+La+Rioja%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Santo+Domingo+de+la+Calzada%2C+La+Rioja%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Santo+Domingo+de+la+Calzada%2C+La+Rioja%2C+Spain"
+      },
+      "verified": [
+        {
+          "kind": "albergue",
+          "name": "Albergue de Peregrinos Cofradía del Santo (Casa del Santo)",
+          "detail": "Calle Mayor 38-42. 169침대, 12세기부터 이어진 형제회 운영. 도네이티보 €13(일회용 시트 포함). 11~2월 13:00~22:00(3~10월 11:00~22:00), 예약 가능, 전용 예배당.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://www.alberguecofradiadelsanto.com/",
+          "link_label": "공식 사이트",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Albergue+de+Peregrinos+Cofrad%C3%ADa+del+Santo+Santo+Domingo+de+la+Calzada"
+        },
+        {
+          "kind": "church",
+          "name": "Catedral de Santo Domingo de la Calzada",
+          "detail": "Plaza del Santo 1. 미사 매일 20:00 + 미사 후 순례자 축복(안내 사이트 기준). 개장 09:00~20:00(토 09:00~19:00). 입장 €7, 순례자(크레덴시알·4단계 이상) €4.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://catedralsantodomingo.org/monumentos/catedral",
+          "link_label": "대성당 공식",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Catedral+de+Santo+Domingo+de+la+Calzada"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "id": "town-11",
+      "stage": 2,
+      "stage_name": "라리오하",
+      "name_ko": "벨로라도",
+      "name_local": "Belorado",
+      "region": "부르고스",
+      "province": "Burgos",
+      "distance_from_prev_km": 22.7,
+      "distance_to_santiago_km": 537.8,
+      "summary": "부르고스 지방의 첫 마을. 메세타 고원으로 오르기 전 마지막 나무 그늘이 있는 곳입니다.",
+      "practical": [
+        "식당·상점이 있는 작은 마을 — 다음 날 산 후안 데 오르테가 구간은 식수가 적어 물을 준비하세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Belorado%2C+Burgos%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Belorado%2C+Burgos%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Belorado%2C+Burgos%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Belorado%2C+Burgos%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Belorado%2C+Burgos%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Belorado%2C+Burgos%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 12,
+      "id": "town-12",
+      "stage": 2,
+      "stage_name": "라리오하",
+      "name_ko": "산 후안 데 오르테가",
+      "name_local": "San Juan de Ortega",
+      "region": "부르고스",
+      "province": "Burgos",
+      "distance_from_prev_km": 24.3,
+      "distance_to_santiago_km": 513.5,
+      "summary": "12세기 수도원 성당이 있는 인구 몇십 명의 작은 마을. 춘분·추분 정오에 창문으로 빛이 들어오는 것으로 유명합니다.",
+      "practical": [
+        "숙소·식당이 한정적 — 다음 날 부르고스(약 25km)까지 식사·물을 미리 챙기세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=San+Juan+de+Ortega%2C+Burgos%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+San+Juan+de+Ortega%2C+Burgos%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+San+Juan+de+Ortega%2C+Burgos%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+San+Juan+de+Ortega%2C+Burgos%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+San+Juan+de+Ortega%2C+Burgos%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+San+Juan+de+Ortega%2C+Burgos%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 13,
+      "id": "town-13",
+      "stage": 3,
+      "stage_name": "부르고스~메세타",
+      "name_ko": "부르고스",
+      "name_local": "Burgos",
+      "region": "부르고스",
+      "province": "Burgos",
+      "distance_from_prev_km": 25.4,
+      "distance_to_santiago_km": 488.1,
+      "summary": "고딕 대성당과 엘 시드의 도시. 메세타로 들어가기 전 마지막 큰 도시입니다.",
+      "practical": [
+        "부르고스 대성당 주변과 시내 중심가에 모르시야(혈액 소시지)·카스티야 요리 식당이 있습니다.",
+        "대성당 순례자 사무소는 여름(6/1~9/30)에만 운영된다고 안내됩니다."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Burgos%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Burgos%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Burgos%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Burgos%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Burgos%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Burgos%2C+Spain"
+      },
+      "verified": [
+        {
+          "kind": "albergue",
+          "name": "Albergue Municipal de Peregrinos (Casa de los Cubos)",
+          "detail": "C/ Fernán González 28. 120침대, 시 소유·부르고스 산티아고 친구협회 운영. 연중 14:00~22:00, 예약 불가. 크레덴시알 발급(€3).",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://www.aytoburgos.es/-/albergue-municipal-de-peregrinos-de-burgos",
+          "link_label": "시청 공식",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Albergue+Municipal+de+Peregrinos+Casa+de+los+Cubos+Fern%C3%A1n+Gonz%C3%A1lez+28+Burgos"
+        },
+        {
+          "kind": "church",
+          "name": "Catedral de Santa María de Burgos",
+          "detail": "Pl. Sta. María s/n. 평일 미사 09:00·10:00·19:30; 일·축일 09:00·10:30·12:00·13:30·19:30(부르고스 대교구). 순례자 미사 매일 19:30(안내 사이트). 겨울(11/1~3/18) 개장 10:00~19:00. 입장 €11, 크레덴시알 €6(2026-10 안내).",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://www.archiburgos.es/parroquias/catedral-de-santa-maria-burgos",
+          "link_label": "대교구 공식",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Catedral+de+Burgos"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "id": "town-14",
+      "stage": 3,
+      "stage_name": "부르고스~메세타",
+      "name_ko": "온타나스",
+      "name_local": "Hontanas",
+      "region": "부르고스",
+      "province": "Burgos",
+      "distance_from_prev_km": 31.1,
+      "distance_to_santiago_km": 457.0,
+      "summary": "메세타 한가운데, 고원 우묵한 웅덩이에 숨어 있는 작은 마을. 길 위에서 갑자기 마을 전체가 나타납니다.",
+      "practical": [
+        "마을이 작아 알베르게·바 몇 곳뿐 — 현금과 저녁거리를 확인하고 도착하세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Hontanas%2C+Burgos%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Hontanas%2C+Burgos%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Hontanas%2C+Burgos%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Hontanas%2C+Burgos%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Hontanas%2C+Burgos%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Hontanas%2C+Burgos%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 15,
+      "id": "town-15",
+      "stage": 3,
+      "stage_name": "부르고스~메세타",
+      "name_ko": "카스트로헤리스",
+      "name_local": "Castrojeriz",
+      "region": "부르고스",
+      "province": "Burgos",
+      "distance_from_prev_km": 10.3,
+      "distance_to_santiago_km": 446.7,
+      "summary": "언덕 아래로 길게 뻗은 마을. 로마네스크 교회와 옛 산티아고 기사단 거점의 흔적이 남아 있습니다.",
+      "practical": [
+        "마을 끝에서 다음 구간까지 이어지는 긴 오르막이 있습니다 — 수분을 챙기세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Castrojeriz%2C+Burgos%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Castrojeriz%2C+Burgos%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Castrojeriz%2C+Burgos%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Castrojeriz%2C+Burgos%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Castrojeriz%2C+Burgos%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Castrojeriz%2C+Burgos%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 16,
+      "id": "town-16",
+      "stage": 3,
+      "stage_name": "부르고스~메세타",
+      "name_ko": "프롬미스타",
+      "name_local": "Frómista",
+      "region": "팔렌시아",
+      "province": "Palencia",
+      "distance_from_prev_km": 25.2,
+      "distance_to_santiago_km": 421.5,
+      "summary": "11세기 산 마르틴 데 투르 로마네스크 교회가 있는 마을 — '순례길의 보석'으로 불립니다.",
+      "practical": [
+        "운하(카날 데 카스티야)가 지나는 마을 — 교회 개장 시간·요금은 현장/공식 확인."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Fr%C3%B3mista%2C+Palencia%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Fr%C3%B3mista%2C+Palencia%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Fr%C3%B3mista%2C+Palencia%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Fr%C3%B3mista%2C+Palencia%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Fr%C3%B3mista%2C+Palencia%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Fr%C3%B3mista%2C+Palencia%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 17,
+      "id": "town-17",
+      "stage": 3,
+      "stage_name": "부르고스~메세타",
+      "name_ko": "카리온 데 로스 콘데스",
+      "name_local": "Carrión de los Condes",
+      "region": "팔렌시아",
+      "province": "Palencia",
+      "distance_from_prev_km": 18.9,
+      "distance_to_santiago_km": 402.6,
+      "summary": "산타 마리아 델 카미노 교회와 그리스도 탄생 부조가 있는 마을. 메세타 긴 직선 구간이 시작됩니다.",
+      "practical": [
+        "다음 마을까지 수십 km 이어지는 직선 구간 — 물·모자·자외선 대비를 챙기세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Carri%C3%B3n+de+los+Condes%2C+Palencia%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Carri%C3%B3n+de+los+Condes%2C+Palencia%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Carri%C3%B3n+de+los+Condes%2C+Palencia%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Carri%C3%B3n+de+los+Condes%2C+Palencia%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Carri%C3%B3n+de+los+Condes%2C+Palencia%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Carri%C3%B3n+de+los+Condes%2C+Palencia%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 18,
+      "id": "town-18",
+      "stage": 3,
+      "stage_name": "부르고스~메세타",
+      "name_ko": "사아군",
+      "name_local": "Sahagún",
+      "region": "레온",
+      "province": "León",
+      "distance_from_prev_km": 36.9,
+      "distance_to_santiago_km": 365.7,
+      "summary": "'스페인의 클루니'라 불린 수도원 도시. 프롬미스타에서 이어지는 메세타 구간의 큰 거점입니다.",
+      "practical": [
+        "다음 레온까지 약 56km — 대개 엘 부르고 라네로·레리에고스를 거쳐 2일로 나눠 걷습니다."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Sahag%C3%BAn%2C+Le%C3%B3n%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Sahag%C3%BAn%2C+Le%C3%B3n%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Sahag%C3%BAn%2C+Le%C3%B3n%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Sahag%C3%BAn%2C+Le%C3%B3n%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Sahag%C3%BAn%2C+Le%C3%B3n%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Sahag%C3%BAn%2C+Le%C3%B3n%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 19,
+      "id": "town-19",
+      "stage": 4,
+      "stage_name": "레온~엘비에르소",
+      "name_ko": "레온",
+      "name_local": "León",
+      "region": "레온",
+      "province": "León",
+      "distance_from_prev_km": 56.2,
+      "distance_to_santiago_km": 309.5,
+      "summary": "고딕 대성당과 스테인드글라스의 도시. 구시가지 '바리오 우메도'의 핀초 거리가 유명합니다.",
+      "practical": [
+        "구시가지 '바리오 우메도'(Plaza San Martín·C/ Bernardo del Carpio 주변)에 핀초·와인 바가 밀집해 있습니다.",
+        "사아군에서 56km 구간 — 체력에 따라 엘 부르고 라네로·레리에고스에서 하룻밤 나누세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Le%C3%B3n%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Le%C3%B3n%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Le%C3%B3n%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Le%C3%B3n%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Le%C3%B3n%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Le%C3%B3n%2C+Spain"
+      },
+      "verified": [
+        {
+          "kind": "albergue",
+          "name": "Albergue del Convento de las Carbajalas (베네딕토 수녀원)",
+          "detail": "Pl. Santa María del Camino 7. 기부제(약 €8), 85~134침대, 예약 불가. 안내마다 3/1~10/31 운영(11~2월 휴관 안내 있음 — 겨울엔 전화 +34 689 801 077 확인). 수녀원 미사 19:00(토 제외), 순례자 축복 21:00.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://alberguesleon.com/",
+          "link_label": "공식 사이트",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Albergue+de+Peregrinos+Carbajalas+Plaza+Santa+Mar%C3%ADa+del+Camino+Le%C3%B3n"
+        },
+        {
+          "kind": "church",
+          "name": "Catedral de León",
+          "detail": "Plaza de Regla s/n. 미사: 월~토 09:00·12:00·18:00; 일·축일 11:00·12:00·13:00·18:00(대성당 공식). 레온 교구 안내상 18:00 미사에 순례자 기도가 포함됩니다.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://catedraldeleon.org/el-culto/",
+          "link_label": "대성당 공식",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Catedral+de+Le%C3%B3n"
+        },
+        {
+          "kind": "church",
+          "name": "Basílica de San Isidoro",
+          "detail": "레온 교구 순례자 안내: 순례자 미사 매일 겨울 18:30·여름 19:00(일 19:30).",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://diocesisdeleon.org/camino-de-santiago/",
+          "link_label": "교구 안내",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Bas%C3%ADlica+de+San+Isidoro+Le%C3%B3n"
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "id": "town-20",
+      "stage": 4,
+      "stage_name": "레온~엘비에르소",
+      "name_ko": "오스피탈 데 오르비고",
+      "name_local": "Hospital de Órbigo",
+      "region": "레온",
+      "province": "León",
+      "distance_from_prev_km": 33.7,
+      "distance_to_santiago_km": 275.8,
+      "summary": "13세기 순례자 병원이 있던 마을. 오르비고 강 위의 긴 다리(푸엔테 데 오르비고)가 상징입니다.",
+      "practical": [
+        "레온을 나와 첫날 묵기 좋은 위치 — 다음 날 아스토르가까지 약 16km로 짧습니다."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Hospital+de+%C3%93rbigo%2C+Le%C3%B3n%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Hospital+de+%C3%93rbigo%2C+Le%C3%B3n%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Hospital+de+%C3%93rbigo%2C+Le%C3%B3n%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Hospital+de+%C3%93rbigo%2C+Le%C3%B3n%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Hospital+de+%C3%93rbigo%2C+Le%C3%B3n%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Hospital+de+%C3%93rbigo%2C+Le%C3%B3n%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 21,
+      "id": "town-21",
+      "stage": 4,
+      "stage_name": "레온~엘비에르소",
+      "name_ko": "아스토르가",
+      "name_local": "Astorga",
+      "region": "레온",
+      "province": "León",
+      "distance_from_prev_km": 16.4,
+      "distance_to_santiago_km": 259.4,
+      "summary": "가우디의 주교궁과 성당이 나란히 선 도시. 레온 산맥을 넘기 전 마지막 큰 보급 도시입니다.",
+      "practical": [
+        "아스토르가 전통 '코시도 마라가토'(고기를 먼저, 국물을 나중에) — 마을 식당에서 맛볼 수 있습니다.",
+        "산을 넘기 전에 방수옷·보온층·식량을 점검하세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Astorga%2C+Le%C3%B3n%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Astorga%2C+Le%C3%B3n%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Astorga%2C+Le%C3%B3n%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Astorga%2C+Le%C3%B3n%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Astorga%2C+Le%C3%B3n%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Astorga%2C+Le%C3%B3n%2C+Spain"
+      },
+      "verified": [
+        {
+          "kind": "albergue",
+          "name": "Albergue de Peregrinos Siervas de María",
+          "detail": "Pl. San Francisco 3. 약 156침대, 예약 없이 선착순, €8~. 성수기 중심 운영 안내 — 겨울엔 전화 확인.",
+          "status": "guide",
+          "status_ko": "안내 사이트 확인",
+          "checked": "2026-12-22",
+          "link": "https://saintjeantosantiago.com/es/location/163/",
+          "link_label": "안내 페이지",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Albergue+de+peregrinos+Siervas+de+Mar%C3%ADa+Plaza+San+Francisco+Astorga"
+        },
+        {
+          "kind": "albergue",
+          "name": "Albergue San Javier",
+          "detail": "C/ Portería 6. 95~110침대, 예약 가능(Booking). 안내 사이트 기준.",
+          "status": "guide",
+          "status_ko": "안내 사이트 확인",
+          "checked": "2026-12-22",
+          "link": "https://saintjeantosantiago.com/es/location/163/",
+          "link_label": "안내 페이지",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Albergue+San+Javier+Porter%C3%ADa+6+Astorga"
+        },
+        {
+          "kind": "church",
+          "name": "Catedral de Astorga",
+          "detail": "미사: 월~토 10:00, 일·축일 12:00(아스토르가 교구). 겨울(11~3월) 개장 10:30~18:30, 입장 €5. 프란치스코 수도원(Sancti Spiritus) 매일 19:00 미사.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://www.diocesisastorga.es/actualidad/horario-de-misas",
+          "link_label": "교구 공식",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Catedral+de+Astorga"
+        },
+        {
+          "kind": "sight",
+          "name": "Palacio de Gaudí (Museo de los Caminos)",
+          "detail": "가우디가 설계한 주교궁. 겨울(11~4월) 10:30~14:00·16:00~18:30. 입장 일반 €10·할인 €8(관광청 안내).",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://turismoastorga.es/museo-de-los-caminos/",
+          "link_label": "관광청 공식",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Palacio+de+Gaud%C3%AD+Astorga"
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "id": "town-22",
+      "stage": 4,
+      "stage_name": "레온~엘비에르소",
+      "name_ko": "라바날 델 카미노",
+      "name_local": "Rabanal del Camino",
+      "region": "레온",
+      "province": "León",
+      "distance_from_prev_km": 20.2,
+      "distance_to_santiago_km": 239.2,
+      "summary": "레온 산맥(몬테스 데 레온) 오르막 앞 작은 마을. 베네딕토 수도원이 있는 산악 마을입니다.",
+      "practical": [
+        "해발이 높아지고 밤이 매우 추울 수 있습니다 — 보온층·장갑·모자를 챙기세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Rabanal+del+Camino%2C+Le%C3%B3n%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Rabanal+del+Camino%2C+Le%C3%B3n%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Rabanal+del+Camino%2C+Le%C3%B3n%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Rabanal+del+Camino%2C+Le%C3%B3n%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Rabanal+del+Camino%2C+Le%C3%B3n%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Rabanal+del+Camino%2C+Le%C3%B3n%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 23,
+      "id": "town-23",
+      "stage": 4,
+      "stage_name": "레온~엘비에르소",
+      "name_ko": "폰페라다",
+      "name_local": "Ponferrada",
+      "region": "레온",
+      "province": "León",
+      "distance_from_prev_km": 32.8,
+      "distance_to_santiago_km": 206.4,
+      "summary": "'철의 십자가'(크루스 데 페로)를 지나 내려오는 도시. 템플 기사단의 성채가 있습니다.",
+      "practical": [
+        "템플 기사단 성채(Castillo de los Templarios) — 개장 시간·요금은 현장/공식 확인."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Ponferrada%2C+Le%C3%B3n%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Ponferrada%2C+Le%C3%B3n%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Ponferrada%2C+Le%C3%B3n%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Ponferrada%2C+Le%C3%B3n%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Ponferrada%2C+Le%C3%B3n%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Ponferrada%2C+Le%C3%B3n%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 24,
+      "id": "town-24",
+      "stage": 4,
+      "stage_name": "레온~엘비에르소",
+      "name_ko": "비야프랑카 델 비에르소",
+      "name_local": "Villafranca del Bierzo",
+      "region": "레온",
+      "province": "León",
+      "distance_from_prev_km": 24.0,
+      "distance_to_santiago_km": 182.4,
+      "summary": "'갈리시아의 작은 파리'라 불리는 비에르소 지방의 마을. 성 야고보 교회의 '용서의 문' 전통이 있습니다.",
+      "practical": [
+        "다음 날 오 세브레이로까지 약 28km 오르막 — 출발을 일찍 하고 물·간식을 준비하세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Villafranca+del+Bierzo%2C+Le%C3%B3n%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Villafranca+del+Bierzo%2C+Le%C3%B3n%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Villafranca+del+Bierzo%2C+Le%C3%B3n%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Villafranca+del+Bierzo%2C+Le%C3%B3n%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Villafranca+del+Bierzo%2C+Le%C3%B3n%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Villafranca+del+Bierzo%2C+Le%C3%B3n%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 25,
+      "id": "town-25",
+      "stage": 4,
+      "stage_name": "레온~엘비에르소",
+      "name_ko": "오 세브레이로",
+      "name_local": "O Cebreiro",
+      "region": "갈리시아 · 루고",
+      "province": "Lugo",
+      "distance_from_prev_km": 28.0,
+      "distance_to_santiago_km": 154.4,
+      "summary": "갈리시아 첫 마을, 해발 1,300m 안팎. 산타 마리아 라 레알 성당의 성체 기적과 옛 동굴 주거 '야나'가 남아 있습니다.",
+      "practical": [
+        "산악 기후 — 안개·비·눈이 잦습니다. 갈리시아 날씨는 산 아래와 크게 다릅니다.",
+        "마을에 상점·식당은 몇 곳뿐 — 현금과 저녁거리를 확인하세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=O+Cebreiro%2C+Lugo%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+O+Cebreiro%2C+Lugo%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+O+Cebreiro%2C+Lugo%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+O+Cebreiro%2C+Lugo%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+O+Cebreiro%2C+Lugo%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+O+Cebreiro%2C+Lugo%2C+Spain"
+      },
+      "verified": [
+        {
+          "kind": "church",
+          "name": "Igrexa de Santa María do Cebreiro",
+          "detail": "겨울(11~3월) 미사: 월~토 18:00(순례자 미사), 일·축일 12:00·18:00 — 루고 교구 안내.",
+          "status": "guide",
+          "status_ko": "안내 사이트 확인",
+          "checked": "2026-12-22",
+          "link": "http://www.castroalba.es/caminodesantiago/misas-en-el-camino-diocesis-de-lugo/",
+          "link_label": "교구 일정 정리",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Igrexa+de+Santa+Mar%C3%ADa+do+Cebreiro"
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "id": "town-26",
+      "stage": 5,
+      "stage_name": "갈리시아",
+      "name_ko": "트리아카스텔라",
+      "name_local": "Triacastela",
+      "region": "갈리시아 · 루고",
+      "province": "Lugo",
+      "distance_from_prev_km": 21.1,
+      "distance_to_santiago_km": 133.3,
+      "summary": "갈리시아의 작은 마을. 사리아로 가는 길이 사모스 수도원 경유(약 24km)와 산 이시드로 경유로 갈립니다.",
+      "practical": [
+        "사리아까지 약 18~24km — 루트를 정한 뒤 숙소를 잡으세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Triacastela%2C+Lugo%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Triacastela%2C+Lugo%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Triacastela%2C+Lugo%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Triacastela%2C+Lugo%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Triacastela%2C+Lugo%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Triacastela%2C+Lugo%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 27,
+      "id": "town-27",
+      "stage": 5,
+      "stage_name": "갈리시아",
+      "name_ko": "사리아",
+      "name_local": "Sarria",
+      "region": "갈리시아 · 루고",
+      "province": "Lugo",
+      "distance_from_prev_km": 18.4,
+      "distance_to_santiago_km": 114.9,
+      "summary": "산티아고까지 100km 이상 걷는 기준을 맞추는 마지막 거점. 여기서부터 순례자가 크게 늘어납니다.",
+      "practical": [
+        "사리아부터 산티아고까지 약 115km — '100km 이상' 요건을 맞추려는 순례자가 몰려 여름 성수기엔 숙소가 빨리 찹니다.",
+        "루아 마이오르(Rúa Maior) 중심가에 식당·약국·상점이 모여 있습니다."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Sarria%2C+Lugo%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Sarria%2C+Lugo%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Sarria%2C+Lugo%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Sarria%2C+Lugo%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Sarria%2C+Lugo%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Sarria%2C+Lugo%2C+Spain"
+      },
+      "verified": [
+        {
+          "kind": "albergue",
+          "name": "Albergue de Peregrinos de Sarria (Xunta)",
+          "detail": "Rúa Maior 79. 40침대, 갈리시아 지자체 운영, €10, 연중, 13:00~22:00, 예약 불가.",
+          "status": "guide",
+          "status_ko": "안내 사이트 확인",
+          "checked": "2026-12-22",
+          "link": "https://www.caminosleeps.com/en/towns/sarria.html",
+          "link_label": "안내 페이지",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Albergue+de+Peregrinos+de+Sarria+R%C3%BAa+Maior+79"
+        },
+        {
+          "kind": "albergue",
+          "name": "Albergue Monasterio de la Magdalena",
+          "detail": "Av. da Merced 60. 110침대, 12세기 수도원, €12~14, 4/1~10/31 운영, 셀프 세탁실.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://monasteriodelamagdalena.com/",
+          "link_label": "공식 사이트",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Albergue+Monasterio+de+la+Magdalena+Sarria"
+        },
+        {
+          "kind": "church",
+          "name": "Igrexa de Santa Mariña",
+          "detail": "미사: 매일 18:00(10월~6월), 일 12:00. 순례자 미사 18:00(안내 사이트). 루고 교구 일정 기준.",
+          "status": "guide",
+          "status_ko": "안내 사이트 확인",
+          "checked": "2026-12-22",
+          "link": "http://www.castroalba.es/caminodesantiago/misas-en-el-camino-diocesis-de-lugo/",
+          "link_label": "교구 일정 정리",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Igrexa+de+Santa+Mari%C3%B1a+Sarria"
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "id": "town-28",
+      "stage": 5,
+      "stage_name": "갈리시아",
+      "name_ko": "포르토마린",
+      "name_local": "Portomarín",
+      "region": "갈리시아 · 루고",
+      "province": "Lugo",
+      "distance_from_prev_km": 22.4,
+      "distance_to_santiago_km": 92.5,
+      "summary": "미뇨 강변 마을. 물에 잠긴 옛 마을을 옮겨 지은 새 마을과 요한 기사단의 성채 교회가 있습니다.",
+      "practical": [
+        "강을 건너는 다리와 마을 계단이 있어 무거운 배낭은 천천히 — 다음 날 팔라스 데 레이까지 약 25km."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Portomar%C3%ADn%2C+Lugo%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Portomar%C3%ADn%2C+Lugo%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Portomar%C3%ADn%2C+Lugo%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Portomar%C3%ADn%2C+Lugo%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Portomar%C3%ADn%2C+Lugo%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Portomar%C3%ADn%2C+Lugo%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 29,
+      "id": "town-29",
+      "stage": 5,
+      "stage_name": "갈리시아",
+      "name_ko": "팔라스 데 레이",
+      "name_local": "Palas de Rei",
+      "region": "갈리시아 · 루고",
+      "province": "Lugo",
+      "distance_from_prev_km": 24.8,
+      "distance_to_santiago_km": 67.7,
+      "summary": "갈리시아 마지막 고갯길을 오르기 전 중간 거점. 옛 왕의 궁전이 있던 곳으로 전해집니다.",
+      "practical": [
+        "식당·상점이 있는 큰 마을 — 다음 날 아르수아까지 약 29km."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Palas+de+Rei%2C+Lugo%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Palas+de+Rei%2C+Lugo%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Palas+de+Rei%2C+Lugo%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Palas+de+Rei%2C+Lugo%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Palas+de+Rei%2C+Lugo%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Palas+de+Rei%2C+Lugo%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 30,
+      "id": "town-30",
+      "stage": 5,
+      "stage_name": "갈리시아",
+      "name_ko": "아르수아",
+      "name_local": "Arzúa",
+      "region": "갈리시아 · 아 코루냐",
+      "province": "A Coruña",
+      "distance_from_prev_km": 28.8,
+      "distance_to_santiago_km": 38.9,
+      "summary": "갈리시아 치즈(케소 데 아르수아)로 알려진 마을. 산티아고 전 마지막 큰 마을입니다.",
+      "practical": [
+        "마을 중심가에 식당·상점이 모여 있습니다 — 마지막 밤 보급을 여기서 챙기세요."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Arz%C3%BAa%2C+A+Coru%C3%B1a%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Arz%C3%BAa%2C+A+Coru%C3%B1a%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Arz%C3%BAa%2C+A+Coru%C3%B1a%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Arz%C3%BAa%2C+A+Coru%C3%B1a%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Arz%C3%BAa%2C+A+Coru%C3%B1a%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Arz%C3%BAa%2C+A+Coru%C3%B1a%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 31,
+      "id": "town-31",
+      "stage": 5,
+      "stage_name": "갈리시아",
+      "name_ko": "오 페드로우소",
+      "name_local": "O Pedrouzo",
+      "region": "갈리시아 · 아 코루냐",
+      "province": "A Coruña",
+      "distance_from_prev_km": 19.2,
+      "distance_to_santiago_km": 19.7,
+      "summary": "산티아고까지 약 20km, 하루 전 거점. 다음 날 몬테 델 고소(Monte do Gozo)에서 대성당 첨탑이 처음 보입니다.",
+      "practical": [
+        "산티아고 20km 전 — 일찍 출발해 오전에 대성당 광장에 도착하는 일정이 일반적입니다."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=O+Pedrouzo%2C+A+Coru%C3%B1a%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+O+Pedrouzo%2C+A+Coru%C3%B1a%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+O+Pedrouzo%2C+A+Coru%C3%B1a%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+O+Pedrouzo%2C+A+Coru%C3%B1a%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+O+Pedrouzo%2C+A+Coru%C3%B1a%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+O+Pedrouzo%2C+A+Coru%C3%B1a%2C+Spain"
+      },
+      "verified": []
+    },
+    {
+      "order": 32,
+      "id": "town-32",
+      "stage": 5,
+      "stage_name": "갈리시아",
+      "name_ko": "산티아고 데 콤포스텔라",
+      "name_local": "Santiago de Compostela",
+      "region": "갈리시아 · 아 코루냐",
+      "province": "A Coruña",
+      "distance_from_prev_km": 19.7,
+      "distance_to_santiago_km": 0.0,
+      "summary": "순례길 종착지. 대성당의 순례자 미사와 순례자 사무소의 콤포스텔라 발급이 기다립니다.",
+      "practical": [
+        "대성당에는 배낭을 들고 들어갈 수 없습니다 — 숙소·물품 보관소에 먼저 맡기세요.",
+        "입장은 무료이며 플라테리아스 문(Platerías)으로 들어갑니다. 미사 중에는 관광이 제한됩니다."
+      ],
+      "maps": {
+        "town": "https://www.google.com/maps/search/?api=1&query=Santiago+de+Compostela%2C+A+Coru%C3%B1a%2C+Spain",
+        "albergue": "https://www.google.com/maps/search/?api=1&query=albergue+Santiago+de+Compostela%2C+A+Coru%C3%B1a%2C+Spain",
+        "food": "https://www.google.com/maps/search/?api=1&query=restaurante+Santiago+de+Compostela%2C+A+Coru%C3%B1a%2C+Spain",
+        "supermarket": "https://www.google.com/maps/search/?api=1&query=supermercado+Santiago+de+Compostela%2C+A+Coru%C3%B1a%2C+Spain",
+        "laundry": "https://www.google.com/maps/search/?api=1&query=lavander%C3%ADa+Santiago+de+Compostela%2C+A+Coru%C3%B1a%2C+Spain",
+        "church": "https://www.google.com/maps/search/?api=1&query=iglesia+Santiago+de+Compostela%2C+A+Coru%C3%B1a%2C+Spain"
+      },
+      "verified": [
+        {
+          "kind": "church",
+          "name": "Catedral de Santiago de Compostela — 순례자 미사",
+          "detail": "매일 07:30·09:30·12:00·19:30, 대제단(알타르 마요르). 2026-12-17부터 새 제단에서 재개(2026-10-16~12-16엔 09:30·12:00·19:30을 산 아구스틴 성당에서 거행). 성당 개장 07:00~21:00, 입장 무료(플라테리아스 문), 배낭 반입 금지. 보타후메이로: 공식 달력상 12/25·12/30 예정이나 2026-11 기준 복원 공사로 일시 중단 공지 — 방문 전 공식 예배 페이지 확인.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://catedraldesantiago.es/liturgia/",
+          "link_label": "대성당 공식",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Catedral+de+Santiago+de+Compostela"
+        },
+        {
+          "kind": "office",
+          "name": "Oficina del Peregrino (순례자 사무소)",
+          "detail": "도착 후 콤포스텔라(증서) 신청 — 운영시간·대기 현황은 공식 누리집에서 확인.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://oficinadelperegrino.com/",
+          "link_label": "공식 사이트",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Oficina+del+Peregrino+Santiago+de+Compostela"
+        },
+        {
+          "kind": "albergue",
+          "name": "Albergue Seminario Menor",
+          "detail": "Av. Quiroga Palacios 2A. 256침대, 예약 가능, 주방·세탁실·미니슈퍼, 체크인 08:00~23:00(객실 14:00부터).",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://seminariomenorsantiago.com/servicios/",
+          "link_label": "공식 사이트",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Albergue+Seminario+Menor+Santiago+de+Compostela"
+        },
+        {
+          "kind": "albergue",
+          "name": "Albergue de Peregrinos de Monte do Gozo",
+          "detail": "Rúa do Gozo 18. 약 500침대, 갈리시아 지자체 운영, €10, 연중, 예약 불가, 13:00 체크인·22:00 마감, 세탁실·카페.",
+          "status": "guide",
+          "status_ko": "안내 사이트 확인",
+          "checked": "2026-12-22",
+          "link": "https://caminoalbergue.com/es/listado/albergue-de-peregrinos-de-monte-do-gozo/",
+          "link_label": "안내 페이지",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Albergue+de+Peregrinos+de+Monte+do+Gozo+Santiago+de+Compostela"
+        },
+        {
+          "kind": "food",
+          "name": "Taberna O Gato Negro",
+          "detail": "Rúa da Raíña s/n. 해산물 타버나(새우·게 요리). 화~토 12:30~15:30·19:30~23:30, 일·월 휴무(안내 기준).",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://ogatonegro.com/",
+          "link_label": "공식 사이트",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Taberna+O+Gato+Negro+R%C3%BAa+da+Ra%C3%AD%C3%B1a+Santiago+de+Compostela"
+        },
+        {
+          "kind": "service",
+          "name": "Lavandería The Laundry (Monte do Gozo)",
+          "detail": "Rúa do Gozo 18. 셀프 빨래방 — 알베르게 몬테 델 고조 안내.",
+          "status": "official",
+          "status_ko": "공식 확인",
+          "checked": "2026-12-22",
+          "link": "https://www.montedogozo.com/es/shops/lavanderia/",
+          "link_label": "공식 안내",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Lavander%C3%ADa+The+Laundry+R%C3%BAa+do+Gozo+18+Santiago+de+Compostela"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "산티아고 대성당 — 미사·보타후메이로",
+      "url": "https://catedraldesantiago.es/liturgia/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "산티아고 대성당 — 관람 안내(개장·입장)",
+      "url": "https://catedraldesantiago.es/visitas/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "산티아고 순례자 사무소 — 크레덴시알 안내",
+      "url": "https://oficinadelperegrino.com/en/ufaq/where-can-i-get-the-credencial-del-peregrino/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "산티아고 Seminario Menor — 서비스",
+      "url": "https://seminariomenorsantiago.com/servicios/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "산티아고 Monte do Gozo — 세탁실",
+      "url": "https://www.montedogozo.com/es/shops/lavanderia/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "산티아고 O Gato Negro — 공식",
+      "url": "https://ogatonegro.com/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "생장 피에드포르 본당 — 미사·축복",
+      "url": "https://www.paroisse-saint-jean-pied-de-port.com/eglises/saint-jean-pied-de-port",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "생장 피에드포르 Gîte Beilari — 공식",
+      "url": "https://www.beilari.info/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "생장 피에드포르 Carrefour Market — 매장",
+      "url": "https://www.carrefour.fr/magasin/market-saint-jean-pied-de-port",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "론세스바예스 — 영성·미사",
+      "url": "https://roncesvalles.es/espiritualidad/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "론세스바예스 — 알베르게",
+      "url": "https://roncesvalles.es/albergue-de-peregrinos-de-roncesvalles/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "론세스바예스 — 먹고 자기",
+      "url": "https://roncesvalles.es/comer-y-dormir/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "팜플로나 — Jesús y María 알베르게(시청)",
+      "url": "https://www.pamplona.es/entidades/albergue-turistico-del-camino-de-santiago-jesus-y-maria",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "팜플로나 — Jesús y María 운영재단",
+      "url": "https://aspacenavarra.org/pamplona/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "팜플로나 대성당 — 미사 시간",
+      "url": "https://www.catedraldepamplona.com/catedral/horarios-de-culto/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "로그로뇨 — 시립 알베르게",
+      "url": "https://logrono.es/-/albergue-municipal-de-peregrinos",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "로그로뇨 — 레돈다 공동성당 미사 안내",
+      "url": "https://misas.org/p/concatedral-de-santa-maria-de-la-redonda-logrono",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "산토 도밍고 — Cofradía del Santo 알베르게",
+      "url": "https://www.alberguecofradiadelsanto.com/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "산토 도밍고 — 대성당 공식",
+      "url": "https://catedralsantodomingo.org/monumentos/catedral",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "부르고스 — 시립 알베르게(시청)",
+      "url": "https://www.aytoburgos.es/-/albergue-municipal-de-peregrinos-de-burgos",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "부르고스 — 대성당 미사(대교구)",
+      "url": "https://www.archiburgos.es/parroquias/catedral-de-santa-maria-burgos",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "레온 — Carbajalas 알베르게 공식",
+      "url": "https://alberguesleon.com/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "레온 — 대성당 미사",
+      "url": "https://catedraldeleon.org/el-culto/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "레온 — 교구 순례자 미사 안내",
+      "url": "https://diocesisdeleon.org/camino-de-santiago/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "아스토르가 — 교구 미사 시간",
+      "url": "https://www.diocesisastorga.es/actualidad/horario-de-misas",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "아스토르가 — 가우디 주교궁(관광청)",
+      "url": "https://turismoastorga.es/museo-de-los-caminos/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "사리아 — 알베르게 안내",
+      "url": "https://www.caminosleeps.com/en/towns/sarria.html",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "사리아 — Monasterio de la Magdalena 공식",
+      "url": "https://monasteriodelamagdalena.com/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "루고 교구 — 순례길 미사 일정 정리",
+      "url": "http://www.castroalba.es/caminodesantiago/misas-en-el-camino-diocesis-de-lugo/",
+      "checked": "2026-12-22"
+    },
+    {
+      "label": "산티아고 미사·보타후메이로 정리(2026-12-17 갱신)",
+      "url": "https://santiago.es/que-ver/catedral/misas",
+      "checked": "2026-12-22"
+    }
+  ]
+}

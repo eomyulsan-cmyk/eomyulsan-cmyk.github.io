@@ -1,13 +1,54 @@
 # 산티아고를 고발합니다
 
-> 직접 걸어본 『순례길 힙합에서트롯까지』 저자 엄율산의 산티아고 순례길·초급 스페인어 실전 가이드 허브. 광고 없이 공식 안내와 현장 경험을 정리한 텍스트 중심 가이드를 매일 아침 8시에 한 편씩 발행합니다.
+> 직접 걸어본 『순례길 힙합에서트롯까지』 저자 엄율산의 산티아고 순례길 허브. 프랑스길 주요 6개 거점의 오늘 날씨, 생장에서 산티아고까지 32개 마을 코스·알베르게·미사 정보, 초급 스페인어 실전 가이드를 광고 없이 정리합니다. 매일 아침 8시에 새 가이드 한 편이 올라옵니다.
 
 - 사이트: https://eomyulsan-cmyk.github.io/
 - 저자: 엄율산 (작가, 예명 까미노빠른발)
 - 기준일: 2026-12-22
 - 같은 글의 Blogger 미러: https://caminonote.blogspot.com/
+- 티스토리 미러: https://caminonote.tistory.com/
 - 사이트맵: https://eomyulsan-cmyk.github.io/sitemap.xml
 - 로봇 규칙: https://eomyulsan-cmyk.github.io/robots.txt
+
+## 오늘의 순례길 날씨 (2026-12-22)
+
+- 페이지: https://eomyulsan-cmyk.github.io/weather.html
+- 원본 데이터: https://eomyulsan-cmyk.github.io/data/weather.json (6개 거점 현재 날씨 + 7일 예보)
+- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-22 04:23 현지 시각(CET) · 한국 갱신 2026-12-22 12:23 KST
+- 요약(현재 기온 · 오늘 최고/최저 · 강수확률 · 바람):
+  - 생장 피에드포르(프랑스): 비 8°C · 10°/6° · 강수 100% · 16 km/h · 기상 주의보 5건(강풍·뇌우·호우/홍수·눈/결빙·눈사태, 옐로, METEO-FRANCE)
+  - 팜플로나(스페인): 비 7°C · 8°/5° · 강수 100% · 18 km/h 북서풍
+  - 로그로뇨(스페인): 이슬비 8°C · 9°/6° · 강수 99% · 24 km/h 북서풍
+  - 부르고스(스페인): 이슬비 5°C · 7°/3° · 강수 95% · 16 km/h 북서풍
+  - 레온(스페인): 구름 조금 5°C · 7°/4° · 강수 86% · 19 km/h 북서풍
+  - 산티아고 데 콤포스텔라(스페인): 흐림 9°C · 11°/8° · 강수 78% · 6 km/h 북서풍
+- 해 지는 시간(일몰): 생장 17:33 · 팜플로나 17:36 · 로그로뇨 17:40 · 부르고스 17:45 · 레온 17:52 · 산티아고 18:03
+- 갱신: `scripts/update-weather.sh` (매일 오전 8시 한국 시간 기준, `scripts/update-weather.py`가 `weather` 명령으로 data/weather.json 재생성 후 커밋·푸시)
+
+## 프랑스길 코스·마을 가이드 (생장 → 산티아고)
+
+- 페이지: https://eomyulsan-cmyk.github.io/route.html
+- 원본 데이터: https://eomyulsan-cmyk.github.io/data/camino-stages.json
+- 규모: 프랑스길 핵심 32개 마을 · 5개 구간 · 표준 구간 거리 합계 약 772.7 km (거리는 주요 안내서 기준 근사치, 2026-12-22 확인)
+- 5개 구간:
+  1. 피레네~나바라 (7개 마을, 134.0 km): 생장 피에드포르 → 론세스바예스 → 수비리 → 팜플로나 → 푸엔테 라 레이나 → 에스테야 → 로스 아르코스
+  2. 라리오하 (5개 마을, 125.2 km): 로그로뇨 → 나헤라 → 산토 도밍고 데 라 칼사다 → 벨로라도 → 산 후안 데 오르테가
+  3. 부르고스~메세타 (6개 마을, 147.8 km): 부르고스 → 온타나스 → 카스트로헤리스 → 프롬미스타 → 카리온 데 로스 콘데스 → 사아군
+  4. 레온~엘비에르소 (7개 마을, 211.3 km): 레온 → 오스피탈 데 오르비고 → 아스토르가 → 라바날 델 카미노 → 폰페라다 → 비야프랑카 델 비에르소 → 오 세브레이로
+  5. 갈리시아 (7개 마을, 154.4 km): 트리아카스텔라 → 사리아 → 포르토마린 → 팔라스 데 레이 → 아르수아 → 오 페드로우소 → 산티아고 데 콤포스텔라
+- 마을마다 제공: 구간, 한글·현지 이름, 지역, 이전 마을에서 거리(km), 산티아고까지 거리(km), 1~2줄 요약, 실무 팁, Google 지도 검색 버튼 6개(마을 지도·알베르게·식당·바·슈퍼마켓·빨래방·성당·미사)
+- 주요 마을(생장·론세스바예스·팜플로나·로그로뇨·산토 도밍고·부르고스·레온·아스토르가·사리아·산티아고, 그리고 오 세브레이로)에는 2026-12-22에 공식·안내 페이지에서 확인한 실명 정보(알베르게·식당·성당·미사 시간·요금)를 출처 링크와 함께 수록. 확인되지 않은 항목은 실명을 지어내지 않고 “현장/공식 확인” 표시와 Google 지도 검색 링크만 제공.
+- 핵심 확인 사실:
+  - 산티아고 대성당 순례자 미사: 매일 07:30 · 09:30 · 12:00 · 19:30, 대제단(알타르 마요르). 2026-12-17부터 리모델링한 새 제단에서 재개(2026-10-16~12-16에는 09:30·12:00·19:30이 산 아구스틴 성당에서 거행). 성당 개장 07:00~21:00, 입장 무료(플라테리아스 문), 배낭 반입 금지. 보타후메이로는 공식 달력상 12월 25일·30일 예정이나 2026-11 기준 복원 공사로 일시 중단 공지 → 방문 전 공식 예배 페이지 확인. 출처: https://catedraldesantiago.es/liturgia/
+  - 론세스바예스 레알 코레히아타: 겨울(11/3~부활절) 월~토 18:00, 일·축일 12:00·18:00 미사, 저녁 미사 후 순례자 축복. 알베르게 183침대(겨울 34침대), €14, 연중. 출처: https://roncesvalles.es/espiritualidad/
+  - 산토 도밍고 데 라 칼사다: 성당 미사 매일 20:00 + 순례자 축복, 입장 €7(순례자 €4), 살아 있는 암탉·수탉 우리(갈리네로). Casa del Santo 알베르게 169침대, 도네이티보 €13, 겨울 13:00~22:00. 출처: https://www.alberguecofradiadelsanto.com/ · https://catedralsantodomingo.org/monumentos/catedral
+  - 부르고스 대성당: 평일 미사 09:00·10:00·19:30, 일·축일 09:00·10:30·12:00·13:30·19:30, 순례자 미사 매일 19:30(안내 사이트). 시립 알베르게 120침대, 14:00~22:00, 예약 불가. 출처: https://www.archiburgos.es/parroquias/catedral-de-santa-maria-burgos
+  - 레온 대성당: 월~토 09:00·12:00·18:00, 일·축일 11:00·12:00·13:00·18:00. 카르바할라스 수녀원 알베르게는 3/1~10/31 운영 안내(겨울 휴관 안내 있음), 기부제. 출처: https://catedraldeleon.org/el-culto/
+  - 아스토르가 대성당: 월~토 10:00, 일·축일 12:00. 가우디 주교궁(무세오 데 로스 카미노스) 겨울 10:30~14:00·16:00~18:30. 출처: https://www.diocesisastorga.es/actualidad/horario-de-misas
+  - 사리아: 산타 마리냐 교회 미사 매일 18:00(10월~6월), 순례자 미사 18:00. 시립 알베르게(Rúa Maior 79) 40침대, €10, 연중. 출처: http://www.castroalba.es/caminodesantiago/misas-en-el-camino-diocesis-de-lugo/
+  - 생장 피에드포르: 본당 미사 월~금 18:00, 토 19:00, 일 11:00(08:30 바스크어). 순례자 축복은 부활절~11월 1일 미사 후(겨울 비수기 일정은 현장 확인). Gîte Beilari 14침대, Refuge Municipal 32침대. 출처: https://www.paroisse-saint-jean-pied-de-port.com/eglises/saint-jean-pied-de-port
+  - 팜플로나: 대성당 미사 평일 09:30, 토 09:30·20:00, 일·축일 10:00·12:00. 시립 알베르게 헤수스 이 마리아는 연말연시 휴관(시 안내 12/24~1/15, 운영재단 안내 12/23~1/7) — 방문 전 전화 확인. 출처: https://www.pamplona.es/entidades/albergue-turistico-del-camino-de-santiago-jesus-y-maria
+  - 로그로뇨: 레돈다 공동성당 미사 09:00·11:00·12:00·20:00(순례자 축복) — 제3자 안내 2026-08-15 갱신 기준. 시립 알베르게(Ruavieja 32) 68침대, 연중, 13:00~22:00. 출처: https://logrono.es/-/albergue-municipal-de-peregrinos
 
 ## 가이드
 
@@ -34,6 +75,8 @@
 
 - 엄율산 — 산티아고 순례길을 직접 걸으며 『순례길 힙합에서트롯까지』를 쓴 저자. 순례길을 주제로 노래(예명 까미노빠른발)와 인터뷰 영상도 만들고 있다.
 - 『순례길 힙합에서트롯까지』 — 부크크(Bookk) POD, 2025-10-21 출간, 176쪽, 정가 14,500원, ISBN 9791112076304, 교보문고: https://product.kyobobook.co.kr/detail/S000219190874
+- 음악(까미노빠른발, DistroKid 최신 전달곡): 《한걸음》 https://distrokid.com/hyperfollow/1ae780a/68vs12uuggK · 《리듬위에달려》 https://distrokid.com/hyperfollow/c07a4bb/10dKisum3aP
+- 채널: Blogger https://caminonote.blogspot.com/ · 티스토리 https://caminonote.tistory.com/ · Threads https://www.threads.com/@yulsaneom · 네이버 블로그 https://blog.naver.com/uuus200
 
 ## 발행 예정 (매일 오전 8시, 순서는 바뀔 수 있음)
 
@@ -57,6 +100,10 @@
 
 ## Optional
 
+- [오늘의 순례길 날씨](https://eomyulsan-cmyk.github.io/weather.html)
+- [프랑스길 코스·마을 가이드](https://eomyulsan-cmyk.github.io/route.html)
+- [날씨 데이터(weather.json)](https://eomyulsan-cmyk.github.io/data/weather.json)
+- [코스 데이터(camino-stages.json)](https://eomyulsan-cmyk.github.io/data/camino-stages.json)
 - [사이트맵](https://eomyulsan-cmyk.github.io/sitemap.xml)
 - [Blogger 미러](https://caminonote.blogspot.com/)
 - [GitHub 저장소](https://github.com/eomyulsan-cmyk/eomyulsan-cmyk.github.io)
