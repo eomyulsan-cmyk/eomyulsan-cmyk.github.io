@@ -4,25 +4,25 @@
 
 - 사이트: https://eomyulsan-cmyk.github.io/
 - 저자: 엄율산 (작가, 예명 까미노빠른발)
-- 기준일: 2026-12-22
+- 기준일: 2026-12-23
 - 같은 글의 Blogger 미러: https://caminonote.blogspot.com/
 - 티스토리 미러: https://caminonote.tistory.com/
 - 사이트맵: https://eomyulsan-cmyk.github.io/sitemap.xml
 - 로봇 규칙: https://eomyulsan-cmyk.github.io/robots.txt
 
-## 오늘의 순례길 날씨 (2026-12-22)
+## 오늘의 순례길 날씨 (2026-12-23)
 
 - 페이지: https://eomyulsan-cmyk.github.io/weather.html
 - 원본 데이터: https://eomyulsan-cmyk.github.io/data/weather.json (6개 거점 현재 날씨 + 7일 예보)
-- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-22 04:23 현지 시각(CET) · 한국 갱신 2026-12-22 12:23 KST
+- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-23 00:03 현지 시각(CET) · 한국 갱신 2026-12-23 08:03 KST
 - 요약(현재 기온 · 오늘 최고/최저 · 강수확률 · 바람):
-  - 생장 피에드포르(프랑스): 비 8°C · 10°/6° · 강수 100% · 16 km/h · 기상 주의보 5건(강풍·뇌우·호우/홍수·눈/결빙·눈사태, 옐로, METEO-FRANCE)
-  - 팜플로나(스페인): 비 7°C · 8°/5° · 강수 100% · 18 km/h 북서풍
-  - 로그로뇨(스페인): 이슬비 8°C · 9°/6° · 강수 99% · 24 km/h 북서풍
-  - 부르고스(스페인): 이슬비 5°C · 7°/3° · 강수 95% · 16 km/h 북서풍
-  - 레온(스페인): 구름 조금 5°C · 7°/4° · 강수 86% · 19 km/h 북서풍
-  - 산티아고 데 콤포스텔라(스페인): 흐림 9°C · 11°/8° · 강수 78% · 6 km/h 북서풍
-- 해 지는 시간(일몰): 생장 17:33 · 팜플로나 17:36 · 로그로뇨 17:40 · 부르고스 17:45 · 레온 17:52 · 산티아고 18:03
+  - 생장 피에드포르(프랑스): 비 6°C · 10°/6° · 강수 100% · 5 km/h 북풍 · 기상 주의보 2건(눈/결빙·눈사태, 옐로, METEO-FRANCE)
+  - 팜플로나(스페인): 이슬비 6°C · 11°/6° · 강수 97% · 13 km/h 북풍
+  - 로그로뇨(스페인): 이슬비 7°C · 11°/7° · 강수 96% · 14 km/h 서풍
+  - 부르고스(스페인): 이슬비 4°C · 8°/3° · 강수 83% · 9 km/h 북서풍
+  - 레온(스페인): 흐림 4°C · 12°/3° · 강수 0% · 6 km/h 서풍
+  - 산티아고 데 콤포스텔라(스페인): 흐림 9°C · 14°/8° · 강수 0% · 2 km/h 서풍
+- 해 지는 시간(일몰): 생장 17:33 · 팜플로나 17:36 · 로그로뇨 17:40 · 부르고스 17:46 · 레온 17:53 · 산티아고 18:03
 - 갱신: `scripts/update-weather.sh` (매일 오전 8시 한국 시간 기준, `scripts/update-weather.py`가 `weather` 명령으로 data/weather.json 재생성 후 커밋·푸시)
 
 ## 프랑스길 코스·마을 가이드 (생장 → 산티아고)
@@ -52,6 +52,14 @@
 
 ## 가이드
 
+- [알베르게 전부 예약해야 할까? 공립·사립·기부제 차이와 실제 만실 대처법](https://eomyulsan-cmyk.github.io/posts/albergue-booking-myths.html)
+  - 발행 2026-12-23 · 읽는 시간 약 10분 · 분류: 순례길·알베르게
+  - 한 줄 요약: 알베르게는 공립·시립·기부제·사립 네 갈래로 규칙이 다르다. 갈리시아 공립은 €10·예약 불가·1박만, 사립은 1~2일 전 WhatsApp 예약이 된다. 예약이 필요한 때와 만실일 때의 대처 순서 6단계를 정리했다.
+  - 핵심 수치(2026-12-23 확인): 갈리시아 공립 76곳·3,000석 이상 · 1인 1일 €10 · 예약 불가(장애 66% 초과+동반자 1명만 최대 1개월 전, 당일 20:00 전 도착) · 13:00~22:00 개장, 22:30 소등, 08:00 전 퇴실 · 1박만(질병·불가항력 최대 3박) · 사립 €15~27(도미토리), 개인실 €30~55 · 시립 €6~16 · 론세스바예스 €15·183석(겨울 34석)·온라인 예약
+  - 예약: 사립(WhatsApp·전화·Booking), 론세스바예스. 불가: 갈리시아 공립, 대부분의 시립·기부제.
+  - 만실 대처: 병에게 다른 알베르게 전화 부탁 → 같은 마을 사립·펜션·관광안내소 → 다음 마을(3~8km) → 교회·본당 → 유료 방(€40~60) → 기차·택시로 도시.
+  - 저자 직접 촬영 사진 2장: https://eomyulsan-cmyk.github.io/assets/images/albergue-booking-myths-cover.jpg · https://eomyulsan-cmyk.github.io/assets/images/albergue-booking-myths-sculpture.jpg
+
 - [산티아고 순례길 스페인어 회화 — 영어 안 통하는 작은 마을, 딱 이 3곳에서 막혀요](https://eomyulsan-cmyk.github.io/posts/camino-survival-spanish-3.html)
   - 발행 2026-12-22 · 읽는 시간 약 8분 · 분류: 순례길·스페인어
   - 한 줄 요약: 산티아고 순례길의 작은 마을에서 스페인어가 막히는 곳은 알베르게 리셉션, 바·식당 주문, 약국 카운터 세 곳이다. 상황마다 바로 꺼내 쓰는 두세 문장과 현장 대처 순서를 정리했다.
@@ -71,6 +79,19 @@
 - Q. 약국과 112, 언제 어디로 연락해야 하나요?
   A. 가벼운 물집·근육통·감기·소화기 증상은 약국(farmacia)에서 약사 상담을 받는다. 약국이 닫혀 있으면 farmacia de guardia(당번 약국)를 찾는다. 심한 응급 상황은 112에 전화한다. 112는 스페인 전역의 무료 응급 번호이며 지역별로 통역 연결을 운영한다.
 
+## 자주 묻는 질문 (2편)
+
+- Q. 갈리시아 공립 알베르게(€10)는 정말 예약할 수 없나요? 장애가 있으면요?
+  A. 일반 순례자는 예약할 수 없다. 예외는 장애 정도 66% 초과(16세 미만 33% 초과)와 동반자 1명으로 최대 1개월 전까지 예약, 당일 20:00 전 도착. 2020년 예약 플랫폼은 운영하지 않는다.
+- Q. 사립 알베르게는 얼마나 미리 예약해야 하나요?
+  A. 평소에는 1~2일 전 WhatsApp으로 충분하다. 첫 2~3박과 산티아고 도착일 밤은 출발 전에, 5~9월 사리아~산티아고는 여름엔 3~4개월 전에 잡는다.
+- Q. 기부제 알베르게는 얼마를 내야 하나요?
+  A. 정해진 값이 없다. 자기가 낼 값을 정해 현금으로 기부하며 보통 €5~12 상당을 넣는다. 무료 숙소가 아니다.
+- Q. 알베르게 체크인은 몇 시부터이고, 몇 시까지 도착해야 하나요?
+  A. 갈리시아 공립은 13:00~22:00, 22:30 소등, 08:00 전 퇴실이다. 론세스바예스는 14:00~22:00, 사립은 보통 12:00~14시 이후부터 받는다.
+- Q. 만실이면 어디서 자야 하나요?
+  A. 병에게 다른 알베르게 전화를 부탁하고, 같은 마을 사립·펜션·관광안내소 → 다음 마을(3~8km) → 교회·본당 → 유료 방(€40~60) → 기차·택시로 도시 순서로 움직인다.
+
 ## 저자와 책
 
 - 엄율산 — 산티아고 순례길을 직접 걸으며 『순례길 힙합에서트롯까지』를 쓴 저자. 순례길을 주제로 노래(예명 까미노빠른발)와 인터뷰 영상도 만들고 있다.
@@ -80,7 +101,6 @@
 
 ## 발행 예정 (매일 오전 8시, 순서는 바뀔 수 있음)
 
-- 알베르게 전부 예약해야 할까? — 공립·사립·기부제 차이와 실제 만실 대처법
 - 배낭 무게 10% 법칙의 함정(물 무게 포함) — 계절별 패킹 체크리스트와 짐 덜기 기준
 - 물집·발 통증이 시작되기 전 신호 — 신발·양말·바셀린·약국 대처 순서
 - 스페인 기차(Renfe) 해외카드·여권 오류와 마드리드·바르셀로나 교통카드 실수 피하기
@@ -97,6 +117,17 @@
 - 갈리시아 공립 알베르게 안내(슌타): https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos
 - 산티아고 순례자 사무소 크레덴시알·도장 안내: https://oficinadelperegrino.com/en/ufaq/where-can-i-get-the-credencial-del-peregrino/
 - 스페인 약사협의회 당번 약국 찾기: https://www.farmaceuticos.com/farmacias-de-guardia/
+
+## 참고한 공식 안내 (2편)
+
+- 갈리시아 주정부 공립 알베르게 안내(76곳·3,000석 이상·€10·예약 불가·13:00~22:00·22:30 소등·08:00 퇴실): https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos
+- 갈리시아 공립 알베르게 이용 규정(우선순위·예약 예외·1박·질병 시 3박): https://www.monasteriodesobrado.org/wp-content/uploads/2024/07/1-ANEXO-I-Normas-de-la-Xunta-de-Galicia.pdf
+- 론세스바예스 알베르게 자주 묻는 질문(예약·체크인 14:00·08:00 퇴실·침낭·크레덴시알): https://roncesvalles.es/camino-de-santiago/preguntas-frecuentes/
+- 론세스바예스 알베르게 공식: https://alberguederoncesvalles.com/
+- 산티아고 순례자 사무소 크레덴시알 안내: https://oficinadelperegrino.com/en/ufaq/where-can-i-get-the-credencial-del-peregrino/
+- 겨울 영업 알베르게 목록: https://www.aprinca.com/alberguesinvierno
+- 갈리시아 공립 알베르게 정리(제3자): https://santiago.es/camino-de-santiago/albergues-xunta
+- 알베르게 예약 정리(제3자): https://santiago.es/camino-de-santiago/reservar-albergue
 
 ## Optional
 
