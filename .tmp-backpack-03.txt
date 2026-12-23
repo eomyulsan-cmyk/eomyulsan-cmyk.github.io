@@ -1,0 +1,358 @@
+<div id="article" lang="ko" style="font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;font-size:16px;line-height:1.8;color:#1f2937;word-break:keep-all;overflow-wrap:anywhere;max-width:760px;margin:0 auto;text-align:left;">
+<p style="margin:0 0 6px;font-size:18px;line-height:1.55;font-weight:700;color:#374151;">70kg이면 7kg? 물 1.5L를 채우면 남는 예산은 5.5kg입니다. 체중별 목표 무게 계산, 계절별 체크리스트, 물·우체국 기준까지</p>
+<p style="margin:0 0 20px;font-size:13px;color:#6b7280;">기준일 <time datetime="2026-12-24">2026-12-24</time> · 글 <a href="#author" style="color:#1d4ed8;text-decoration:underline;">엄율산</a> · 읽는 시간 약 10분</p>
+<div id="tldr" style="margin:0 0 22px;padding:16px 18px;border:1px solid #fcd34d;border-left:5px solid #d97706;border-radius:8px;background:#fffbeb;"><p style="margin:0 0 6px;font-size:13px;font-weight:800;letter-spacing:.08em;color:#92400e;">TL;DR · 3줄 직답</p><p style="margin:0;font-size:16px;font-weight:600;line-height:1.75;color:#1f2937;">10% 법칙은 공식 규정이 아니라 <strong>눈금자</strong>입니다. 체중 70kg이면 총 7kg이고 그 안에 <strong>물 1L(1kg)까지 들어갑니다</strong> — 물 1.5L를 채우면 배낭·침낭·옷·세면도구를 모두 합쳐 5.5kg 안에 넣어야 합니다. 그래서 순서는 '물은 줄이지 말고 짐을 줄인다 → 물을 채운 상태로 전체 무게를 잰다'입니다. 겨울은 10%를 지키기 어렵고, 산티아고 관광청 공식 안내도 <strong>여성 8kg·남성 10kg</strong>을 상한으로 둡니다.</p></div>
+<figure style="margin:0 0 22px;padding:0;"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgD7YYuMweRrCqOvDDUPdQ8eQMzRzjM3r0q3Q56i0T5xcrgnD2K4s51Fi2ts44bOpsXPes2tPldOqwchokl5uYmcA2UtARIV54Fj3ElaI9gb6iQxY7WxoSKRAj4XdTE9U0CEMCuusLQc_txb9-WOEzPfDi133vfCe5Ll7qaBuKcg2Y0vi72BQSgTG9A6woS/s1600/118-perdon-stone-monument-red-backpack.jpg" alt="용서의 언덕(알토 델 페르돈) 석조 기념비 앞에 세워 둔 빨간 배낭" width="491" height="1200" style="width:100%;max-width:380px;height:auto;border-radius:10px;display:block;margin:0 auto;"><figcaption style="margin:8px 0 0;font-size:13px;line-height:1.5;color:#6b7280;text-align:center;">용서의 언덕(알토 델 페르돈) 석조 기념비 앞에 세워 둔 빨간 배낭 · 옆 주머니의 물병까지 · 저자 직접 촬영</figcaption></figure>
+<p style="margin:0 0 14px;">산티아고 순례길 준비에서 가장 먼저 나오는 숫자가 "배낭 무게는 체중의 10%"입니다. 70kg이면 7kg, 60kg이면 6kg. 그런데 막상 짐을 싸서 저울에 올리면 대개 10kg을 넘깁니다. 이유는 대개 하나입니다. <strong>10%가 물과 간식까지 포함한 '들고 나서는 무게'라는 점</strong>을 잊는다는 것입니다.</p>
+<p style="margin:0 0 14px;">물 1L는 1kg입니다. 70kg인 사람이 1.5L 물병을 채워 넣으면, 배낭과 침낭과 옷과 세면도구를 모두 합쳐 <strong>5.5kg 안에</strong> 넣어야 10%가 됩니다. 2L를 채우면 남는 예산은 5.0kg입니다. "10%를 맞췄는데 왜 무겁지" 하는 순간이 바로 이 지점입니다.</p>
+<p style="margin:0 0 14px;">이 글은 2026년 12월 24일 기준으로 산티아고 관광청 공식 안내, 영국·미국 순례자 협회, 스페인 우체국(코레오스), 나바라 주정부 안내를 확인해, ① 10% 법칙의 함정 5가지 ② 내 목표 무게를 계산하는 법 ③ 계절별 패킹 체크리스트 ④ 물 무게와 급수 기준 ⑤ 짐 덜기 기준과 보내기 ⑥ 출발 전 무게 테스트를 정리했습니다. 결론은 숫자를 깎으라는 것이 아니라, <strong>물은 줄이지 말고 짐을 줄이라</strong>는 것입니다.</p>
+<nav aria-label="목차" style="margin:0 0 28px;padding:14px 18px;border:1px solid #e5e7eb;border-radius:8px;background:#f9fafb;"><p style="margin:0 0 6px;font-size:14px;font-weight:800;color:#111827;">목차</p><ol style="margin:0;padding-left:20px;font-size:15px;line-height:1.9;"><li style="margin:2px 0;"><a href="#how-to-read" style="color:#1d4ed8;text-decoration:none;">이 글을 읽는 법</a></li><li style="margin:2px 0;"><a href="#quick-summary" style="color:#1d4ed8;text-decoration:none;">한눈에 보는 핵심 요약</a></li><li style="margin:2px 0;"><a href="#traps" style="color:#1d4ed8;text-decoration:none;">① 10% 법칙의 함정 5가지</a></li><li style="margin:2px 0;"><a href="#target-weight" style="color:#1d4ed8;text-decoration:none;">② 내 목표 무게 계산 3단계</a></li><li style="margin:2px 0;"><a href="#seasonal-checklist" style="color:#1d4ed8;text-decoration:none;">③ 계절별 패킹 체크리스트</a></li><li style="margin:2px 0;"><a href="#water" style="color:#1d4ed8;text-decoration:none;">④ 물 무게와 급수 기준 — 얼마나 들고 다닐까</a></li><li style="margin:2px 0;"><a href="#cut-weight" style="color:#1d4ed8;text-decoration:none;">⑤ 짐 덜기 기준 — 무엇을 남기고 무엇을 빼나</a></li><li style="margin:2px 0;"><a href="#test-weigh" style="color:#1d4ed8;text-decoration:none;">⑥ 출발 전 무게 테스트</a></li><li style="margin:2px 0;"><a href="#myths" style="color:#1d4ed8;text-decoration:none;">흔한 오해 3가지</a></li><li style="margin:2px 0;"><a href="#faq" style="color:#1d4ed8;text-decoration:none;">자주 묻는 질문 (FAQ)</a></li><li style="margin:2px 0;"><a href="#author" style="color:#1d4ed8;text-decoration:none;">저자 소개</a></li><li style="margin:2px 0;"><a href="#sources" style="color:#1d4ed8;text-decoration:none;">참고한 공식 안내</a></li></ol></nav>
+<h2 id="how-to-read" style="margin:46px 0 14px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:22px;line-height:1.4;font-weight:800;color:#111827;">이 글을 읽는 법</h2>
+<ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;"><strong>먼저 결론부터:</strong> 목표 무게는 "체중의 10% 이하, 물·간식 포함"입니다. 물을 채운 상태로 재고, 넘으면 물이 아니라 다른 짐을 뺍니다.</li><li style="margin:6px 0;"><strong>기관마다 표현이 조금씩 다릅니다.</strong> 10%, 10~15%, "여성 8kg·남성 10kg 상한"이 섞여 있습니다. 이 글은 그 차이를 같이 적고, 가장 보수적인 값을 기준으로 권장합니다.</li><li style="margin:6px 0;"><strong>무게 단위:</strong> g, kg. 1L 물 = 1kg. 입고 신은 신발·옷은 보통 '배낭 무게'에서 빼고 셉니다.</li><li style="margin:6px 0;"><strong>범위:</strong> 프랑스길(생장 피에드포르 → 산티아고)을 기준으로 썼습니다. 다른 길도 뼈대는 같습니다.</li><li style="margin:6px 0;"><strong>계절 구분:</strong> 봄 3~5월 · 여름 6~8월 · 가을 9~10월 · 겨울 11~2월. 날씨와 알베르게 영업은 해마다 다르니 출발 전에 예보와 숙소를 다시 확인하세요.</li></ul>
+<h2 id="quick-summary" style="margin:46px 0 14px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:22px;line-height:1.4;font-weight:800;color:#111827;">한눈에 보는 핵심 요약</h2>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 18px;border:1px solid #e5e7eb;border-radius:8px;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;min-width:600px;">
+<thead><tr><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">체중</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">10% 계산</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">이 글의 권장 목표(물·간식 포함)</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">메모</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">50kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">5.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">4.5~5.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">10%가 가장 빡빡한 체중. 물 1L면 나머지 4kg</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">60kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">6.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">5.5~6.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">물 1.5L면 나머지 4.5kg</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">70kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">7.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">6.5~7.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">가장 흔한 기준. 물 1.5L면 나머지 5.5kg</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">80kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">8.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">7.5~8.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">10%를 다 채우지 않아도 충분</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">90kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">9.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">8.0~8.5kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">10%보다 8~9kg 상한을 우선</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">100kg 이상</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">10.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">8.0~9.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">공식 안내도 여성 8kg·남성 10kg이 상한</td></tr>
+</tbody></table></div>
+<p style="margin:0 0 14px;">가장 먼저 기억할 6가지:</p>
+<ol style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;"><strong>10%는 공식 규정이 아니라 눈금자</strong>입니다. 산티아고 관광청은 "체중의 10%, 어쨌든 여성 8kg·남성 10kg을 넘지 말 것"을 정상 한도로 안내합니다.</li><li style="margin:6px 0;"><strong>10%에는 물·간식이 포함</strong>됩니다. 물 1L = 1kg. 70kg가 1.5kg의 물을 들면 나머지 예산은 5.5kg입니다.</li><li style="margin:6px 0;">계산식은 <strong>기본 무게 = 목표(10%) − 물 − 간식</strong>입니다. 기본 무게에는 배낭 자체도 들어갑니다.</li><li style="margin:6px 0;"><strong>겨울은 10%를 지키기 어렵습니다.</strong> 보온 옷과 침낭 때문에 환절기보다 약 1.5~2kg 늘어납니다. 안전 장비를 빼서 숫자를 맞추지 말고, 하루 거리를 줄이세요.</li><li style="margin:6px 0;"><strong>물은 줄이지 말고 짐을 줄이세요.</strong> 프랑스길 대부분은 1L 이하로 충분하고, 피레네·메세타·더운 날은 1.5~2L를 들고 갑니다.</li><li style="margin:6px 0;"><strong>무게보다 '어디에 걸리나'가 중요합니다.</strong> 힙벨트로 엉덩이에 싣고, 무거운 것일수록 등 가까이에 넣습니다.</li></ol>
+<h2 id="traps" style="margin:46px 0 14px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:22px;line-height:1.4;font-weight:800;color:#111827;">① 10% 법칙의 함정 5가지</h2>
+<figure style="margin:22px 0 26px;padding:0;"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKvNQnoAsO12jhQ62lUukn0ADKwuytn3ec9bBiG-wAzGfr4x461ESpr1iB3zxSklvit2FYyQWXKKk04whLD51VBfB-k_Y0ZgwS2CTpd-181_F8L16S_bvG9qPgQtBtrDAfsui_1l7EKjmP9RN2JIf1wThL_7np5x_PRxpTkpAeDBqCLCJuGiEfvLFyaUD0/s1600/116-perdon-iron-pilgrims-cover.jpg" alt="용서의 언덕(알토 델 페르돈)의 철제 순례자 행렬 조각상과 풍력발전기" width="1200" height="491" style="width:100%;max-width:100%;height:auto;border-radius:10px;display:block;margin:0 auto;"><figcaption style="margin:8px 0 0;font-size:13px;line-height:1.5;color:#6b7280;text-align:center;">용서의 언덕 철제 순례자 행렬 조각상(빈센테 갈베테, 1996) · 저자 직접 촬영</figcaption></figure>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">함정 1. 물은 무게 0이 아니다 — 1L = 1kg</h3>
+<p style="margin:0 0 14px;">배낭을 잴 때 물병을 비워 두고 재는 사람이 많습니다. 그렇게 잰 7kg은 출발하는 순간 8.5kg이 됩니다. 물 1.5L는 1.5kg, 2L는 2kg이고, 물병 자체의 무게도 조금 붙습니다.</p>
+<ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;">70kg × 10% = 7kg. 여기서 물 1.5L(1.5kg)와 간식 0.2kg을 빼면 <strong>배낭·침낭·옷·세면도구·전자기기를 모두 합쳐 5.3kg</strong>입니다.</li><li style="margin:6px 0;">2L 물병을 가득 채우는 날이면 남는 예산은 5.0kg입니다.</li><li style="margin:6px 0;">물을 덜 채워 숫자를 맞추면 탈수와 두통 위험이 커집니다. <strong>줄일 것은 물의 양이 아니라 다른 짐</strong>입니다. 물은 급수대와 가게가 있는 마을마다 채운다고 생각하세요.</li></ul>
+<p style="margin:0 0 14px;">영국 순례자 협회(CSJ)는 "1L 물이 1kg이라는 점을 고려하라"고 명시하고, 물·음식을 뺀 기본 무게(배낭 자체 포함)를 7~10kg으로 따로 제시합니다. 반면 산티아고 관광청과 미국 순례자 협회는 물·간식을 포함한 배낭 무게로 10%를 말합니다. 출처마다 어디까지 세는지가 다르니, <strong>"들고 나서는 총무게"로 통일해서 재는 것</strong>이 가장 안전합니다.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">함정 2. 기관마다 기준이 다르다 — 10% vs 10~15% vs 8·10kg 상한</h3>
+<p style="margin:0 0 14px;">"배낭 10% 법칙"은 법이나 규정이 아닙니다. 안내 기관마다 표현이 이렇게 다릅니다.</p>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 18px;border:1px solid #e5e7eb;border-radius:8px;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;min-width:500px;">
+<thead><tr><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">출처</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">기준</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">함께 적힌 내용</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">산티아고 관광청(SantiagoTurismo)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>체중의 10%</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">어쨌든 <strong>여성 8kg·남성 10kg</strong>을 넘지 말 것. 배낭은 약 40L, 무거운 것은 등 가까이</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">영국 순례자 협회(CSJ)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>10~15%</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">의심스러우면 빼라. 물·음식 뺀 기본 무게 7~10kg(배낭 포함). 물 1L=1kg 고려</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">미국 순례자 협회(American Pilgrims)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>약 10%</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">"hard and fast rule"은 아니고 과적을 막는 눈금. 배낭 33~40L. 한 벌 빨고·한 벌 입고·한 벌 예비</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">제3자 패킹 가이드 다수</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>10%, 물·간식 포함</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">70kg이면 7kg. 90kg이 넘어도 8~9kg을 넘기지 말 것</td></tr>
+</tbody></table></div>
+<p style="margin:0 0 14px;">숫자가 다른 이유는 전제가 다르기 때문입니다. CSJ의 "기본 무게 7~10kg"은 물·음식 없이 잰 값이라, 70kg 걸음이에게 물 1.5L를 더하면 8.5~11.5kg(12~16%)이 됩니다. 반대로 "10%, 물 포함" 기준을 50kg 걸음이에게 그대로 적용하면 총 5kg이라 매우 빡빡합니다.</p>
+<p style="margin:0 0 14px;">그래서 실무에서는 이렇게 정리하는 것이 안전합니다.</p>
+<ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;"><strong>상한:</strong> 체중의 10%, 그리고 여성 8kg·남성 10kg.</li><li style="margin:6px 0;"><strong>작은 체구:</strong> 10%가 너무 빡빡하면 10~12%까지 봐주되, 8kg 상한은 넘기지 않기.</li><li style="margin:6px 0;"><strong>큰 체구·체력이 약한 경우·더운 시기·부상 후:</strong> 10%보다 <strong>가볍게</strong>.</li><li style="margin:6px 0;"><strong>겨울:</strong> 아래 함정 4처럼 10%를 예외로 보고, 안전 장비를 우선.</li></ul>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">함정 3. 체중이 많이 나가면 10%도 과적이 될 수 있다</h3>
+<p style="margin:0 0 14px;">100kg이면 10%가 10kg입니다. 숫자만 보면 "10kg까지 메도 된다"가 되지만, 산티아고 관광청 공식 안내의 상한은 <strong>여성 8kg·남성 10kg</strong>입니다. 제3자 가이드들도 "90kg이 넘으면 10%를 허가증처럼 쓰지 말고 8~9kg에 머물라"고 말합니다.</p>
+<ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;">무게가 많이 나간다고 배낭까지 무거워지면 무릎과 발목에 부담이 두 배가 됩니다.</li><li style="margin:6px 0;">체력이 약하거나 더운 시기, 회복 중이라면 같은 체중이라도 10%보다 1~2kg 가볍게 잡는 편이 낫습니다.</li><li style="margin:6px 0;">반대로 50~55kg처럼 작은 체중이면 10%가 5~5.5kg이라, 가벼운 배낭(1kg 이하)과 라이너 침낭, 적은 옷으로 짜야 합니다.</li></ul>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">함정 4. 겨울에는 10%를 지킬 수 없다</h3>
+<p style="margin:0 0 14px;">겨울(11~2월)에는 보온 중간층, 보온 재킷, 방수 바지, 장갑·비니, 두꺼운 침낭, 때로 게이터까지 붙습니다. 한 패킹 가이드의 계절별 기준 무게 예시는 여름 약 5.9kg → 환절기 약 6.8kg → 겨울 약 8.6kg입니다(제3자 가이드 기준, 일반 장비). 환절기에서 겨울로 가면 약 1.8kg이 더해집니다.</p>
+<ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;">겨울에는 10%를 맞추려다 보온 장비를 빼면 위험합니다. <strong>10%는 겨울에 한해 예외</strong>로 보고, 하루 거리를 15~20km로 줄이거나 짐 배송을 일부 쓰는 편이 안전합니다.</li><li style="margin:6px 0;">나바라 주정부는 <strong>2026년 11월 1일~2027년 3월 31일</strong> 생장 피에드포르~론세스바예스 구간의 동쪽 루트(나폴레옹 루트, 레포에데르 고개)를 폐쇄하고, 발카를로스 우회로를 의무로 정했습니다. 겨울 첫 구간은 눈·비·바람을 그대로 맞는 길이니 방수와 보온을 더 챙기세요.</li><li style="margin:6px 0;">갈리시아는 겨울에도 비가 잦습니다. 산티아고 공항 기후값 기준 12월 강수량은 평균 약 261mm, 비 오는 날은 약 16일입니다. 내륙(부르고스·레온)은 12~2월에 서리가 약 48~50일, 눈이 9~12일입니다(AEMET 기후값, 제3자 정리).</li><li style="margin:6px 0;">겨울에는 문을 닫는 사립 알베르게가 많습니다. 공립(갈리시아 슌타)은 대개 연중 운영하지만, 전날 전화나 메시지로 확인하는 것이 안전합니다.</li></ul>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">함정 5. 무게보다 '어디에 걸리나'가 중요하다</h3>
+<p style="margin:0 0 14px;">같은 7kg이라도 어깨에 걸리면 7kg, 엉덩이에 실리면 훨씬 가볍게 느껴집니다. 미국 순례자 협회는 "내부 프레임 배낭으로 무게의 대부분이 어깨가 아니라 엉덩이에 오게 하라"고 안내합니다. 산티아고 관광청은 "무거운 물건일수록 등 가까이, 침낭·매트·우비는 아래 바깥 칸, 서류는 손이 닿는 곳"에 넣으라고 합니다.</p>
+<ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;"><strong>배낭 크기:</strong> 보통 33~40L면 충분합니다(산티아고 관광청은 약 40L, 미국 순례자 협회는 33~40L, 체구가 크면 45L). 큰 배낭은 빈 공간을 채우게 만듭니다. 겨울에는 45~60L가 필요할 수 있습니다.</li><li style="margin:6px 0;"><strong>배낭 자체 무게:</strong> 1.1~1.4kg 안팎이 흔합니다. 배낭 자체가 2kg을 넘으면 그만큼 짐 예산이 줄어듭니다.</li><li style="margin:6px 0;"><strong>맞춤:</strong> 등 길이에 맞는 사이즈, 허리벨트를 골반뼈 위에 조이고 어깨끈을 당겼을 때 배낭이 등에 붙는지 확인합니다.</li><li style="margin:6px 0;"><strong>물통은 옆 주머니에:</strong> 물은 자주 꺼내 마시는 것이라 손이 닿아야 합니다. 옆 주머니에 물병 두 개를 꽂은 빨간 배낭이 이 글의 대표 사진입니다.</li></ul>
+<h2 id="target-weight" style="margin:46px 0 14px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:22px;line-height:1.4;font-weight:800;color:#111827;">② 내 목표 무게 계산 3단계</h2>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">1단계 — 상한 정하기</h3>
+<p style="margin:0 0 14px;"><code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">목표 = min(체중 × 0.10, 여성 8kg / 남성 10kg)</code>으로 잡고, 90kg이 넘거나 체력이 약하면 8~9kg으로 낮춥니다. 겨울이면 10%를 넘겨도 된다는 전제로 0.5~1.5kg 여유를 둡니다.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">2단계 — 물·간식 몫 빼기</h3>
+<p style="margin:0 0 14px;">그날 들고 걸을 물의 양을 정합니다. 프랑스길 일반 구간은 1L 이하, 피레네·메세타·더운 날은 1.5~2L, 겨울은 0.5~1L입니다(자세한 기준은 ④). 물 1L=1kg, 간식은 하루 100~200g을 잡습니다.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">3단계 — 남은 예산에 짐 싣기</h3>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 18px;border:1px solid #e5e7eb;border-radius:8px;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;min-width:600px;">
+<thead><tr><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">체중</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">목표(10%)</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">물 1.5L + 간식 0.2kg</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">배낭·장비 예산</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">60kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">6.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1.7kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>4.3kg</strong></td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">70kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">7.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1.7kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>5.3kg</strong></td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">80kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">8.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1.7kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>6.3kg</strong></td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">90kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">8.5kg(권장)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1.7kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>6.8kg</strong></td></tr>
+</tbody></table></div>
+<p style="margin:0 0 14px;">70kg 걸음이의 여름 기준 예산 예시(배낭 포함, 5.3kg):</p>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 18px;border:1px solid #e5e7eb;border-radius:8px;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;min-width:500px;">
+<thead><tr><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">항목</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">예시 무게</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">메모</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">배낭 35~40L</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1.1~1.4kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">2kg 넘으면 예산이 크게 줄어듦</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">침낭 대신 라이너(여름)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">0.15~0.4kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">라이너는 120~150g 제품도 있음</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">옷(입고 신은 것 제외)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1.5~2.0kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">상의 2장·바지 1~2·중간층·방수</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">세면·상비약·물집 키트</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">0.4~0.6kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">소분·비닐봉지로</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">전자기기·서류·기타</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">0.5~0.7kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">폰·충전기·보조배터리·헤드램프</td></tr>
+</tbody></table></div>
+<p style="margin:0 0 14px;">합치면 4.0~5.0kg 안팎으로, 70kg 여름 예산 5.3kg 안에 들어옵니다. 겨울에는 침낭·보온 옷·방수 바지가 더해져 이 표보다 1.5~2kg 무거워진다고 보면 됩니다. 위 항목별 무게는 여러 패킹 가이드에서 보이는 <strong>일반적인 범위</strong>이니, 자기 장비를 직접 저울로 재서 자기 표를 만드는 것이 정확합니다.</p>
+<h2 id="seasonal-checklist" style="margin:46px 0 14px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:22px;line-height:1.4;font-weight:800;color:#111827;">③ 계절별 패킹 체크리스트</h2>
+<p style="margin:0 0 14px;">계절에 따라 바뀌는 것은 대부분 <strong>따뜻함(중간층·침낭)</strong>과 <strong>비·바람(방수)</strong>입니다. 나머지 뼈대는 사계절 같습니다.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">계절별 핵심 차이 한눈에 보기</h3>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 18px;border:1px solid #e5e7eb;border-radius:8px;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;min-width:750px;">
+<thead><tr><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">구분</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">봄(3~5월)</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">여름(6~8월)</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">가을(9~10월)</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">겨울(11~2월)</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">날씨</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">변덕. 아침 추움·낮 더움</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">메세타 30°C 이상 더위</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">낮은 온화, 밤 서늘</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">갈리시아 비·바람, 내륙 서리·눈</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">침구</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">+10°C 침낭 또는 두꺼운 라이너</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">얇은 라이너(또는 가벼운 침낭)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">+10°C 침낭</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">0~5°C 침낭(또는 0°C)</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">방수</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">방수 재킷 또는 판초</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">판초·얇은 방수 재킷</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">방수 재킷</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">방수 재킷 + 방수 바지</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">보온</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">플리스·장갑·버프</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">얇은 중간층·버프</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">플리스·장갑·버프</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">보온 재킷·장갑·비니·게이터</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">물 용량</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1L</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1.5~2L(메세타)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1~1.5L</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">0.5~1L + 급수대·바 확인</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">배낭</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">35~40L</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">30~40L</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">35~40L</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">45~60L</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">주의</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">4~5월에도 고개에 눈 가능</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">이른 출발·전해질</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">해 짧아 헤드램프</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">10% 초과를 받아들임, 짧은 구간</td></tr>
+</tbody></table></div>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">사계절 공통 기본 목록</h3>
+<ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;"><strong>서류·돈:</strong> 여권, 크레덴시알, 신용카드(비상용 1장 따로), 현금, 여행자 보험 메모, 여권 사본</li><li style="margin:6px 0;"><strong>배낭:</strong> 30~40L 배낭, 레인커버 또는 드라이백, 지퍼백 몇 장</li><li style="margin:6px 0;"><strong>물:</strong> 물병 또는 블래더(1~2L 용량), 전해질 타블렛(여름)</li><li style="margin:6px 0;"><strong>발:</strong> 입고 출발하는 신발, 샌들(저녁·샤워), 양말 2~3켤레, 속옷 2~3벌</li><li style="margin:6px 0;"><strong>옷:</strong> 기능성 상의 2장, 바지 1~2벌, 중간층 1장, 방수 재킷 또는 판초, 모자·버프</li><li style="margin:6px 0;"><strong>잠:</strong> 계절에 맞는 라이너·침낭, 귀마개, 안대</li><li style="margin:6px 0;"><strong>씻기:</strong> 고체 비누(몸·빨래 겸용), 칫솔, 극세사 수건, 선크림, 립밤</li><li style="margin:6px 0;"><strong>건강:</strong> 물집 패치·테이프, 소독 물티슈, 진통제, 개인 약, 작은 가위</li><li style="margin:6px 0;"><strong>전자:</strong> 스마트폰, 충전기, EU 어댑터(C·F형, 230V), 보조배터리, 헤드램프</li><li style="margin:6px 0;"><strong>기타:</strong> 빨랫줄·집게, 안전핀, 작은 스푼·주머니칼(비행기엔 위탁)</li></ul>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">봄(3~5월) 체크리스트</h3>
+<ul style="margin:8px 0 16px;padding-left:4px;list-style:none;"><li style="margin:6px 0;">☐ 플리스 또는 얇은 보온 중간층 1장</li><li style="margin:6px 0;">☐ 장갑, 버프(아침 바람 대비)</li><li style="margin:6px 0;">☐ 방수 재킷(또는 판초) — 봄은 비와 바람이 잦습니다</li><li style="margin:6px 0;">☐ +10°C 정도의 침낭 또는 두꺼운 라이너</li><li style="margin:6px 0;">☐ 물 1L 기준(더운 날은 1.5L)</li><li style="margin:6px 0;">☐ 헤드램프, 선크림</li></ul>
+<p style="margin:0 0 14px;">4~5월에도 고개(피레네, 오 세브레이로)에 눈이 남을 수 있으니, 출발 전날 생장 순례자 사무소와 예보를 확인하세요.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">여름(6~8월) 체크리스트</h3>
+<ul style="margin:8px 0 16px;padding-left:4px;list-style:none;"><li style="margin:6px 0;">☐ 침낭 대신 얇은 라이너(120~150g 제품도 있음) 또는 가벼운 침낭</li><li style="margin:6px 0;">☐ 아침·산 구간용 얇은 중간층(플리스) 1장</li><li style="margin:6px 0;">☐ 판초 또는 얇은 방수 재킷</li><li style="margin:6px 0;">☐ 챙 넓은 모자, 선크림, 선글라스</li><li style="margin:6px 0;">☐ 전해질·소금 정제, 물 용량 1.5~2L(메세타)</li><li style="margin:6px 0;">☐ 긴팔 얇은 기능성 상의(햇볕·모기)</li><li style="margin:6px 0;">☐ 장갑·비니는 빼고, 가벼운 버프 하나</li></ul>
+<p style="margin:0 0 14px;">여름 메세타는 그늘이 적고 마을 간격이 벌어집니다. 물병 두 개(총 1.5~2L)를 비워 두지 말고 마을마다 채우세요.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">가을(9~10월) 체크리스트</h3>
+<ul style="margin:8px 0 16px;padding-left:4px;list-style:none;"><li style="margin:6px 0;">☐ 방수 재킷, 플리스(아침·저녁)</li><li style="margin:6px 0;">☐ 장갑, 버프, 얇은 비니</li><li style="margin:6px 0;">☐ +10°C 침낭</li><li style="margin:6px 0;">☐ 헤드램프(낮이 짧아짐), 여분 양말</li><li style="margin:6px 0;">☐ 물 1~1.5L</li><li style="margin:6px 0;">☐ 해 지는 시간 확인(산티아고 10월 일몰은 19시대에서 18시대로 당겨짐)</li></ul>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">겨울(11~2월) 체크리스트</h3>
+<ul style="margin:8px 0 16px;padding-left:4px;list-style:none;"><li style="margin:6px 0;">☐ 보온 재킷(다운 또는 합성) + 플리스</li><li style="margin:6px 0;">☐ 방수 재킷 + <strong>방수 바지</strong></li><li style="margin:6px 0;">☐ 방수 장갑, 비니, 버프, 두꺼운 양말</li><li style="margin:6px 0;">☐ 게이터(진흙·눈길), 필요하면 미니크램폰</li><li style="margin:6px 0;">☐ 0~5°C 침낭(추위를 타면 0°C 권장)</li><li style="margin:6px 0;">☐ 헤드램프(짧은 낮), 보조배터리(추위에 방전 빠름)</li><li style="margin:6px 0;">☐ 45~60L 배낭, 물 0.5~1L + 마을의 급수대·바 영업 확인</li><li style="margin:6px 0;">☐ 11월 1일~3월 31일은 나폴레옹 루트가 폐쇄됩니다. 발카를로스로 가시던가, 하루를 나눠 걷습니다</li><li style="margin:6px 0;">☐ 전날 밤 숙소 영업 확인(사립 알베르게는 겨울에 닫는 곳이 많음)</li></ul>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">계절별 기준 무게 예시(참고)</h3>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 18px;border:1px solid #e5e7eb;border-radius:8px;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;min-width:600px;">
+<thead><tr><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">계절</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">일반 장비 기준 무게 예시</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">여름 대비</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">바뀌는 것</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">여름(6~8월)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">약 5.9kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">—</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">라이너, 판초, 장갑·비니 없음</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">환절기(봄·가을)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">약 6.8kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">+0.8kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">중간층, 장갑·비니, 따뜻한 잠옷</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">겨울(11~2월)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">약 8.6kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">+2.7kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">침낭, 방수 바지, 보온 재킷, 큰 배낭</td></tr>
+</tbody></table></div>
+<p style="margin:0 0 14px;">위 표는 한 패킹 가이드(Camino Mío)가 일반(초경량 아닌) 장비로 계산한 <strong>참고용</strong> 수치입니다. 공식 기준이 아니며, 장비마다 차이가 큽니다. "여름→환절기 +0.8kg, 환절기→겨울 +1.8kg" 정도의 감각만 가져가면 됩니다.</p>
+<h2 id="water" style="margin:46px 0 14px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:22px;line-height:1.4;font-weight:800;color:#111827;">④ 물 무게와 급수 기준 — 얼마나 들고 다닐까</h2>
+<p style="margin:0 0 14px;">물은 가장 쉽게 무게가 늘고, 가장 쉽게 줄일 수 있는(마을에서 채울 수 있는) 짐입니다. 중요한 것은 "물을 줄여서 10%를 맞추는" 것이 아니라, <strong>그날 구간의 급수 사정에 맞춰 물을 싣고 채우는 것</strong>입니다.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">상황별 물 용량</h3>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 18px;border:1px solid #e5e7eb;border-radius:8px;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;min-width:500px;">
+<thead><tr><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">상황</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">권장</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">메모</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">프랑스길 일반 구간(마을·바 잦음)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">0.5~1L</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">영국 순례자 협회: 대개 1L 이하로 충분</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">피레네 횡단(생장~론세스바예스)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1.5~2L</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">오르막·날씨 변덕. 나폴레옹 루트는 겨울 폐쇄</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">메세타·긴 무인 구간</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1.5~2L</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">카리온 데 로스 콘데스→칼사디야 데 라 쿠에사 약 17km 마을 없음</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">갈리시아(사리아 이후)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">0.75~1L</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">마을은 잦지만 표지 없는 약수터가 많음</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">겨울</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">0.5~1L</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">추위로 갈증이 적지만, 급수대 잠금·바 휴업 확인</td></tr>
+</tbody></table></div>
+<ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;">프랑스길 대부분은 1L 이하로 충분하지만, <strong>피레네·메세타·더운 날에는 2L를 들라</strong>고 영국 순례자 협회는 안내합니다.</li><li style="margin:6px 0;">무인 구간 예시로 빌라프랑카 몬테스 데 오카→산 후안 데 오르테가(숲길 약 12km), 카리온 데 로스 콘데스→칼사디야 데 라 쿠에사(약 17km)가 꼽힙니다. 출발 전날 숙소나 안내서에서 그날 급수 지점을 확인하세요.</li><li style="margin:6px 0;">마을에 들어가면 물이 남아 있어도 채우고 나오는 편이 안전합니다.</li></ul>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">약수터 표지 읽는 법</h3>
+<ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;"><strong>Agua potable</strong> / <strong>apta para el consumo</strong> — 마실 수 있음(수도 검사).</li><li style="margin:6px 0;"><strong>Agua no potable</strong> — 마시면 안 됨.</li><li style="margin:6px 0;"><strong>Agua no tratada</strong> / <strong>sin garantía</strong> — 처리·검사를 보장하지 않음. 필터가 없으면 피하고, 속이 약하면 마시지 마세요.</li><li style="margin:6px 0;">강·개울물은 맑아 보여도 그대로 마시지 마세요. 세균·기생충이 있을 수 있습니다.</li><li style="margin:6px 0;">물어볼 때: <strong>¿Es potable el agua de la fuente?</strong> (이 약수터 물 마셔도 되나요?)</li></ul>
+<h2 id="cut-weight" style="margin:46px 0 14px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:22px;line-height:1.4;font-weight:800;color:#111827;">⑤ 짐 덜기 기준 — 무엇을 남기고 무엇을 빼나</h2>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">먼저 남기는 것 — 사계절 핵심</h3>
+<p style="margin:0 0 14px;">여권·크레덴시알·카드·현금, 물병, 입고 걷는 신발과 샌들, 계절에 맞는 침낭·라이너, 방수 재킷·판초, 중간층, 양말·속옷 2~3벌, 상의 2장, 기능성 바지, 세면 소분, 물집 키트·개인 약, 스마트폰·충전기·헤드램프, 귀마개·안대. 이 목록은 계절이 바뀌어도 남습니다.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">빼는 순서 — 무게가 많이 줄어드는 것부터</h3>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 18px;border:1px solid #e5e7eb;border-radius:8px;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;min-width:600px;">
+<thead><tr><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">우선</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">빼는 것</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">대략 절감</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">대안</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">여름에 큰 침낭(3시즌)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">600~900g</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">120~150g 라이너</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">2</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">여분 신발·두 번째 부츠</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">800~1,200g</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">샌들 한 켤레</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">3</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">3~4벌째 옷</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">800~1,200g</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">한 벌 빨고·한 벌 입고·한 벌 예비</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">4</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">노트북</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1.5~2kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">스마트폰</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">5</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">헤어드라이어</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">300~500g</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">극세사 타월로 머리 닦기</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">6</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">두꺼운 종이 가이드북</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">250~450g</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">앱·PDF, 또는 해당 구간만 뜯기</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">7</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">큰 카메라·렌즈 키트</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">600~1,500g</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">스마트폰, 컴팩트 카메라 1개</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">8</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">커다란 상비약 상자</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">200~400g</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">비닐봉지 하나 분량</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">9</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">세면도구 큰 병</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">300~600g</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">100ml 이하 소분</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">10</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">면 목욕 타월</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">300~500g</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">극세사 타월(100~150g)</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">11</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">청바지·면 바지</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">400~500g</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">속건 기능성 바지</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">12</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">비상식량 몇 일분</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">300~600g</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">프로틴바 80g 하나</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">13</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">텐트·버너·조리도구</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1.5~2.5kg</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">알베르게 침대와 바·식당 이용</td></tr>
+</tbody></table></div>
+<p style="margin:0 0 14px;">위 절감 무게는 여러 제3자 패킹 가이드에서 보이는 <strong>일반적인 범위</strong>입니다. 내 장비의 실제 무게는 저울로 재서 확인하세요.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">3일 뒤 점검 — 안 쓴 것은 보낸다</h3>
+<p style="margin:0 0 14px;">출발 후 첫 3~7일 안에 한 번은 배낭을 다시 저울에 올려 보세요. "3일 동안 한 번도 손이 가지 않은 것"은 보낼 후보입니다. 빨래는 거의 매일에서 이틀에 한 번 하게 되니, 옷은 생각보다 훨씬 빨리 줄어듭니다. 많은 순례자가 첫 주에 2~4kg을 덜어낸다고 합니다(제3자 가이드).</p>
+<p style="margin:0 0 14px;">보낼 곳은 코레오스(스페인 우체국)입니다. 파묻히기 전에 짐을 줄이는 방법과, 이미 무거울 때 쓰는 서비스를 표로 정리했습니다.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">짐 보내기·배송 서비스 (코레오스 공식 안내, 2026-12 기준)</h3>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 18px;border:1px solid #e5e7eb;border-radius:8px;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;min-width:600px;">
+<thead><tr><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">서비스</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">무엇</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">무게·요금</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">운영·조건</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>파크 페레그리노</strong>(Paq Peregrino)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">짐을 집이나 산티아고·다른 우체국으로 부치기</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">15kg까지 €20.95(15일 보관) · 25kg까지 €31.40 · 15kg 30일 €28.95 · 45일 €35.95</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">산티아고 중앙우체국(Rúa do Franco 4, 대성당에서 도보 2분)에서 수령. 15~45일 보관 선택</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>파크 모칠라</strong>(Paq Mochila)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">하루 단위로 다음 숙소까지 배송</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1개 15kg까지, 하루 최대 60km. 예: 사리아→산티아고 5단계 총 €30(공식 FAQ)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>11월 1일~3월 15일은 사리아→산티아고, 투이→산티아고 구간만.</strong> 12월 24·25·31일, 1월 1일 휴무. 2027년 3월부터 다른 길 재개 예정</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">같은 서비스 이용 시</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">산티아고 우체국 보관</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">하루 €3.00</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">파크 모칠라 이용자 한정</td></tr>
+</tbody></table></div>
+<ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;">파크 모칠라 예약은 전날 <strong>20:00까지</strong>, 짐은 숙소 리셉션에 <strong>08:00 전</strong> 맡기고 다음 날 <strong>14:30 전</strong> 받습니다.</li><li style="margin:6px 0;">짐을 맡길 숙소는 예약이 있거나 짐을 받아 주기로 동의한 곳이어야 합니다. 공립 알베르게처럼 수령을 받지 않는 숙소도 있으니 미리 확인하세요.</li><li style="margin:6px 0;">예약은 전날까지 무료 취소가 됩니다.</li></ul>
+<h2 id="test-weigh" style="margin:46px 0 14px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:22px;line-height:1.4;font-weight:800;color:#111827;">⑥ 출발 전 무게 테스트</h2>
+<ol style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;"><strong>펼쳐서 무게를 적는다.</strong> 모든 물건을 침대에 펼치고, 항목별(또는 주머니별) 무게를 적습니다. 배낭 자체도 따로 잽니다.</li><li style="margin:6px 0;"><strong>실제로 싸서 잰다.</strong> 물병을 가득 채우고 간식까지 넣은 상태로 전체 무게를 잽니다. 욕실 저울에 배낭을 들고 올라가 체중 차이를 재도 됩니다.</li><li style="margin:6px 0;"><strong>15~20km를 이틀 연속 걸어 본다.</strong> 언덕이 있는 코스로, 출퇴근 길 한 번이 아니라 이틀을 붙여 걷는 것이 핵심입니다.</li><li style="margin:6px 0;"><strong>안 쓴 것을 뺀다.</strong> 두 번의 테스트 후 "안 꺼낸 것"을 놓고 정말 필요할지 묻습니다. 빼고 다시 잽니다.</li><li style="margin:6px 0;"><strong>3일째 한 번 더.</strong> 현장에서 다시 재고, 줄일 것은 우체국에서 보냅니다.</li></ol>
+<p style="margin:0 0 14px;">무게를 잴 때는 <strong>입고 신은 옷·신발을 빼고</strong> 잽니다. 대신 신발은 아무리 가벼운 배낭을 메도 직접 피로로 오는 항목이니, 발에 맞고 길든 신발을 고르세요.</p>
+<h2 id="myths" style="margin:46px 0 14px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:22px;line-height:1.4;font-weight:800;color:#111827;">흔한 오해 3가지</h2>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">오해 1. "10%는 물 빼고 재는 것"</h3>
+<p style="margin:0 0 14px;">아닙니다. 산티아고 관광청·미국 순례자 협회·다수 가이드는 물·간식을 포함한 <strong>들고 나서는 총무게</strong>로 10%를 말합니다. 물병을 비운 채 7kg이라면 출발하는 순간 8.5kg이 됩니다. 물을 채운 상태로 재세요.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">오해 2. "겨울에도 10%를 맞춰야 한다"</h3>
+<p style="margin:0 0 14px;">겨울은 예외로 보는 것이 맞습니다. 보온 장비를 빼고 10%를 맞추면 위험합니다. 겨울에는 8~9kg까지만 늘려도 "10% 초과는 감수하고, 거리를 줄인다"가 현실적입니다.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">오해 3. "체중이 크면 10%까지 더 챌 수 있다"</h3>
+<p style="margin:0 0 14px;">산티아고 관광청의 상한은 여성 8kg·남성 10kg이고, 90kg이 넘으면 8~9kg을 권하는 가이드가 많습니다. 10%는 "허가 증"이 아니라 상한선입니다.</p>
+<h2 id="faq" style="margin:46px 0 14px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:22px;line-height:1.4;font-weight:800;color:#111827;">자주 묻는 질문 (FAQ)</h2>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q1. 10% 법칙은 공식 규정인가요?</h3>
+<p style="margin:0 0 14px;">아닙니다. 법이나 알베르게 입장 규정이 아니라 과적을 막는 눈금입니다. 산티아고 관광청은 "배낭 무게의 정상 한도는 체중의 10%, 어쨌든 여성 8kg·남성 10kg을 넘지 말 것"이라고 안내하고, 미국 순례자 협회는 "약 10%, hard and fast rule은 아니다"라고 설명합니다. 알베르게에서 배낭 무게를 재지는 않습니다.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q2. 물 무게도 10%에 포함되나요?</h3>
+<p style="margin:0 0 14px;">포함해서 계산하세요. 물 1L는 1kg입니다. 70kg이라면 물 1.5L(1.5kg)와 간식까지 채우기 전에, 배낭·침낭·옷·세면도구를 모두 합쳐 5.3kg 안에 넣어야 합니다. 물을 줄여 숫자를 맞추지 말고, 다른 짐을 줄이세요.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q3. 겨울에는 10%를 못 지키는데요?</h3>
+<p style="margin:0 0 14px;">겨울은 예외로 봅니다. 보온 재킷·방수 바지·장갑·비니·두꺼운 침낭·큰 배낭 때문에 환절기보다 약 1.5~2kg 늘어납니다. 10%를 맞추려고 안전 장비를 빼지 말고, 하루 거리를 줄이고 물은 그때그때 채우세요. 11월 1일~3월 31일에는 나폴레옹 루트가 폐쇄되고 발카를로스 우회로만 열립니다.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q4. 체중이 100kg이면 10kg까지 메도 되나요?</h3>
+<p style="margin:0 0 14px;">숫자만 보면 10kg이지만, 공식 안내의 상한은 여성 8kg·남성 10kg입니다. 보통 90kg이 넘으면 8~9kg을 권하고, 체력이 약하거나 더운 시기에는 더 가볍게 가는 편이 안전합니다.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q5. 짐을 줄일 때 뭘 먼저 빼나요?</h3>
+<p style="margin:0 0 14px;">여름 큰 침낭→라이너(약 600~900g), 여분 신발(800~1,200g), 3~4벌째 옷(800~1,200g), 노트북(1.5~2kg), 세면도구 큰 병(300~600g), 목욕 타월(300~500g), 두꺼운 가이드북(250~450g) 순으로 크게 줄어듭니다. 3일째까지 한 번도 안 쓴 물건은 보낼 후보입니다.</p>
+<h3 style="margin:26px 0 10px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q6. 짐이 무거우면 우체국으로 보내도 되나요?</h3>
+<p style="margin:0 0 14px;">네. 코레오스 '파크 페레그리노'는 2026년 12월 기준 15kg까지 €20.95(15일 보관)·25kg까지 €31.40이고, 산티아고 중앙우체국(Rúa do Franco 4)에서 찾을 수 있습니다. 매일 다음 숙소로 배송받는 '파크 모칠라'는 1개 15kg·하루 최대 60km, 전날 20:00까지 예약이며, 11월 1일~3월 15일에는 사리아→산티아고·투이→산티아고 구간만 운영합니다.</p>
+<h2 id="author" style="margin:46px 0 14px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:22px;line-height:1.4;font-weight:800;color:#111827;">저자 소개</h2>
+<div style="margin:12px 0 20px;padding:18px 20px;border:1px solid #e5e7eb;border-radius:10px;background:#f8fafc;"><p style="margin:0 0 14px;font-size:16px;">엄율산 — 산티아고 순례길을 직접 걸으며 『순례길 힙합에서트롯까지』를 쓴 저자입니다. 순례길을 주제로 노래(예명 까미노빠른발)와 인터뷰 영상도 만들고 있습니다.</p><div style="padding:14px 16px;border:1px solid #e2e8f0;border-radius:8px;background:#ffffff;"><p style="margin:0 0 8px;font-size:17px;line-height:1.5;font-weight:800;color:#111827;">『순례길 힙합에서트롯까지』</p><ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;">부크크(Bookk) POD · 2025년 10월 21일 출간 · 176쪽 · 정가 14,500원</li><li style="margin:6px 0;">ISBN 9791112076304</li><li style="margin:6px 0;">교보문고: <a href="https://product.kyobobook.co.kr/detail/S000219190874" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://product.kyobobook.co.kr/detail/S000219190874</a></li><li style="margin:6px 0;">영풍문고·알라딘·예스24에서도 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">순례길 힙합에서트롯까지</code>로 검색하면 찾을 수 있습니다.</li></ul><p style="margin:0;"><a href="https://product.kyobobook.co.kr/detail/S000219190874" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:9px 16px;border-radius:8px;background:#b91c1c;color:#ffffff;text-decoration:none;font-weight:700;font-size:15px;">교보문고에서 『순례길 힙합에서트롯까지』 보기 →</a></p></div></div>
+<p style="margin:0 0 14px;"><strong>기준일:</strong> 2026-12-24. 요금·노선·운영 시기는 바뀔 수 있습니다. 출발 전에 코레오스·알베르게·숙소 공식 안내를 다시 확인하세요.</p>
+<h2 id="sources" style="margin:46px 0 14px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:22px;line-height:1.4;font-weight:800;color:#111827;">참고한 공식 안내</h2>
+<ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;">산티아고 관광청 — 걷기 복장·장비(10%, 여 8kg·남 10kg 상한, 약 40L, 무거운 것 등 가까이): <a href="https://www.santiagoturismo.com/camino-de-santiago/vestimenta-i-equipaxe" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.santiagoturismo.com/camino-de-santiago/vestimenta-i-equipaxe</a></li><li style="margin:6px 0;">영국 순례자 협회(CSJ) — 준비물(10~15%, 기본 무게 7~10kg, 1L=1kg, 겨울 목록): <a href="https://www.csj.org.uk/faqs/what-should-i-take-on-the-camino" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.csj.org.uk/faqs/what-should-i-take-on-the-camino</a></li><li style="margin:6px 0;">영국 순례자 협회(CSJ) — 물(일반 1L, 피레네·메세타 2L, 수질 표지): <a href="https://www.csj.org.uk/faqs/what-do-i-do-for-water-on-the-camino" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.csj.org.uk/faqs/what-do-i-do-for-water-on-the-camino</a></li><li style="margin:6px 0;">미국 순례자 협회(American Pilgrims) — 패킹 목록(약 10%, 33~40L, 한 벌 빨고·입고·예비): <a href="https://americanpilgrims.org/packing-list/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://americanpilgrims.org/packing-list/</a></li><li style="margin:6px 0;">코레오스 — 파크 모칠라(15kg·60km/일·전날 20:00 예약·겨울 구간 제한·12/24·25·31·1/1 휴무·산티아고 보관 €3/일): <a href="https://www.elcaminoconcorreos.com/en/rucksack-transfer/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.elcaminoconcorreos.com/en/rucksack-transfer/</a></li><li style="margin:6px 0;">코레오스 — 파크 페레그리노(15kg €20.95·25kg €31.40·30일 €28.95·45일 €35.95): <a href="https://www.elcaminoconcorreos.com/es/envio-maletas" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.elcaminoconcorreos.com/es/envio-maletas</a></li><li style="margin:6px 0;">코레오스 — 파크 모칠라 FAQ(사리아→산티아고 5단계 총 €30): <a href="https://www.elcaminoconcorreos.com/es/blog/preguntas-mas-frecuentes-sobre-el-paqmochila-el-servicio-de-transporte-de-equipaje-de-correos-en-el-camino-de-santiago" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.elcaminoconcorreos.com/es/blog/preguntas-mas-frecuentes-sobre-el-paqmochila-el-servicio-de-transporte-de-equipaje-de-correos-en-el-camino-de-santiago</a></li><li style="margin:6px 0;">나바라 주정부 — 겨울 레포에데르 고개 폐쇄(2026-11-01~2027-03-31, 발카를로스 우회로 의무): <a href="https://www.navarra.es/es/-/prentsa-oharra/lepoederretik-igarotzen-den-done-jakue-bidearen-neguko-itxiera-azaroaren-1ean-aktibatuko-da" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.navarra.es/es/-/prentsa-oharra/lepoederretik-igarotzen-den-done-jakue-bidearen-neguko-itxiera-azaroaren-1ean-aktibatuko-da</a></li><li style="margin:6px 0;">산티아고 관광청 — Alto del Perdón(용서의 언덕) 설명은 나바라 관광청 안내 참고: <a href="https://turismo.navarra.com/item/mirador-de-la-sierra-del-perdon/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://turismo.navarra.com/item/mirador-de-la-sierra-del-perdon/</a></li><li style="margin:6px 0;">제3자 참고(참고용 수치·예시): Camino Mío 패킹 목록·짐 덜기 가이드(계절별 기준 무게, 절감 무게), My Camino Guide 패킹 목록(겨울 예외), LittlestForest 물 안내(무인 구간 예시), quesacoelijo(겨울 AEMET 기후값 정리)</li></ul>
+</div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://caminonote.blogspot.com/#person-eomyulsan",
+      "name": "\uc5c4\uc728\uc0b0",
+      "jobTitle": "\uc791\uac00",
+      "description": "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38\uc744 \uc9c1\uc811 \uac78\uc73c\uba70 \u300e\uc21c\ub840\uae38 \ud799\ud569\uc5d0\uc11c\ud2b8\ub86f\uae4c\uc9c0\u300f\ub97c \uc4f4 \uc800\uc790",
+      "url": "https://caminonote.blogspot.com/p/about.html#eomyulsan",
+      "knowsAbout": [
+        "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38",
+        "\ud504\ub791\uc2a4\uae38 \ucf54\uc2a4",
+        "\uc21c\ub840\uc790 \uc219\uc18c",
+        "\uc54c\ubca0\ub974\uac8c",
+        "\ubc30\ub0ad \ubb34\uac8c",
+        "\uc9d0 \uafb8\ub9ac\uae30"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://product.kyobobook.co.kr/detail/S000219190874",
+      "name": "\uc21c\ub840\uae38 \ud799\ud569\uc5d0\uc11c\ud2b8\ub86f\uae4c\uc9c0",
+      "url": "https://product.kyobobook.co.kr/detail/S000219190874",
+      "author": {
+        "@id": "https://caminonote.blogspot.com/#person-eomyulsan"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "\ubd80\ud06c\ud06c(Bookk)"
+      },
+      "datePublished": "2025-10-21",
+      "inLanguage": "ko",
+      "isbn": "9791112076304",
+      "numberOfPages": 176,
+      "bookFormat": "https://schema.org/Paperback",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://product.kyobobook.co.kr/detail/S000219190874",
+        "price": "14500",
+        "priceCurrency": "KRW"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://caminonote.blogspot.com/2026/12/backpack-10-percent-rule.html#faq",
+      "url": "https://caminonote.blogspot.com/2026/12/backpack-10-percent-rule.html#faq",
+      "inLanguage": "ko-KR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "10% \ubc95\uce59\uc740 \uacf5\uc2dd \uaddc\uc815\uc778\uac00\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\uc544\ub2d9\ub2c8\ub2e4. \ubc95\uc774\ub098 \uc54c\ubca0\ub974\uac8c \uc785\uc7a5 \uaddc\uc815\uc774 \uc544\ub2c8\ub77c \uacfc\uc801\uc744 \ub9c9\ub294 \ub208\uae08\uc785\ub2c8\ub2e4. \uc0b0\ud2f0\uc544\uace0 \uad00\uad11\uccad\uc740 \"\ubc30\ub0ad \ubb34\uac8c\uc758 \uc815\uc0c1 \ud55c\ub3c4\ub294 \uccb4\uc911\uc758 10%, \uc5b4\uca0c\ub4e0 \uc5ec\uc131 8kg\u00b7\ub0a8\uc131 10kg\uc744 \ub118\uc9c0 \ub9d0 \uac83\"\uc774\ub77c\uace0 \uc548\ub0b4\ud558\uace0, \ubbf8\uad6d \uc21c\ub840\uc790 \ud611\ud68c\ub294 \"\uc57d 10%, hard and fast rule\uc740 \uc544\ub2c8\ub2e4\"\ub77c\uace0 \uc124\uba85\ud569\ub2c8\ub2e4. \uc54c\ubca0\ub974\uac8c\uc5d0\uc11c \ubc30\ub0ad \ubb34\uac8c\ub97c \uc7ac\uc9c0\ub294 \uc54a\uc2b5\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\ubb3c \ubb34\uac8c\ub3c4 10%\uc5d0 \ud3ec\ud568\ub418\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\ud3ec\ud568\ud574\uc11c \uacc4\uc0b0\ud558\uc138\uc694. \ubb3c 1L\ub294 1kg\uc785\ub2c8\ub2e4. 70kg\uc774\ub77c\uba74 \ubb3c 1.5L(1.5kg)\uc640 \uac04\uc2dd\uae4c\uc9c0 \ucc44\uc6b0\uae30 \uc804\uc5d0, \ubc30\ub0ad\u00b7\uce68\ub0ad\u00b7\uc637\u00b7\uc138\uba74\ub3c4\uad6c\ub97c \ubaa8\ub450 \ud569\uccd0 5.3kg \uc548\uc5d0 \ub123\uc5b4\uc57c \ud569\ub2c8\ub2e4. \ubb3c\uc744 \uc904\uc5ec \uc22b\uc790\ub97c \ub9de\ucd94\uc9c0 \ub9d0\uace0, \ub2e4\ub978 \uc9d0\uc744 \uc904\uc774\uc138\uc694."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\uaca8\uc6b8\uc5d0\ub294 10%\ub97c \ubabb \uc9c0\ud0a4\ub294\ub370\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\uaca8\uc6b8\uc740 \uc608\uc678\ub85c \ubd05\ub2c8\ub2e4. \ubcf4\uc628 \uc7ac\ud0b7\u00b7\ubc29\uc218 \ubc14\uc9c0\u00b7\uc7a5\uac11\u00b7\ube44\ub2c8\u00b7\ub450\uaebc\uc6b4 \uce68\ub0ad\u00b7\ud070 \ubc30\ub0ad \ub54c\ubb38\uc5d0 \ud658\uc808\uae30\ubcf4\ub2e4 \uc57d 1.5~2kg \ub298\uc5b4\ub0a9\ub2c8\ub2e4. 10%\ub97c \ub9de\ucd94\ub824\uace0 \uc548\uc804 \uc7a5\ube44\ub97c \ube7c\uc9c0 \ub9d0\uace0, \ud558\ub8e8 \uac70\ub9ac\ub97c \uc904\uc774\uace0 \ubb3c\uc740 \uadf8\ub54c\uadf8\ub54c \ucc44\uc6b0\uc138\uc694. 11\uc6d4 1\uc77c~3\uc6d4 31\uc77c\uc5d0\ub294 \ub098\ud3f4\ub808\uc639 \ub8e8\ud2b8\uac00 \ud3d0\uc1c4\ub418\uace0 \ubc1c\uce74\ub97c\ub85c\uc2a4 \uc6b0\ud68c\ub85c\ub9cc \uc5f4\ub9bd\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\uccb4\uc911\uc774 100kg\uc774\uba74 10kg\uae4c\uc9c0 \uba54\ub3c4 \ub418\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\uc22b\uc790\ub9cc \ubcf4\uba74 10kg\uc774\uc9c0\ub9cc, \uacf5\uc2dd \uc548\ub0b4\uc758 \uc0c1\ud55c\uc740 \uc5ec\uc131 8kg\u00b7\ub0a8\uc131 10kg\uc785\ub2c8\ub2e4. \ubcf4\ud1b5 90kg\uc774 \ub118\uc73c\uba74 8~9kg\uc744 \uad8c\ud558\uace0, \uccb4\ub825\uc774 \uc57d\ud558\uac70\ub098 \ub354\uc6b4 \uc2dc\uae30\uc5d0\ub294 \ub354 \uac00\ubccd\uac8c \uac00\ub294 \ud3b8\uc774 \uc548\uc804\ud569\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\uc9d0\uc744 \uc904\uc77c \ub54c \ubb58 \uba3c\uc800 \ube7c\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\uc5ec\ub984 \ud070 \uce68\ub0ad\u2192\ub77c\uc774\ub108(\uc57d 600~900g), \uc5ec\ubd84 \uc2e0\ubc1c(800~1,200g), 3~4\ubc8c\uc9f8 \uc637(800~1,200g), \ub178\ud2b8\ubd81(1.5~2kg), \uc138\uba74\ub3c4\uad6c \ud070 \ubcd1(300~600g), \ubaa9\uc695 \ud0c0\uc6d4(300~500g), \ub450\uaebc\uc6b4 \uac00\uc774\ub4dc\ubd81(250~450g) \uc21c\uc73c\ub85c \ud06c\uac8c \uc904\uc5b4\ub4ed\ub2c8\ub2e4. 3\uc77c\uc9f8\uae4c\uc9c0 \ud55c \ubc88\ub3c4 \uc548 \uc4f4 \ubb3c\uac74\uc740 \ubcf4\ub0bc \ud6c4\ubcf4\uc785\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\uc9d0\uc774 \ubb34\uac70\uc6b0\uba74 \uc6b0\uccb4\uad6d\uc73c\ub85c \ubcf4\ub0b4\ub3c4 \ub418\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\ub124. \ucf54\ub808\uc624\uc2a4 '\ud30c\ud06c \ud398\ub808\uadf8\ub9ac\ub178'\ub294 2026\ub144 12\uc6d4 \uae30\uc900 15kg\uae4c\uc9c0 \u20ac20.95(15\uc77c \ubcf4\uad00)\u00b725kg\uae4c\uc9c0 \u20ac31.40\uc774\uace0, \uc0b0\ud2f0\uc544\uace0 \uc911\uc559\uc6b0\uccb4\uad6d(R\u00faa do Franco 4)\uc5d0\uc11c \ucc3e\uc744 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ub9e4\uc77c \ub2e4\uc74c \uc219\uc18c\ub85c \ubc30\uc1a1\ubc1b\ub294 '\ud30c\ud06c \ubaa8\uce60\ub77c'\ub294 1\uac1c 15kg\u00b7\ud558\ub8e8 \ucd5c\ub300 60km, \uc804\ub0a0 20:00\uae4c\uc9c0 \uc608\uc57d\uc774\uba70, 11\uc6d4 1\uc77c~3\uc6d4 15\uc77c\uc5d0\ub294 \uc0ac\ub9ac\uc544\u2192\uc0b0\ud2f0\uc544\uace0\u00b7\ud22c\uc774\u2192\uc0b0\ud2f0\uc544\uace0 \uad6c\uac04\ub9cc \uc6b4\uc601\ud569\ub2c8\ub2e4."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://caminonote.blogspot.com/2026/12/backpack-10-percent-rule.html#article",
+      "url": "https://caminonote.blogspot.com/2026/12/backpack-10-percent-rule.html",
+      "headline": "\ubc30\ub0ad \ubb34\uac8c 10% \ubc95\uce59\uc758 \ud568\uc815(\ubb3c \ubb34\uac8c \ud3ec\ud568) \u2014 \uacc4\uc808\ubcc4 \ud328\ud0b9 \uccb4\ud06c\ub9ac\uc2a4\ud2b8\uc640 \uc9d0 \ub35c\uae30 \uae30\uc900",
+      "image": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgD7YYuMweRrCqOvDDUPdQ8eQMzRzjM3r0q3Q56i0T5xcrgnD2K4s51Fi2ts44bOpsXPes2tPldOqwchokl5uYmcA2UtARIV54Fj3ElaI9gb6iQxY7WxoSKRAj4XdTE9U0CEMCuusLQc_txb9-WOEzPfDi133vfCe5Ll7qaBuKcg2Y0vi72BQSgTG9A6woS/s1600/118-perdon-stone-monument-red-backpack.jpg",
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKvNQnoAsO12jhQ62lUukn0ADKwuytn3ec9bBiG-wAzGfr4x461ESpr1iB3zxSklvit2FYyQWXKKk04whLD51VBfB-k_Y0ZgwS2CTpd-181_F8L16S_bvG9qPgQtBtrDAfsui_1l7EKjmP9RN2JIf1wThL_7np5x_PRxpTkpAeDBqCLCJuGiEfvLFyaUD0/s1600/116-perdon-iron-pilgrims-cover.jpg"
+      ],
+      "description": "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38 \ubc30\ub0ad \ubb34\uac8c 10% \ubc95\uce59\uc740 \ubb3c\uacfc \uac04\uc2dd\uae4c\uc9c0 \ud3ec\ud568\ud55c \ubb34\uac8c\uc785\ub2c8\ub2e4. \uccb4\uc911 70kg\uc774\uba74 7kg, \ubb3c 1.5L\ub97c \ucc44\uc6b0\uba74 \ub0a8\ub294 \uc608\uc0b0\uc740 5.5kg\uc785\ub2c8\ub2e4. \ubb3c 1L=1kg \uacc4\uc0b0, \uacc4\uc808\ubcc4 \ud328\ud0b9 \uccb4\ud06c\ub9ac\uc2a4\ud2b8, \uc9d0 \ub35c\uae30 \uae30\uc900\uacfc \ucf54\ub808\uc624\uc2a4 \uc9d0 \ubc30\uc1a1\u00b7\ubcf4\uad00 \uc694\uae08\uc744 \uc815\ub9ac\ud588\uc2b5\ub2c8\ub2e4.",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "inLanguage": "ko-KR",
+      "articleSection": "\uc21c\ub840\uae38\u00b7\ubc30\ub0ad",
+      "keywords": [
+        "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38",
+        "\uae4c\ubbf8\ub178",
+        "\ubc30\ub0ad \ubb34\uac8c",
+        "10% \ubc95\uce59",
+        "\ud328\ud0b9 \ub9ac\uc2a4\ud2b8",
+        "\uc9d0 \ub35c\uae30",
+        "\ubb3c \ubb34\uac8c",
+        "\ucf54\ub808\uc624\uc2a4"
+      ],
+      "author": {
+        "@id": "https://caminonote.blogspot.com/#person-eomyulsan"
+      },
+      "publisher": {
+        "@id": "https://caminonote.blogspot.com/#person-eomyulsan"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://caminonote.blogspot.com/2026/12/backpack-10-percent-rule.html"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38"
+        },
+        {
+          "@type": "Thing",
+          "name": "\ubc30\ub0ad \ubb34\uac8c"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://product.kyobobook.co.kr/detail/S000219190874"
+        }
+      ],
+      "hasPart": [
+        {
+          "@id": "https://caminonote.blogspot.com/2026/12/backpack-10-percent-rule.html#faq"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
