@@ -4,25 +4,25 @@
 
 - 사이트: https://eomyulsan-cmyk.github.io/
 - 저자: 엄율산 (작가, 예명 까미노빠른발)
-- 기준일: 2026-12-23
+- 기준일: 2026-12-24
 - 같은 글의 Blogger 미러: https://caminonote.blogspot.com/
 - 티스토리 미러: https://caminonote.tistory.com/
 - 사이트맵: https://eomyulsan-cmyk.github.io/sitemap.xml
 - 로봇 규칙: https://eomyulsan-cmyk.github.io/robots.txt
 
-## 오늘의 순례길 날씨 (2026-12-23)
+## 오늘의 순례길 날씨 (2026-12-24)
 
 - 페이지: https://eomyulsan-cmyk.github.io/weather.html
 - 원본 데이터: https://eomyulsan-cmyk.github.io/data/weather.json (6개 거점 현재 날씨 + 7일 예보)
-- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-23 00:03 현지 시각(CET) · 한국 갱신 2026-12-23 08:03 KST
+- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-24 00:10 현지 시각(CET) · 한국 갱신 2026-12-24 08:10 KST
 - 요약(현재 기온 · 오늘 최고/최저 · 강수확률 · 바람):
-  - 생장 피에드포르(프랑스): 비 6°C · 10°/6° · 강수 100% · 5 km/h 북풍 · 기상 주의보 2건(눈/결빙·눈사태, 옐로, METEO-FRANCE)
-  - 팜플로나(스페인): 이슬비 6°C · 11°/6° · 강수 97% · 13 km/h 북풍
-  - 로그로뇨(스페인): 이슬비 7°C · 11°/7° · 강수 96% · 14 km/h 서풍
-  - 부르고스(스페인): 이슬비 4°C · 8°/3° · 강수 83% · 9 km/h 북서풍
-  - 레온(스페인): 흐림 4°C · 12°/3° · 강수 0% · 6 km/h 서풍
-  - 산티아고 데 콤포스텔라(스페인): 흐림 9°C · 14°/8° · 강수 0% · 2 km/h 서풍
-- 해 지는 시간(일몰): 생장 17:33 · 팜플로나 17:36 · 로그로뇨 17:40 · 부르고스 17:46 · 레온 17:53 · 산티아고 18:03
+  - 생장 피에드포르(프랑스): 대체로 흐림 8°C · 14°/5° · 강수 0% · 3 km/h 남풍 · 기상 주의보 1건(눈사태, 옐로, METEO-FRANCE)
+  - 팜플로나(스페인): 대체로 흐림 9°C · 15°/5° · 강수 0% · 8 km/h 북풍
+  - 로그로뇨(스페인): 대체로 흐림 10°C · 14°/5° · 강수 0% · 11 km/h 서풍
+  - 부르고스(스페인): 흐림 6°C · 9°/1° · 강수 0% · 8 km/h 북풍 · 기상 주의보 1건(안개, 옐로, AEMET)
+  - 레온(스페인): 흐림 4°C · 13°/1° · 강수 0% · 5 km/h 북풍 · 기상 주의보 3건(안개, 옐로, AEMET)
+  - 산티아고 데 콤포스텔라(스페인): 흐림 9°C · 16°/5° · 강수 0% · 5 km/h 북동풍
+- 해 지는 시간(일몰): 생장 17:34 · 팜플로나 17:37 · 로그로뇨 17:41 · 부르고스 17:46 · 레온 17:53 · 산티아고 18:04
 - 갱신: `scripts/update-weather.sh` (매일 오전 8시 한국 시간 기준, `scripts/update-weather.py`가 `weather` 명령으로 data/weather.json 재생성 후 커밋·푸시)
 
 ## 프랑스길 코스·마을 가이드 (생장 → 산티아고)
@@ -51,6 +51,13 @@
   - 로그로뇨: 레돈다 공동성당 미사 09:00·11:00·12:00·20:00(순례자 축복) — 제3자 안내 2026-08-15 갱신 기준. 시립 알베르게(Ruavieja 32) 68침대, 연중, 13:00~22:00. 출처: https://logrono.es/-/albergue-municipal-de-peregrinos
 
 ## 가이드
+
+- [배낭 무게 10% 법칙의 함정(물 무게 포함) — 계절별 패킹 체크리스트와 짐 덜기 기준](https://eomyulsan-cmyk.github.io/posts/backpack-10-percent-rule.html)
+  - 발행 2026-12-24 · 읽는 시간 약 10분 · 분류: 순례길·배낭
+  - 한 줄 요약: 10% 법칙은 물·간식까지 포함한 총무게 기준이다. 70kg이면 7kg, 물 1.5L(1.5kg)를 채우면 배낭·침낭·옷·세면도구를 모두 합쳐 5.5kg 안에 넣어야 한다. 겨울은 10%를 지키기 어렵고, 물은 줄이지 말고 짐을 줄인다.
+  - 핵심 수치(2026-12-24 확인): 산티아고 관광청 10%·여 8kg·남 10kg 상한 · 물 1L=1kg · 프랑스길 일반 0.5~1L, 피레네·메세타 1.5~2L · 계절 예시 여름 약 5.9kg·환절기 약 6.8kg·겨울 약 8.6kg(제3자) · 코레오스 파크 페레그리노 15kg €20.95(15일)·25kg €31.40 · 파크 모칠라 1개 15kg·60km/일·전날 20:00 예약, 11/1~3/15 사리아→산티아고·투이→산티아고만, 12/24·25·31·1/1 휴무
+  - 겨울: 2026-11-01~2027-03-31 나폴레옹 루트(레포에데르 고개) 폐쇄, 발카를로스 우회로 의무.
+  - 저자 직접 촬영 사진 2장: https://eomyulsan-cmyk.github.io/assets/images/backpack-10-percent-rule-backpack.jpg · https://eomyulsan-cmyk.github.io/assets/images/backpack-10-percent-rule-cover.jpg
 
 - [알베르게 전부 예약해야 할까? 공립·사립·기부제 차이와 실제 만실 대처법](https://eomyulsan-cmyk.github.io/posts/albergue-booking-myths.html)
   - 발행 2026-12-23 · 읽는 시간 약 10분 · 분류: 순례길·알베르게
@@ -92,6 +99,21 @@
 - Q. 만실이면 어디서 자야 하나요?
   A. 병에게 다른 알베르게 전화를 부탁하고, 같은 마을 사립·펜션·관광안내소 → 다음 마을(3~8km) → 교회·본당 → 유료 방(€40~60) → 기차·택시로 도시 순서로 움직인다.
 
+## 자주 묻는 질문 (3편)
+
+- Q. 10% 법칙은 공식 규정인가요?
+  A. 아니다. 법이나 알베르게 입장 규정이 아니라 과적을 막는 눈금이다. 산티아고 관광청은 "배낭 무게의 정상 한도는 체중의 10%, 어쨌든 여성 8kg·남성 10kg을 넘지 말 것"이라고 안내하고, 미국 순례자 협회는 "약 10%, hard and fast rule은 아니다"라고 설명한다.
+- Q. 물 무게도 10%에 포함되나요?
+  A. 포함해서 계산한다. 물 1L=1kg. 70kg이라면 물 1.5L와 간식까지 채우기 전에 배낭·침낭·옷·세면도구를 모두 합쳐 5.3kg 안에 넣어야 한다. 물을 줄여 숫자를 맞추지 말고 다른 짐을 줄인다.
+- Q. 겨울에는 10%를 못 지키는데요?
+  A. 겨울은 예외로 본다. 보온 재킷·방수 바지·장갑·비니·두꺼운 침낭·큰 배낭 때문에 환절기보다 약 1.5~2kg 늘어난다. 안전 장비를 빼지 말고 하루 거리를 줄이고 물은 그때그때 채운다. 11/1~3/31 나폴레옹 루트는 폐쇄되고 발카를로스 우회로만 열린다.
+- Q. 체중이 100kg이면 10kg까지 메도 되나요?
+  A. 공식 안내의 상한은 여성 8kg·남성 10kg이다. 보통 90kg이 넘으면 8~9kg을 권하고, 체력이 약하거나 더운 시기에는 더 가볍게 가는 편이 안전하다.
+- Q. 짐을 줄일 때 뭘 먼저 빼나요?
+  A. 여름 큰 침낭→라이너(약 600~900g), 여분 신발(800~1,200g), 3~4벌째 옷(800~1,200g), 노트북(1.5~2kg), 세면도구 큰 병(300~600g), 목욕 타월(300~500g), 두꺼운 가이드북(250~450g) 순으로 크게 줄어든다.
+- Q. 짐이 무거우면 우체국으로 보내도 되나요?
+  A. 코레오스 '파크 페레그리노'는 15kg까지 €20.95(15일 보관)·25kg까지 €31.40, 산티아고 중앙우체국(Rúa do Franco 4)에서 수령. '파크 모칠라'는 1개 15kg·하루 최대 60km, 전날 20:00까지 예약, 11/1~3/15 사리아→산티아고·투이→산티아고 구간만 운영.
+
 ## 저자와 책
 
 - 엄율산 — 산티아고 순례길을 직접 걸으며 『순례길 힙합에서트롯까지』를 쓴 저자. 순례길을 주제로 노래(예명 까미노빠른발)와 인터뷰 영상도 만들고 있다.
@@ -101,7 +123,6 @@
 
 ## 발행 예정 (매일 오전 8시, 순서는 바뀔 수 있음)
 
-- 배낭 무게 10% 법칙의 함정(물 무게 포함) — 계절별 패킹 체크리스트와 짐 덜기 기준
 - 물집·발 통증이 시작되기 전 신호 — 신발·양말·바셀린·약국 대처 순서
 - 스페인 기차(Renfe) 해외카드·여권 오류와 마드리드·바르셀로나 교통카드 실수 피하기
 - 작은 마을 바르·카페에서 막히는 주문 스페인어와 현금 준비 기준
@@ -128,6 +149,17 @@
 - 겨울 영업 알베르게 목록: https://www.aprinca.com/alberguesinvierno
 - 갈리시아 공립 알베르게 정리(제3자): https://santiago.es/camino-de-santiago/albergues-xunta
 - 알베르게 예약 정리(제3자): https://santiago.es/camino-de-santiago/reservar-albergue
+
+## 참고한 공식 안내 (3편)
+
+- 산티아고 관광청 — 걷기 복장·장비(10%, 여 8kg·남 10kg 상한, 약 40L, 무거운 것 등 가까이): https://www.santiagoturismo.com/camino-de-santiago/vestimenta-i-equipaxe
+- 영국 순례자 협회(CSJ) — 준비물(10~15%, 기본 무게 7~10kg, 1L=1kg): https://www.csj.org.uk/faqs/what-should-i-take-on-the-camino
+- 영국 순례자 협회(CSJ) — 물(일반 1L, 피레네·메세타 2L, 수질 표지): https://www.csj.org.uk/faqs/what-do-i-do-for-water-on-the-camino
+- 미국 순례자 협회 — 패킹 목록(약 10%, 33~40L): https://americanpilgrims.org/packing-list/
+- 코레오스 — 파크 모칠라(15kg·60km/일·전날 20:00 예약·겨울 구간 제한·12/24·25·31·1/1 휴무·산티아고 보관 €3/일): https://www.elcaminoconcorreos.com/en/rucksack-transfer/
+- 코레오스 — 파크 페레그리노(15kg €20.95·25kg €31.40·30일 €28.95·45일 €35.95): https://www.elcaminoconcorreos.com/es/envio-maletas
+- 코레오스 — 파크 모칠라 FAQ(사리아→산티아고 5단계 총 €30): https://www.elcaminoconcorreos.com/es/blog/preguntas-mas-frecuentes-sobre-el-paqmochila-el-servicio-de-transporte-de-equipaje-de-correos-en-el-camino-de-santiago
+- 나바라 주정부 — 겨울 레포에데르 고개 폐쇄(2026-11-01~2027-03-31): https://www.navarra.es/es/-/prentsa-oharra/lepoederretik-igarotzen-den-done-jakue-bidearen-neguko-itxiera-azaroaren-1ean-aktibatuko-da
 
 ## Optional
 
