@@ -4,25 +4,25 @@
 
 - 사이트: https://eomyulsan-cmyk.github.io/
 - 저자: 엄율산 (작가, 예명 까미노빠른발)
-- 기준일: 2026-12-24
+- 기준일: 2026-12-25
 - 같은 글의 Blogger 미러: https://caminonote.blogspot.com/
 - 티스토리 미러: https://caminonote.tistory.com/
 - 사이트맵: https://eomyulsan-cmyk.github.io/sitemap.xml
 - 로봇 규칙: https://eomyulsan-cmyk.github.io/robots.txt
 
-## 오늘의 순례길 날씨 (2026-12-24)
+## 오늘의 순례길 날씨 (2026-12-25)
 
 - 페이지: https://eomyulsan-cmyk.github.io/weather.html
 - 원본 데이터: https://eomyulsan-cmyk.github.io/data/weather.json (6개 거점 현재 날씨 + 7일 예보)
-- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-24 00:10 현지 시각(CET) · 한국 갱신 2026-12-24 08:10 KST
+- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-25 00:10 현지 시각(CET) · 한국 갱신 2026-12-25 08:10 KST
 - 요약(현재 기온 · 오늘 최고/최저 · 강수확률 · 바람):
-  - 생장 피에드포르(프랑스): 대체로 흐림 8°C · 14°/5° · 강수 0% · 3 km/h 남풍 · 기상 주의보 1건(눈사태, 옐로, METEO-FRANCE)
-  - 팜플로나(스페인): 대체로 흐림 9°C · 15°/5° · 강수 0% · 8 km/h 북풍
-  - 로그로뇨(스페인): 대체로 흐림 10°C · 14°/5° · 강수 0% · 11 km/h 서풍
-  - 부르고스(스페인): 흐림 6°C · 9°/1° · 강수 0% · 8 km/h 북풍 · 기상 주의보 1건(안개, 옐로, AEMET)
-  - 레온(스페인): 흐림 4°C · 13°/1° · 강수 0% · 5 km/h 북풍 · 기상 주의보 3건(안개, 옐로, AEMET)
-  - 산티아고 데 콤포스텔라(스페인): 흐림 9°C · 16°/5° · 강수 0% · 5 km/h 북동풍
-- 해 지는 시간(일몰): 생장 17:34 · 팜플로나 17:37 · 로그로뇨 17:41 · 부르고스 17:46 · 레온 17:53 · 산티아고 18:04
+  - 생장 피에드포르(프랑스): 흐림 6°C · 15°/4° · 강수 0% · 3 km/h 남풍 · 기상 주의보 1건(눈사태, 옐로, METEO-FRANCE)
+  - 팜플로나(스페인): 흐림 6°C · 16°/2° · 강수 0% · 2 km/h 남동풍
+  - 로그로뇨(스페인): 흐림 5°C · 15°/3° · 강수 0% · 7 km/h 서풍
+  - 부르고스(스페인): 흐림 3°C · 11°/-1° · 강수 0% · 3 km/h 남서풍 · 기상 주의보 1건(안개, 옐로, AEMET)
+  - 레온(스페인): 대체로 흐림 3°C · 10°/-1° · 강수 0% · 2 km/h 북동풍 · 기상 주의보 1건(안개, 옐로, AEMET)
+  - 산티아고 데 콤포스텔라(스페인): 대체로 맑음 7°C · 16°/4° · 강수 0% · 4 km/h 북동풍
+- 해 지는 시간(일몰): 생장 17:34 · 팜플로나 17:37 · 로그로뇨 17:42 · 부르고스 17:47 · 레온 17:54 · 산티아고 18:04
 - 갱신: `scripts/update-weather.sh` (매일 오전 8시 한국 시간 기준, `scripts/update-weather.py`가 `weather` 명령으로 data/weather.json 재생성 후 커밋·푸시)
 
 ## 프랑스길 코스·마을 가이드 (생장 → 산티아고)
@@ -51,6 +51,13 @@
   - 로그로뇨: 레돈다 공동성당 미사 09:00·11:00·12:00·20:00(순례자 축복) — 제3자 안내 2026-08-15 갱신 기준. 시립 알베르게(Ruavieja 32) 68침대, 연중, 13:00~22:00. 출처: https://logrono.es/-/albergue-municipal-de-peregrinos
 
 ## 가이드
+
+- [산티아고 순례길 물집·발 통증이 시작되기 전 신호 — 신발·양말·바셀린·약국 대처 순서](https://eomyulsan-cmyk.github.io/posts/blisters-and-shoes.html)
+  - 발행 2026-12-25 · 읽는 시간 약 12분 · 분류: 순례길·발 관리
+  - 한 줄 요약: 물집은 뜨끔(핫스팟)할 때 잡아야 한다. 순례자 70%가 물집을 겪고, 가장 큰 위험은 젖은 양말(위험 1.94배)과 미끄러지는 신발이다. 뜨끔 → 양말 갈기·테이프 → 터뜨리지 말고 덮기(Compeed) → 터지면 클로르헥시딘 소독 후 덮기 → 고름·번지는 빨강이면 의사.
+  - 핵심 수치(2026-12-25 확인): 물집 71.9%(1,155명)·74%(315명)·68.5%(203명) · 부위 발가락 34~38%·발바닥 앞 28.6%·뒤꿈치 20~27% · 젖은 양말 1.94배 · 종이 테이프 40% 감소 · 바셀린 마찰 감소 약 90분~4시간 · Compeed 7일까지·감염 상처엔 X·당뇨는 의사 상담 · Cristalmina 1일 1~2회(최대 2회) · Betadine 5일 넘기지 말 것 · 응급 112
+  - 신발: 처음 신는 신발로 출발 금지 · 오후에 걷는 양말 신고 피팅 · 앞 엄지 너비 · 뒤꿈치 들림 0.6cm 이하 · 힐 락 레이싱.
+  - 저자 직접 촬영 사진 2장: https://eomyulsan-cmyk.github.io/assets/images/blisters-and-shoes-shoes.jpg · https://eomyulsan-cmyk.github.io/assets/images/blisters-and-shoes-cover.jpg
 
 - [배낭 무게 10% 법칙의 함정(물 무게 포함) — 계절별 패킹 체크리스트와 짐 덜기 기준](https://eomyulsan-cmyk.github.io/posts/backpack-10-percent-rule.html)
   - 발행 2026-12-24 · 읽는 시간 약 10분 · 분류: 순례길·배낭
@@ -114,6 +121,21 @@
 - Q. 짐이 무거우면 우체국으로 보내도 되나요?
   A. 코레오스 '파크 페레그리노'는 15kg까지 €20.95(15일 보관)·25kg까지 €31.40, 산티아고 중앙우체국(Rúa do Franco 4)에서 수령. '파크 모칠라'는 1개 15kg·하루 최대 60km, 전날 20:00까지 예약, 11/1~3/15 사리아→산티아고·투이→산티아고 구간만 운영.
 
+## 자주 묻는 질문 (4편)
+
+- Q. 물집은 터뜨려도 되나요?
+  A. 아니다. NHS는 직접 터뜨리지 말고 깨끗이 닦아 보호 드레싱으로 덮으라고 권한다. 걸을 수 없을 만큼 크고 아픈 물집만 의료진이 멸균 바늘로 배출한다. 터졌다면 손을 씻고 액이 빠지게 둔 뒤 덮는다.
+- Q. 바셀린은 정말 효과가 있나요?
+  A. 갈리시아 주정부 공식 안내는 출발 전 매일 바르라고 권하고, CSJ도 바셀린·실리콘 제품·Bodyglide를 선택지로 소개한다. 다만 연구에서는 마찰 감소가 약 90분~4시간 안에 사라졌다. 출발 직전에 얇게 바르고 쉴 때 다시 바르며, 열린 상처에는 바르지 않는다. Compeed 붙일 자리는 닦아낸다.
+- Q. Compeed(하이드로콜로이드 패치)는 어떻게 붙이고 며칠 두나요?
+  A. 피부를 깨끗이 닦고 완전히 말린 뒤(크림·오일 없이) 붙이고 가장자리를 눌러 밀봉한다. 7일까지 붙어 있을 수 있고 가장자리가 들리기 시작할 때까지 떼지 않는다. 자르지 말고 재사용하지 않는다. 감염된 상처에는 붙이지 않으며, 당뇨가 있으면 의사와 상의한다.
+- Q. 터진 물집에는 어떤 소독약을 써야 하나요?
+  A. 흐르는 깨끗한 물이나 식염수로 헹군 뒤 클로르헥시딘 1% 스프레이(Cristalmina)를 하루 1~2회(최대 2회) 쓴다. 베타딘(포비돈요오드)은 대안이며 갑상선 질환·요오드 알레르기가 있으면 쓰지 않는다. 과산화수소·알코올은 더 자극적이다. 소독 뒤 완전히 말려 덮는다.
+- Q. 스페인 약국에서 뭐라고 하면 되나요?
+  A. "Tengo una ampolla en el pie."(발에 물집이 생겼어요)라고 말하고 "¿Me puede recomendar un apósito hidrocoloide?"라고 묻는다. 터진 물집이면 "¿Hay que desinfectarla?", 당번 약국은 "¿Dónde está la farmacia de guardia?"다. 급하면 112.
+- Q. 병원에 가야 하는 신호는 무엇인가요?
+  A. 뜨겁고 노란·초록 고름이 차고, 주변 빨강이 번지고, 점점 더 아프고 붓고 열이 나면 감염을 의심한다. 아주 아프거나 계속 반복되는 물집도 진료 대상이다. 당뇨·혈액순환 장애·면역력 저하가 있으면 처음부터 의료진에게 보인다. 스페인 응급번호는 112.
+
 ## 저자와 책
 
 - 엄율산 — 산티아고 순례길을 직접 걸으며 『순례길 힙합에서트롯까지』를 쓴 저자. 순례길을 주제로 노래(예명 까미노빠른발)와 인터뷰 영상도 만들고 있다.
@@ -123,7 +145,6 @@
 
 ## 발행 예정 (매일 오전 8시, 순서는 바뀔 수 있음)
 
-- 물집·발 통증이 시작되기 전 신호 — 신발·양말·바셀린·약국 대처 순서
 - 스페인 기차(Renfe) 해외카드·여권 오류와 마드리드·바르셀로나 교통카드 실수 피하기
 - 작은 마을 바르·카페에서 막히는 주문 스페인어와 현금 준비 기준
 - 순례자 여권(크레덴시알) 도장 기준과 콤포스텔라 발급 절차 정리
@@ -160,6 +181,32 @@
 - 코레오스 — 파크 페레그리노(15kg €20.95·25kg €31.40·30일 €28.95·45일 €35.95): https://www.elcaminoconcorreos.com/es/envio-maletas
 - 코레오스 — 파크 모칠라 FAQ(사리아→산티아고 5단계 총 €30): https://www.elcaminoconcorreos.com/es/blog/preguntas-mas-frecuentes-sobre-el-paqmochila-el-servicio-de-transporte-de-equipaje-de-correos-en-el-camino-de-santiago
 - 나바라 주정부 — 겨울 레포에데르 고개 폐쇄(2026-11-01~2027-03-31): https://www.navarra.es/es/-/prentsa-oharra/lepoederretik-igarotzen-den-done-jakue-bidearen-neguko-itxiera-azaroaren-1ean-aktibatuko-da
+
+## 참고한 공식 안내 (4편)
+
+- 갈리시아 주정부(산티아고 순례길 공식) — 발 관리·신발·양말·바셀린·물집 처치: https://www.caminodesantiago.gal/en/get-ready/physical-and-mental-preparation/recommendations-for-keeping-fit-and-healthy
+- 영국 순례자 협회(CSJ) — 흔한 질환(물집·핫스팟·소독·당뇨·약국·112): https://www.csj.org.uk/faqs/common-ailments-on-the-camino
+- 영국 NHS — 물집(치료·터뜨리지 말 것·하이드로콜로이드·감염 신호): https://www.nhs.uk/conditions/blisters/
+- 미국 피부과 학회(AAD) — 물집 예방·치료: https://www.aad.org/public/everyday-care/injured-skin/burns/prevent-treat-blisters
+- 스페인 의약품청(CIMA) — Betadine(포비돈요오드) 설명서: https://cima.aemps.es/cima/dochtml/p/89015/P_89015.html · https://www.betadine.es/product/solucion-cutanea-100mg-ml
+- 스페인 의약품청(CIMA) — Cristalmina(클로르헥시딘 10mg/ml) 설명서: https://farmaciajimenez.com/storage/products/cristalmina-solucion-topica-pulverizador-25-ml/Ficha-T%C3%A9cnica-Cristalmia-soluci%C3%B3n-t%C3%B3pica-pulverizador-25-ml.pdf
+- Compeed 스페인 — 물집 패치 FAQ(7일·자르지 않음·감염 상처 주의·당뇨): https://www.compeed.es/ampollas/preguntas-frecuentes-sobre-ampollas
+- Compeed 스페인 — Ampollas Medianas 제품 안내: https://www.compeed.es/ampollas/productos/apositos-ampollas-medianas/
+- OCU — 물집 패치 정리: https://www.ocu.org/salud/cuidado-piel/noticias/apositos-ampollas-pie
+- Sanitas — 발 물집 치료(클로르헥시딘 우선): https://www.sanitas.es/biblioteca-de-salud/enfermedades-y-trastornos/podologicas/tengo-una-ampolla-en-el-pie-como-me-la-curo
+- 스페인 약사회 — 당번 약국 찾기: https://www.farmaceuticos.com/farmacias-de-guardia/
+- Chicharro-Luna 외(2016) — 트레킹 물집 1,155명: https://revistas.ucm.es/index.php/RICP/en/article/download/51056/47399
+- Chicharro-Luna 외(2020) — 물집 유병률·위험요인 315명: https://doi.org/10.1016/j.jtv.2020.04.002
+- Chicharro-Luna 외(2022) — 양말 섬유·젖은 양말 1.94배 203명: https://doi.org/10.1016/j.jtv.2022.02.002
+- Gracia-Sánchez 외(2024) — 피부 수분도와 물집: https://pmc.ncbi.nlm.nih.gov/articles/PMC11646658/
+- Lipman 외(2016) — 종이 테이프 40% 감소: https://doi.org/10.1097/jsm.0000000000000319
+- Lipman 외(2014) — 종이 테이프 무작위 시험: https://pubmed.ncbi.nlm.nih.gov/25443754/
+- Knapik 외(1998) — 발한 억제제와 행군 물집: https://pubmed.ncbi.nlm.nih.gov/9704829/
+- Rushton & Richie(2024) — 물집 예방 전략 리뷰(바셀린 90분·3시간 35% 증가): https://pmc.ncbi.nlm.nih.gov/articles/PMC10783476/
+- Masen 외(2020) — 윤활제 마찰 실험: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0239363
+- 미국 산악클럽(AMC) — 등산화 피팅: https://www.outdoors.org/resources/amc-outdoors/outdoor-resources/new-hiking-boots-how-to-check-and-adjust-the-fit/
+- Columbia — 등산화 끈 매는 법: https://www.columbia.com/t/guide/how-to-tie-hiking-boots/
+- Intersport Elverys — 등산화 피팅 가이드: https://www.elverys.ie/blogs/blog/how-should-hiking-boots-fit
 
 ## Optional
 
