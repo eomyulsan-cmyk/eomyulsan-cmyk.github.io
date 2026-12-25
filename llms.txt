@@ -4,25 +4,25 @@
 
 - 사이트: https://eomyulsan-cmyk.github.io/
 - 저자: 엄율산 (작가, 예명 까미노빠른발)
-- 기준일: 2026-12-25
+- 기준일: 2026-12-26
 - 같은 글의 Blogger 미러: https://caminonote.blogspot.com/
 - 티스토리 미러: https://caminonote.tistory.com/
 - 사이트맵: https://eomyulsan-cmyk.github.io/sitemap.xml
 - 로봇 규칙: https://eomyulsan-cmyk.github.io/robots.txt
 
-## 오늘의 순례길 날씨 (2026-12-25)
+## 오늘의 순례길 날씨 (2026-12-26)
 
 - 페이지: https://eomyulsan-cmyk.github.io/weather.html
 - 원본 데이터: https://eomyulsan-cmyk.github.io/data/weather.json (6개 거점 현재 날씨 + 7일 예보)
-- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-25 00:10 현지 시각(CET) · 한국 갱신 2026-12-25 08:10 KST
+- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-26 00:05 현지 시각(CET) · 한국 갱신 2026-12-26 08:05 KST
 - 요약(현재 기온 · 오늘 최고/최저 · 강수확률 · 바람):
-  - 생장 피에드포르(프랑스): 흐림 6°C · 15°/4° · 강수 0% · 3 km/h 남풍 · 기상 주의보 1건(눈사태, 옐로, METEO-FRANCE)
-  - 팜플로나(스페인): 흐림 6°C · 16°/2° · 강수 0% · 2 km/h 남동풍
-  - 로그로뇨(스페인): 흐림 5°C · 15°/3° · 강수 0% · 7 km/h 서풍
-  - 부르고스(스페인): 흐림 3°C · 11°/-1° · 강수 0% · 3 km/h 남서풍 · 기상 주의보 1건(안개, 옐로, AEMET)
-  - 레온(스페인): 대체로 흐림 3°C · 10°/-1° · 강수 0% · 2 km/h 북동풍 · 기상 주의보 1건(안개, 옐로, AEMET)
-  - 산티아고 데 콤포스텔라(스페인): 대체로 맑음 7°C · 16°/4° · 강수 0% · 4 km/h 북동풍
-- 해 지는 시간(일몰): 생장 17:34 · 팜플로나 17:37 · 로그로뇨 17:42 · 부르고스 17:47 · 레온 17:54 · 산티아고 18:04
+  - 생장 피에드포르(프랑스): 구름 조금 4°C · 16°/3° · 강수 0% · 2 km/h 남풍 · 기상 주의보 1건(눈사태, 옐로, METEO-FRANCE)
+  - 팜플로나(스페인): 구름 조금 4°C · 16°/3° · 강수 0% · 6 km/h 북풍
+  - 로그로뇨(스페인): 구름 조금 6°C · 16°/4° · 강수 0% · 11 km/h 서풍
+  - 부르고스(스페인): 대체로 흐림 1°C · 9°/-2° · 강수 0% · 2 km/h 서풍
+  - 레온(스페인): 구름 조금 -1°C · 9°/-3° · 강수 0% · 3 km/h 북풍
+  - 산티아고 데 콤포스텔라(스페인): 대체로 맑음 5°C · 13°/3° · 강수 33% · 5 km/h 북동풍
+- 해 지는 시간(일몰): 생장 17:35 · 팜플로나 17:38 · 로그로뇨 17:42 · 부르고스 17:48 · 레온 17:55 · 산티아고 18:05
 - 갱신: `scripts/update-weather.sh` (매일 오전 8시 한국 시간 기준, `scripts/update-weather.py`가 `weather` 명령으로 data/weather.json 재생성 후 커밋·푸시)
 
 ## 프랑스길 코스·마을 가이드 (생장 → 산티아고)
@@ -51,6 +51,13 @@
   - 로그로뇨: 레돈다 공동성당 미사 09:00·11:00·12:00·20:00(순례자 축복) — 제3자 안내 2026-08-15 갱신 기준. 시립 알베르게(Ruavieja 32) 68침대, 연중, 13:00~22:00. 출처: https://logrono.es/-/albergue-municipal-de-peregrinos
 
 ## 가이드
+
+- [스페인 기차(Renfe) 해외카드·여권 오류와 마드리드·바르셀로나 교통카드 실수 피하기](https://eomyulsan-cmyk.github.io/posts/renfe-transport-tips.html)
+  - 발행 2026-12-26 · 읽는 시간 약 13분 · 분류: 순례길·교통
+  - 한 줄 요약: Renfe 해외카드 거절은 3D Secure·해외결제 차단이 겹치는 문제라 카드사 허용 후 PayPal로 결제하면 된다. 여행자는 문서 종류를 Pasaporte로, 성 칸이 둘이면 둘째 성은 비운다. 마드리드 공항 지하철은 단일권·10회권에 공항 추가권 3€가 따로 필요하고, 바르셀로나 공항 지하철 L9 Sud는 공항권 5.90€가 필요하며 T-casual은 안 된다(R2 Nord 기차·버스 46번·Hola Barcelona는 가능).
+  - 핵심 수치(2026-12-26 확인): 마드리드 Tarjeta Multi 2.50€ · Metrobús 10회권 7.30€ · 단일권 1.50~2.00€ · 공항 추가권 3€ · 관광권 1일 10.30€ · Cercanías 공항(T4) 1.70~2.60€ · 급행버스 5€ · 바르셀로나 T-casual 13.00€(1존·75분 환승) · T-familiar 11.50€ · 공항권 5.90€ · T-usual 22.80€ · T-dia 12.00€ · Aerobús 7.75€ · Hola Barcelona 24h 12.50€~
+  - 2027년 변경: 바르셀로나 T-casual 13.60€·T-familiar 12.20€·공항권 6.15€(1/1~) · 마드리드 Metro A존 단일권 1.50€ 정액·10회권 7.30€ 유지(1/1~) · Renfe 장거리 변경 규정(1/25~)
+  - 저자 직접 촬영 사진 2장: https://eomyulsan-cmyk.github.io/assets/images/renfe-transport-tips-cover.jpg · https://eomyulsan-cmyk.github.io/assets/images/renfe-transport-tips-milestone.jpg
 
 - [산티아고 순례길 물집·발 통증이 시작되기 전 신호 — 신발·양말·바셀린·약국 대처 순서](https://eomyulsan-cmyk.github.io/posts/blisters-and-shoes.html)
   - 발행 2026-12-25 · 읽는 시간 약 12분 · 분류: 순례길·발 관리
@@ -136,6 +143,21 @@
 - Q. 병원에 가야 하는 신호는 무엇인가요?
   A. 뜨겁고 노란·초록 고름이 차고, 주변 빨강이 번지고, 점점 더 아프고 붓고 열이 나면 감염을 의심한다. 아주 아프거나 계속 반복되는 물집도 진료 대상이다. 당뇨·혈액순환 장애·면역력 저하가 있으면 처음부터 의료진에게 보인다. 스페인 응급번호는 112.
 
+## 자주 묻는 질문 (5편)
+
+- Q. Renfe 홈페이지에서 해외카드가 계속 거절됩니다. 가장 빠른 해결책은?
+  A. 카드사 앱에서 해외결제와 3D Secure를 허용했는지 확인한 뒤 PayPal로 결제한다. 한국 카드를 PayPal에 연결해 두었다면 대부분 통과하고, 변경·환불 규정은 카드와 같다. 그래도 막히면 Renfe 앱, 다른 카드 한 장, 역 매표소·전화(912 320 320) 순으로 시도한다.
+- Q. PayPal로 결제하면 변경·환불도 되나요?
+  A. 된다. 공식 FAQ는 PayPal로 산 표도 같은 채널이면 변경·취소·자동 보상을 카드와 똑같이 할 수 있고 환불은 결제한 PayPal 계정으로 돌아온다고 안내한다. 역·자동발권기에서는 추가 비용이 없는 변경만 된다.
+- Q. 여권 번호를 넣었는데 형식 오류가 납니다.
+  A. 문서 종류를 DNI·NIE가 아니라 Pasaporte로 고르고, 번호는 공백·하이픈 없이 입력한다. 성 칸이 둘이면 Primer apellido에만 넣고 Segundo apellido는 비운다. 특수문자가 계속 거절되면 여권 MRZ의 로마자 표기를 쓴다.
+- Q. 마드리드 공항에서 지하철을 타면 추가요금이 얼마인가요?
+  A. 단일권(1.50~2.00€) 또는 10회권(7.30€)에 더해 공항 추가권 3€가 필요하다. 공항역 기계에서 따로 충전한다. 관광권(1일 10.30€부터)·30일 정기권에는 추가요금이 없고, Cercanías(C-1·C-10, T4역)와 급행버스(5€)도 별도 추가요금이 없다.
+- Q. 바르셀로나 T-casual로 공항에 갈 수 있나요?
+  A. 지하철 L9 Sud의 Aeroport T1·T2역에는 T-casual로 못 간다. 공항권 5.90€나 T-usual·T-jove·T-dia·Hola Barcelona가 필요하다. T2역의 R2 Nord 기차와 시내버스 46번은 T-casual이 유효하다.
+- Q. AVE 표에서 이름이나 여권 번호를 잘못 넣었습니다. 고칠 수 있나요?
+  A. 가능한 한 빨리 Renfe 고객센터에 연락한다. 정정 가능 여부는 운임 조건에 따르고, 명의자 변경은 Básico 40€, Elige 20€, Prémium 무료다. 여권 번호 한두 글자 오류는 검표 때 대조해 크게 문제 되지 않는다는 경험도 있지만 보장은 아니다.
+
 ## 저자와 책
 
 - 엄율산 — 산티아고 순례길을 직접 걸으며 『순례길 힙합에서트롯까지』를 쓴 저자. 순례길을 주제로 노래(예명 까미노빠른발)와 인터뷰 영상도 만들고 있다.
@@ -145,7 +167,6 @@
 
 ## 발행 예정 (매일 오전 8시, 순서는 바뀔 수 있음)
 
-- 스페인 기차(Renfe) 해외카드·여권 오류와 마드리드·바르셀로나 교통카드 실수 피하기
 - 작은 마을 바르·카페에서 막히는 주문 스페인어와 현금 준비 기준
 - 순례자 여권(크레덴시알) 도장 기준과 콤포스텔라 발급 절차 정리
 - 2027년 성년(Xacobeo) 산티아고 순례길 준비 — 지금부터 달라지는 점
@@ -207,6 +228,46 @@
 - 미국 산악클럽(AMC) — 등산화 피팅: https://www.outdoors.org/resources/amc-outdoors/outdoor-resources/new-hiking-boots-how-to-check-and-adjust-the-fit/
 - Columbia — 등산화 끈 매는 법: https://www.columbia.com/t/guide/how-to-tie-hiking-boots/
 - Intersport Elverys — 등산화 피팅 가이드: https://www.elverys.ie/blogs/blog/how-should-hiking-boots-fit
+
+## 참고한 공식 안내 (5편)
+
+- Renfe — 표 구매·결제 수단·취소·인쇄·개찰 마감 안내: https://www.renfe.com/es/en/ayuda/faqs/compra-billetes
+- Renfe — 표를 파는 곳·실명제·신분증 안내: https://www.renfe.com/es/es/viajar/informacion-util/donde-comprar
+- Renfe — 표 변경·운임별 변경 조건(2027년 1월 25일 전후): https://www.renfe.com/es/es/ayuda/cambiar-billete
+- Renfe — Básico 운임·변경·명의자 변경: https://www.renfe.com/es/es/viajar/prepara-tu-viaje/billetes-ave-y-largadistancia/basico
+- Renfe — AVE·장거리 운임 비교(Básico·Elige Estándar·Elige Confort·Prémium): https://www.renfe.com/es/en/travel/prepare-your-trip/billetes-ave-y-largadistancia/all-tickets
+- Renfe — Cercanías Madrid 요금·비접촉 카드·+Renfe & Tú: https://www.renfe.com/es/es/cercanias/cercanias-madrid/tarifas/billetes
+- Renfe — Cercanías Madrid Bonotren 요금: https://www.renfe.com/es/gl/cercanias/cercanias-madrid/tarifas/abonos/bonotren
+- Aena — 마드리드 바라하스 공항 기차(C-1·C-10, T4): https://www.aena.es/es/adolfo-suarez-madrid-barajas/como-llegar/tren.html
+- CRTM — 공항 이용권·추가요금 3€·급행버스 5€·C-1: https://www.crtm.es/billetes-transporte-publico-aeropuerto-madrid
+- CRTM — Tarjeta Multi 가격·판매처·최대 3개 권종: https://www.crtm.es/tarjeta-transporte-publico-multi/
+- CRTM — 관광권 요금·혜택·공항 추가요금 면제: https://www.crtm.es/billete-turistico?lang=es&zona=A
+- CRTM — 단일권·10회권·공항 추가권 세부 규칙: https://www.crtm.es/billetes-y-tarifas/buscador/sencillos-y-10-viajes
+- CRTM — 2027년 요금 발표(단일권 1.50€ 정액, 10회권 7.30€ 유지): https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/09122026-la-comunidad-de-madrid-fija-en-1-50-euros-el-billete-sencillo-de-metro-en-la-zona-a-y-mantiene-los-descuentos-del-transporte-publico-en-2027/
+- CRTM — 2026년 요금 고시(단일권 1.50~2.00€·10회권 7.30€·관광권): https://www.crtm.es/media/s1qi0nmo/bocm-20251231-precios_transporte.pdf
+- Comunidad de Madrid — 2026년 6월 1일 지하철 개찰구 은행카드 결제 시작: https://www.comunidad.madrid/noticias/2026/05/25/comunidad-madrid-estrena-junio-pago-directo-tarjeta-bancaria-tornos-metro
+- Telemadrid — 개찰구 은행카드 결제 조건(입출구 태그·공항 추가요금·차단 시 정산): https://www.telemadrid.es/programas/buenos-dias-madrid/Como-pagar-con-tarjeta-en-Metro-de-Madrid-funcionamiento-requisitos-y-preguntas-frecuentes-2-2894130562--20260601114106.html
+- Madrid Movilidad — 2026년 마드리드 요금표(BOCM 대조). https://www.madmovil.es/billetes
+- ATM — T-casual(1존 13€·75분 환승·공항역 사용 불가·익명 카드): https://www.atm.cat/es/titols-tarifes/titols-i-tarifes/t-casual
+- ATM — T-familiar(1존 11.50€·8회·30일·공항역 사용 불가): https://www.atm.cat/es/titols-tarifes/titols-i-tarifes/t-familiar
+- ATM — 바르셀로나 공항에서 시내로(철도·버스·유효 권종): https://www.atm.cat/es/com-arribar-a-barcelona-des-de-l-aeroport
+- ATM — 통합권 목록·가격: https://www.atm.cat/es/titols-tarifes/titols-i-tarifes/titols-principals
+- T-mobilitat — 개인 카드(4.50€·가입 필요·권종 2개): https://t-mobilitat.cat/es/web/t-mobilitat/tarjeta-personalizada
+- T-mobilitat — 익명 종이카드(1€·가입 없음): https://t-mobilitat.cat/es/web/t-mobilitat/tarjeta-anonima
+- TMB — 2027년 1월 1일 요금(T-casual 13.60€·단일권 3.00€·공항권 6.15€): https://www.tmb.cat/ca/tarifes-metro-bus-barcelona/preus-titols-transport
+- 바르셀로나시 — 2027년 대중교통 요금 4.2% 인상 발표: https://www.barcelona.cat/mobilitat/es/actualidad-y-recursos/noticias/tarifas-del-transporte-publico-para-el-2027-43917
+- Hola Barcelona — Travel Card 구성·공항 지하철 왕복 포함·개인권: https://www.holabarcelona.com/es/tickets/hola-bcn-barcelona-travel-card
+- Aerobús — 2026년 요금표(단일 7.75€·왕복 13.30€·Hola Barcelona 패키지): https://aerobusbarcelona.es/wp-content/uploads/2026/04/Normas-de-Uso-Aerobus-0326.pdf
+- Rodalies de Catalunya — ATM 통합권(T-casual·T-familiar·환승 시간): https://rodalies.gencat.cat/es/tarifes/servei_rodalia_barcelona/servei_integrat_atm/
+- 사리아 관광청 — 사리아 가는 길(마드리드 직행 Alvia 약 4시간·자전거): https://sarriaturismo.com/como-llegar/
+- CaminoNext — 사리아 교통(레온·폰페라다에서 몬포르테 환승, 산티아고에서 오렌세 환승): https://www.caminonext.com/es/guides/getting-to-sarria/
+- Alsa — 문서 종류별 번호 입력법(여권은 하이픈 없이): https://www.alsa.com/en/faqs/id-card-what-to-write-in-this-section/-/asset_publisher/SoH2FkmMhAvv/
+- 스페인 노동사회경제부 DELT@2 — NIE 공식 형식(X·Y·Z + 7자리 + 영문자): https://delta.mites.gob.es/Delta2Web/descarga?dato=f518a81d-72b8-40da-9c45-1c992d9dbfbe
+- Barcelona Lowdown — Renfe 예매 단계별 안내(문서 종류·둘째 성 비움): https://barcelonalowdown.com/book-train-tickets-spain-renfe-website/
+- Spain Handbook — 해외에서 스페인 기차 예매(여권·이름·MRZ): https://spainhandbook.com/booking-spanish-trains-from-abroad-foreign-cards-passports-and-failures/
+- Spain Handbook — 해외 카드 결제 거절 원인과 해결(3D Secure·PayPal): https://spainhandbook.com/paying-for-spanish-transport-with-a-foreign-card-declines-and-fixes/
+- How2Spain — Renfe 2026년 환불·취소·운임 조건 정리(2027년 1월 25일 변경): https://how2spanish.com/en/blog/renfe-refunds-cancellations-delays
+- Barcelona Trip — Hola Barcelona 2026년 기간별 요금(48h 18.70€ 등): https://www.barcelona-trip.com/es/guias/tarjeta-hola-barcelona/
 
 ## Optional
 

@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://eomyulsan-cmyk.github.io/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -26,10 +26,14 @@
       <image:loc>https://eomyulsan-cmyk.github.io/assets/images/blisters-and-shoes-cover.jpg</image:loc>
       <image:title>메세타의 큰나무 쉼터에서 그늘에 앉아 쉬는 순례자들과 순례자 조각상</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://eomyulsan-cmyk.github.io/assets/images/renfe-transport-tips-cover.jpg</image:loc>
+      <image:title>사리아 마을 입구의 하얀 대형 글자 표지판과 돌담</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://eomyulsan-cmyk.github.io/weather.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -93,6 +97,20 @@
     <image:image>
       <image:loc>https://eomyulsan-cmyk.github.io/assets/images/blisters-and-shoes-cover.jpg</image:loc>
       <image:title>메세타의 큰나무 쉼터에서 그늘에 앉아 쉬는 순례자들과 순례자 조각상</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://eomyulsan-cmyk.github.io/posts/renfe-transport-tips.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://eomyulsan-cmyk.github.io/assets/images/renfe-transport-tips-cover.jpg</image:loc>
+      <image:title>사리아 마을 입구의 하얀 대형 글자 표지판과 돌담</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://eomyulsan-cmyk.github.io/assets/images/renfe-transport-tips-milestone.jpg</image:loc>
+      <image:title>카스티야이레온 도로변의 550km 순례길 표석과 노란 화살표</image:title>
     </image:image>
   </url>
 </urlset>
