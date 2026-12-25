@@ -1,0 +1,162 @@
+<h2 id="sources" style="margin:46px 0 14px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:22px;line-height:1.4;font-weight:800;color:#111827;">참고한 공식 안내</h2>
+<ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;">Renfe — 표 구매·결제 수단·취소·인쇄·개찰 마감 안내: <a href="https://www.renfe.com/es/en/ayuda/faqs/compra-billetes" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.renfe.com/es/en/ayuda/faqs/compra-billetes</a></li><li style="margin:6px 0;">Renfe — 표를 파는 곳·실명제·신분증 안내: <a href="https://www.renfe.com/es/es/viajar/informacion-util/donde-comprar" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.renfe.com/es/es/viajar/informacion-util/donde-comprar</a></li><li style="margin:6px 0;">Renfe — 표 변경·운임별 변경 조건(2027년 1월 25일 전후): <a href="https://www.renfe.com/es/es/ayuda/cambiar-billete" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.renfe.com/es/es/ayuda/cambiar-billete</a></li><li style="margin:6px 0;">Renfe — Básico 운임·변경·명의자 변경: <a href="https://www.renfe.com/es/es/viajar/prepara-tu-viaje/billetes-ave-y-largadistancia/basico" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.renfe.com/es/es/viajar/prepara-tu-viaje/billetes-ave-y-largadistancia/basico</a></li><li style="margin:6px 0;">Renfe — AVE·장거리 운임 비교(Básico·Elige Estándar·Elige Confort·Prémium): <a href="https://www.renfe.com/es/en/travel/prepare-your-trip/billetes-ave-y-largadistancia/all-tickets" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.renfe.com/es/en/travel/prepare-your-trip/billetes-ave-y-largadistancia/all-tickets</a></li><li style="margin:6px 0;">Renfe — Cercanías Madrid 요금·비접촉 카드·+Renfe &amp; Tú: <a href="https://www.renfe.com/es/es/cercanias/cercanias-madrid/tarifas/billetes" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.renfe.com/es/es/cercanias/cercanias-madrid/tarifas/billetes</a></li><li style="margin:6px 0;">Renfe — Cercanías Madrid Bonotren 요금: <a href="https://www.renfe.com/es/gl/cercanias/cercanias-madrid/tarifas/abonos/bonotren" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.renfe.com/es/gl/cercanias/cercanias-madrid/tarifas/abonos/bonotren</a></li><li style="margin:6px 0;">Aena — 마드리드 바라하스 공항 기차(C-1·C-10, T4): <a href="https://www.aena.es/es/adolfo-suarez-madrid-barajas/como-llegar/tren.html" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.aena.es/es/adolfo-suarez-madrid-barajas/como-llegar/tren.html</a></li><li style="margin:6px 0;">CRTM — 공항 이용권·추가요금 3€·급행버스 5€·C-1: <a href="https://www.crtm.es/billetes-transporte-publico-aeropuerto-madrid" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.crtm.es/billetes-transporte-publico-aeropuerto-madrid</a></li><li style="margin:6px 0;">CRTM — Tarjeta Multi 가격·판매처·최대 3개 권종: <a href="https://www.crtm.es/tarjeta-transporte-publico-multi/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.crtm.es/tarjeta-transporte-publico-multi/</a></li><li style="margin:6px 0;">CRTM — 관광권 요금·혜택·공항 추가요금 면제: <a href="https://www.crtm.es/billete-turistico?lang=es&amp;zona=A" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.crtm.es/billete-turistico?lang=es&amp;zona=A</a></li><li style="margin:6px 0;">CRTM — 단일권·10회권·공항 추가권 세부 규칙: <a href="https://www.crtm.es/billetes-y-tarifas/buscador/sencillos-y-10-viajes" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.crtm.es/billetes-y-tarifas/buscador/sencillos-y-10-viajes</a></li><li style="margin:6px 0;">CRTM — 2027년 요금 발표(단일권 1.50€ 정액, 10회권 7.30€ 유지): <a href="https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/09122026-la-comunidad-de-madrid-fija-en-1-50-euros-el-billete-sencillo-de-metro-en-la-zona-a-y-mantiene-los-descuentos-del-transporte-publico-en-2027/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/09122026-la-comunidad-de-madrid-fija-en-1-50-euros-el-billete-sencillo-de-metro-en-la-zona-a-y-mantiene-los-descuentos-del-transporte-publico-en-2027/</a></li><li style="margin:6px 0;">CRTM — 2026년 요금 고시(단일권 1.50~2.00€·10회권 7.30€·관광권): <a href="https://www.crtm.es/media/s1qi0nmo/bocm-20251231-precios_transporte.pdf" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.crtm.es/media/s1qi0nmo/bocm-20251231-precios_transporte.pdf</a></li><li style="margin:6px 0;">Comunidad de Madrid — 2026년 6월 1일 지하철 개찰구 은행카드 결제 시작: <a href="https://www.comunidad.madrid/noticias/2026/05/25/comunidad-madrid-estrena-junio-pago-directo-tarjeta-bancaria-tornos-metro" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.comunidad.madrid/noticias/2026/05/25/comunidad-madrid-estrena-junio-pago-directo-tarjeta-bancaria-tornos-metro</a></li><li style="margin:6px 0;">Telemadrid — 개찰구 은행카드 결제 조건(입출구 태그·공항 추가요금·차단 시 정산): <a href="https://www.telemadrid.es/programas/buenos-dias-madrid/Como-pagar-con-tarjeta-en-Metro-de-Madrid-funcionamiento-requisitos-y-preguntas-frecuentes-2-2894130562--20260601114106.html" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.telemadrid.es/programas/buenos-dias-madrid/Como-pagar-con-tarjeta-en-Metro-de-Madrid-funcionamiento-requisitos-y-preguntas-frecuentes-2-2894130562--20260601114106.html</a></li><li style="margin:6px 0;">Madrid Movilidad — 2026년 마드리드 요금표(BOCM 대조). <a href="https://www.madmovil.es/billetes" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.madmovil.es/billetes</a></li><li style="margin:6px 0;">ATM — T-casual(1존 13€·75분 환승·공항역 사용 불가·익명 카드): <a href="https://www.atm.cat/es/titols-tarifes/titols-i-tarifes/t-casual" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.atm.cat/es/titols-tarifes/titols-i-tarifes/t-casual</a></li><li style="margin:6px 0;">ATM — T-familiar(1존 11.50€·8회·30일·공항역 사용 불가): <a href="https://www.atm.cat/es/titols-tarifes/titols-i-tarifes/t-familiar" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.atm.cat/es/titols-tarifes/titols-i-tarifes/t-familiar</a></li><li style="margin:6px 0;">ATM — 바르셀로나 공항에서 시내로(철도·버스·유효 권종): <a href="https://www.atm.cat/es/com-arribar-a-barcelona-des-de-l-aeroport" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.atm.cat/es/com-arribar-a-barcelona-des-de-l-aeroport</a></li><li style="margin:6px 0;">ATM — 통합권 목록·가격: <a href="https://www.atm.cat/es/titols-tarifes/titols-i-tarifes/titols-principals" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.atm.cat/es/titols-tarifes/titols-i-tarifes/titols-principals</a></li><li style="margin:6px 0;">T-mobilitat — 개인 카드(4.50€·가입 필요·권종 2개): <a href="https://t-mobilitat.cat/es/web/t-mobilitat/tarjeta-personalizada" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://t-mobilitat.cat/es/web/t-mobilitat/tarjeta-personalizada</a></li><li style="margin:6px 0;">T-mobilitat — 익명 종이카드(1€·가입 없음): <a href="https://t-mobilitat.cat/es/web/t-mobilitat/tarjeta-anonima" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://t-mobilitat.cat/es/web/t-mobilitat/tarjeta-anonima</a></li><li style="margin:6px 0;">TMB — 2027년 1월 1일 요금(T-casual 13.60€·단일권 3.00€·공항권 6.15€): <a href="https://www.tmb.cat/ca/tarifes-metro-bus-barcelona/preus-titols-transport" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.tmb.cat/ca/tarifes-metro-bus-barcelona/preus-titols-transport</a></li><li style="margin:6px 0;">바르셀로나시 — 2027년 대중교통 요금 4.2% 인상 발표: <a href="https://www.barcelona.cat/mobilitat/es/actualidad-y-recursos/noticias/tarifas-del-transporte-publico-para-el-2027-43917" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.barcelona.cat/mobilitat/es/actualidad-y-recursos/noticias/tarifas-del-transporte-publico-para-el-2027-43917</a></li><li style="margin:6px 0;">Hola Barcelona — Travel Card 구성·공항 지하철 왕복 포함·개인권: <a href="https://www.holabarcelona.com/es/tickets/hola-bcn-barcelona-travel-card" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.holabarcelona.com/es/tickets/hola-bcn-barcelona-travel-card</a></li><li style="margin:6px 0;">Aerobús — 2026년 요금표(단일 7.75€·왕복 13.30€·Hola Barcelona 패키지): <a href="https://aerobusbarcelona.es/wp-content/uploads/2026/04/Normas-de-Uso-Aerobus-0326.pdf" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://aerobusbarcelona.es/wp-content/uploads/2026/04/Normas-de-Uso-Aerobus-0326.pdf</a></li><li style="margin:6px 0;">Rodalies de Catalunya — ATM 통합권(T-casual·T-familiar·환승 시간): <a href="https://rodalies.gencat.cat/es/tarifes/servei_rodalia_barcelona/servei_integrat_atm/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://rodalies.gencat.cat/es/tarifes/servei_rodalia_barcelona/servei_integrat_atm/</a></li><li style="margin:6px 0;">사리아 관광청 — 사리아 가는 길(마드리드 직행 Alvia 약 4시간·자전거): <a href="https://sarriaturismo.com/como-llegar/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://sarriaturismo.com/como-llegar/</a></li><li style="margin:6px 0;">CaminoNext — 사리아 교통(레온·폰페라다에서 몬포르테 환승, 산티아고에서 오렌세 환승): <a href="https://www.caminonext.com/es/guides/getting-to-sarria/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.caminonext.com/es/guides/getting-to-sarria/</a></li><li style="margin:6px 0;">Alsa — 문서 종류별 번호 입력법(여권은 하이픈 없이): <a href="https://www.alsa.com/en/faqs/id-card-what-to-write-in-this-section/-/asset_publisher/SoH2FkmMhAvv/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.alsa.com/en/faqs/id-card-what-to-write-in-this-section/-/asset_publisher/SoH2FkmMhAvv/</a></li><li style="margin:6px 0;">스페인 노동사회경제부 DELT@2 — NIE 공식 형식(X·Y·Z + 7자리 + 영문자): <a href="https://delta.mites.gob.es/Delta2Web/descarga?dato=f518a81d-72b8-40da-9c45-1c992d9dbfbe" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://delta.mites.gob.es/Delta2Web/descarga?dato=f518a81d-72b8-40da-9c45-1c992d9dbfbe</a></li><li style="margin:6px 0;">Barcelona Lowdown — Renfe 예매 단계별 안내(문서 종류·둘째 성 비움): <a href="https://barcelonalowdown.com/book-train-tickets-spain-renfe-website/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://barcelonalowdown.com/book-train-tickets-spain-renfe-website/</a></li><li style="margin:6px 0;">Spain Handbook — 해외에서 스페인 기차 예매(여권·이름·MRZ): <a href="https://spainhandbook.com/booking-spanish-trains-from-abroad-foreign-cards-passports-and-failures/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://spainhandbook.com/booking-spanish-trains-from-abroad-foreign-cards-passports-and-failures/</a></li><li style="margin:6px 0;">Spain Handbook — 해외 카드 결제 거절 원인과 해결(3D Secure·PayPal): <a href="https://spainhandbook.com/paying-for-spanish-transport-with-a-foreign-card-declines-and-fixes/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://spainhandbook.com/paying-for-spanish-transport-with-a-foreign-card-declines-and-fixes/</a></li><li style="margin:6px 0;">How2Spain — Renfe 2026년 환불·취소·운임 조건 정리(2027년 1월 25일 변경): <a href="https://how2spanish.com/en/blog/renfe-refunds-cancellations-delays" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://how2spanish.com/en/blog/renfe-refunds-cancellations-delays</a></li><li style="margin:6px 0;">Barcelona Trip — Hola Barcelona 2026년 기간별 요금(48h 18.70€ 등): <a href="https://www.barcelona-trip.com/es/guias/tarjeta-hola-barcelona/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.barcelona-trip.com/es/guias/tarjeta-hola-barcelona/</a></li></ul>
+</div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://caminonote.blogspot.com/#person-eomyulsan",
+      "name": "\uc5c4\uc728\uc0b0",
+      "jobTitle": "\uc791\uac00",
+      "description": "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38\uc744 \uc9c1\uc811 \uac78\uc73c\uba70 \u300e\uc21c\ub840\uae38 \ud799\ud569\uc5d0\uc11c\ud2b8\ub86f\uae4c\uc9c0\u300f\ub97c \uc4f4 \uc800\uc790",
+      "url": "https://caminonote.blogspot.com/p/about.html#eomyulsan",
+      "knowsAbout": [
+        "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38",
+        "\ud504\ub791\uc2a4\uae38 \ucf54\uc2a4",
+        "Renfe \uae30\ucc28 \uc608\ub9e4",
+        "\uc2a4\ud398\uc778 \ub300\uc911\uad50\ud1b5",
+        "\ub9c8\ub4dc\ub9ac\ub4dc \uad50\ud1b5\uce74\ub4dc",
+        "\ubc14\ub974\uc140\ub85c\ub098 \uad50\ud1b5\uce74\ub4dc"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://product.kyobobook.co.kr/detail/S000219190874",
+      "name": "\uc21c\ub840\uae38 \ud799\ud569\uc5d0\uc11c\ud2b8\ub86f\uae4c\uc9c0",
+      "url": "https://product.kyobobook.co.kr/detail/S000219190874",
+      "author": {
+        "@id": "https://caminonote.blogspot.com/#person-eomyulsan"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "\ubd80\ud06c\ud06c(Bookk)"
+      },
+      "datePublished": "2025-10-21",
+      "inLanguage": "ko",
+      "isbn": "9791112076304",
+      "numberOfPages": 176,
+      "bookFormat": "https://schema.org/Paperback",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://product.kyobobook.co.kr/detail/S000219190874",
+        "price": "14500",
+        "priceCurrency": "KRW"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://caminonote.blogspot.com/2026/12/renfe-transport-tips.html#faq",
+      "url": "https://caminonote.blogspot.com/2026/12/renfe-transport-tips.html#faq",
+      "inLanguage": "ko-KR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Renfe \ud648\ud398\uc774\uc9c0\uc5d0\uc11c \ud574\uc678\uce74\ub4dc\uac00 \uacc4\uc18d \uac70\uc808\ub429\ub2c8\ub2e4. \uac00\uc7a5 \ube60\ub978 \ud574\uacb0\ucc45\uc740?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\uce74\ub4dc\uc0ac \uc571\uc5d0\uc11c \ud574\uc678\uacb0\uc81c\uc640 3D Secure(\uc628\ub77c\uc778 \ubcf8\uc778 \uc778\uc99d)\ub97c \ud5c8\uc6a9\ud588\ub294\uc9c0 \uba3c\uc800 \ud655\uc778\ud55c \ub4a4, PayPal\uc744 \uc120\ud0dd\uc9c0\ub85c \uace0\ub974\uc138\uc694. \ud55c\uad6d \uce74\ub4dc\ub97c PayPal \uacc4\uc815\uc5d0 \uc5f0\uacb0\ud574 \ub450\uc5c8\ub2e4\uba74 Renfe\uc5d0\uc11c PayPal\ub85c \uacb0\uc81c\ud558\uba74 \ub300\ubd80\ubd84 \ud1b5\uacfc\ud558\uace0, \uacb0\uc81c\u00b7\ubcc0\uacbd\u00b7\ud658\ubd88 \uaddc\uc815\uc740 \uce74\ub4dc\uc640 \uac19\uc2b5\ub2c8\ub2e4. \uadf8\ub798\ub3c4 \ub9c9\ud788\uba74 Renfe \uc571, \ub2e4\ub978 \uce74\ub4dc \ud55c \uc7a5, \uc5ed \ub9e4\ud45c\uc18c\u00b7\uc804\ud654(912 320 320) \uc21c\uc73c\ub85c \uc2dc\ub3c4\ud558\uc138\uc694."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PayPal\ub85c \uacb0\uc81c\ud558\uba74 \ubcc0\uacbd\u00b7\ud658\ubd88\ub3c4 \ub418\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\ub429\ub2c8\ub2e4. Renfe \uacf5\uc2dd FAQ\ub294 PayPal\ub85c \uc0b0 \ud45c\ub3c4 \uac19\uc740 \ucc44\ub110(\uc628\ub77c\uc778)\uc774\ub77c\uba74 \ubcc0\uacbd\u00b7\ucde8\uc18c\u00b7\uc790\ub3d9 \ubcf4\uc0c1\uc744 \uce74\ub4dc \uacb0\uc81c\uc640 \ub611\uac19\uc774 \ud560 \uc218 \uc788\uace0, \ud658\ubd88\uc740 \uacb0\uc81c\uc5d0 \uc4f4 PayPal \uacc4\uc815\uc73c\ub85c \ub3cc\uc544\uc628\ub2e4\uace0 \uc548\ub0b4\ud569\ub2c8\ub2e4. \ub2e4\ub9cc \uc5ed\u00b7\uc790\ub3d9\ubc1c\uad8c\uae30\uc5d0\uc11c\ub294 \ucd94\uac00 \ube44\uc6a9\uc774 \uc5c6\ub294 \ubcc0\uacbd\ub9cc \ub429\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\uc5ec\uad8c \ubc88\ud638\ub97c \ub123\uc5c8\ub294\ub370 '\ud615\uc2dd\uc774 \ub9de\uc9c0 \uc54a\ub294\ub2e4'\ub294 \uc624\ub958\uac00 \ub0a9\ub2c8\ub2e4. \uc5b4\ub5bb\uac8c \ud558\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\ubb38\uc11c \uc885\ub958\ub97c DNI\u00b7NIE\uac00 \uc544\ub2c8\ub77c Pasaporte(\uc5ec\uad8c)\ub85c \uace0\ub974\uc138\uc694. \ubc88\ud638\ub294 \uc5ec\uad8c\uc5d0 \uc801\ud78c \ub300\ub85c \ub744\uc5b4\uc4f0\uae30\u00b7\ud558\uc774\ud508 \uc5c6\uc774 \ub123\uace0, \uc22b\uc790 0\u00b7\uc601\ubb38\uc790 O\ub97c \uad6c\ubd84\ud558\uc138\uc694. \uc774\ub984 \uce78\uc774 \ub458\ub85c \ub098\ub258\uba74 \uc131\uc740 Primer apellido\uc5d0\ub9cc \ub123\uace0 Segundo apellido\ub294 \ube44\uc6c1\ub2c8\ub2e4. \ud558\uc774\ud508\u00b7\ud2b9\uc218\ubb38\uc790\uac00 \ub4e4\uc5b4\uac04 \uc774\ub984\uc774 \uacc4\uc18d \uac70\uc808\ub418\uba74 \uc5ec\uad8c MRZ\uc758 \ub85c\ub9c8\uc790 \ud45c\uae30\ub97c \uc4f0\uc138\uc694."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\ub9c8\ub4dc\ub9ac\ub4dc \uacf5\ud56d\uc5d0\uc11c \uc9c0\ud558\ucca0\uc744 \ud0c0\uba74 \ucd94\uac00\uc694\uae08\uc774 \uc5bc\ub9c8\uc778\uac00\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\ub2e8\uc77c\uad8c(1.50~2.00\u20ac) \ub610\ub294 10\ud68c\uad8c(7.30\u20ac)\uc5d0 \ub354\ud574 \uacf5\ud56d \ucd94\uac00\uad8c(Suplemento de Aeropuerto) 3\u20ac\uac00 \ud544\uc694\ud569\ub2c8\ub2e4. \uacf5\ud56d\uc5ed \uae30\uacc4\uc5d0\uc11c 3\u20ac\ub97c \ub530\ub85c \ucda9\uc804\ud574 \uce74\ub4dc\uc5d0 \uc62c\ub9ac\uc138\uc694. \uad00\uad11\uad8c(1\uc77c 10.30\u20ac\ubd80\ud130)\uc774\ub098 30\uc77c \uc815\uae30\uad8c(A\uc874 \ud3ec\ud568)\uc5d0\ub294 \uacf5\ud56d \ucd94\uac00\uc694\uae08\uc774 \ubd99\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4. \uacf5\ud56d \uae09\ud589\ubc84\uc2a4(5\u20ac)\uc640 Cercan\u00edas(C-1\u00b7C-10, T4\uc5ed)\ub294 \ubcc4\ub3c4 \ucd94\uac00\uc694\uae08\uc774 \uc5c6\uc2b5\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\ubc14\ub974\uc140\ub85c\ub098 T-casual\ub85c \uacf5\ud56d\uc5d0 \uac08 \uc218 \uc788\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\uc9c0\ud558\ucca0 L9 Sud\uc758 Aeroport T1\u00b7T2\uc5ed\uc5d0\ub294 T-casual\ub85c \ubabb \uac11\ub2c8\ub2e4. \uadf8 \uc5ed\uc5d0\uc11c\ub294 \uacf5\ud56d\uad8c 5.90\u20ac\ub098 T-usual\u00b7T-jove\u00b7T-dia\u00b7Hola Barcelona\uac00 \ud544\uc694\ud569\ub2c8\ub2e4. \ub300\uc2e0 T2\uc5ed\uc758 R2 Nord \uae30\ucc28\uc640 \uc2dc\ub0b4\ubc84\uc2a4 46\ubc88\uc740 T-casual\uc774 \uc720\ud6a8\ud569\ub2c8\ub2e4. \uacf5\ud56d \uc9c0\ud558\ucca0\uc744 \uc4f0\ub824\uba74 \ucc98\uc74c\ubd80\ud130 \uacf5\ud56d\uad8c\uc744 \uc0ac\uac70\ub098, T2\ub85c \uac00\uc11c \uae30\ucc28\ub97c \ud0c0\uc138\uc694."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AVE \ud45c\uc5d0\uc11c \uc774\ub984\uc774\ub098 \uc5ec\uad8c \ubc88\ud638\ub97c \uc798\ubabb \ub123\uc5c8\uc2b5\ub2c8\ub2e4. \uace0\uce60 \uc218 \uc788\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\uac00\ub2a5\ud55c \ud55c \ube68\ub9ac Renfe \uace0\uac1d\uc13c\ud130\uc5d0 \uc5f0\ub77d\ud558\uc138\uc694. \uacf5\uc2dd FAQ\ub294 \uc815\uc815 \uac00\ub2a5 \uc5ec\ubd80\ub97c \uc6b4\uc784 \uc870\uac74\uc5d0 \ub530\ub978\ub2e4\uace0\ub9cc \uc548\ub0b4\ud558\uace0, \uba85\uc758\uc790 \ubcc0\uacbd\uc740 B\u00e1sico 40\u20ac, Elige 20\u20ac, Pr\u00e9mium \ubb34\ub8cc\uc785\ub2c8\ub2e4. \uc5ec\uad8c \ubc88\ud638 \ud55c\ub450 \uae00\uc790 \uc624\ub958\ub294 \uac80\ud45c \ub54c \uc5ec\uad8c\uacfc \ub300\uc870\ud574 \ud06c\uac8c \ubb38\uc81c \ub418\uc9c0 \uc54a\ub294\ub2e4\ub294 \uc774\uc6a9\uc790 \uacbd\ud5d8\ub3c4 \uc788\uc9c0\ub9cc, \ubcf4\uc7a5\uc740 \uc544\ub2c8\ub2c8 \ucd9c\ubc1c \uc804\uc5d0 \ubb38\uc758\ud558\uace0 \uc608\uc57d \ubc88\ud638\ub97c \uc800\uc7a5\ud574 \ub450\uc138\uc694."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://caminonote.blogspot.com/2026/12/renfe-transport-tips.html#article",
+      "url": "https://caminonote.blogspot.com/2026/12/renfe-transport-tips.html",
+      "headline": "\uc2a4\ud398\uc778 \uae30\ucc28(Renfe) \ud574\uc678\uce74\ub4dc\u00b7\uc5ec\uad8c \uc624\ub958\uc640 \ub9c8\ub4dc\ub9ac\ub4dc\u00b7\ubc14\ub974\uc140\ub85c\ub098 \uad50\ud1b5\uce74\ub4dc \uc2e4\uc218 \ud53c\ud558\uae30",
+      "image": [
+        "https://eomyulsan-cmyk.github.io/assets/images/renfe-transport-tips-cover.jpg",
+        "https://eomyulsan-cmyk.github.io/assets/images/renfe-transport-tips-milestone.jpg"
+      ],
+      "description": "Renfe \ud574\uc678\uce74\ub4dc\uac00 \ub9c9\ud788\uba74 PayPal\ub85c, \uc5ec\uad8c\uc740 Pasaporte\ub85c. \ub9c8\ub4dc\ub9ac\ub4dc Tarjeta Multi\u00b7\uacf5\ud56d \ucd94\uac00\uc694\uae08 3\u20ac, \ubc14\ub974\uc140\ub85c\ub098 T-casual\u00b7T-familiar\u00b7L9 Sud \uacf5\ud56d\uad8c 5.90\u20ac\u00b7R2 Nord \ucc28\uc774\ub97c 2026\ub144 12\uc6d4 \uc694\uae08\uc73c\ub85c \uc815\ub9ac\ud588\uc2b5\ub2c8\ub2e4.",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "inLanguage": "ko-KR",
+      "articleSection": "\uc21c\ub840\uae38\u00b7\uad50\ud1b5",
+      "keywords": [
+        "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38",
+        "\uae4c\ubbf8\ub178",
+        "Renfe",
+        "\uc2a4\ud398\uc778 \uae30\ucc28",
+        "\ub9c8\ub4dc\ub9ac\ub4dc \uad50\ud1b5\uce74\ub4dc",
+        "\ubc14\ub974\uc140\ub85c\ub098 \uad50\ud1b5\uce74\ub4dc",
+        "Tarjeta Multi",
+        "T-casual"
+      ],
+      "author": {
+        "@id": "https://caminonote.blogspot.com/#person-eomyulsan"
+      },
+      "publisher": {
+        "@id": "https://caminonote.blogspot.com/#person-eomyulsan"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://caminonote.blogspot.com/2026/12/renfe-transport-tips.html"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38"
+        },
+        {
+          "@type": "Thing",
+          "name": "\uc2a4\ud398\uc778 \uae30\ucc28\u00b7\ub300\uc911\uad50\ud1b5"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://product.kyobobook.co.kr/detail/S000219190874"
+        }
+      ],
+      "hasPart": [
+        {
+          "@id": "https://caminonote.blogspot.com/2026/12/renfe-transport-tips.html#faq"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
