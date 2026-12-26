@@ -4,25 +4,25 @@
 
 - 사이트: https://eomyulsan-cmyk.github.io/
 - 저자: 엄율산 (작가, 예명 까미노빠른발)
-- 기준일: 2026-12-26
+- 기준일: 2026-12-27
 - 같은 글의 Blogger 미러: https://caminonote.blogspot.com/
 - 티스토리 미러: https://caminonote.tistory.com/
 - 사이트맵: https://eomyulsan-cmyk.github.io/sitemap.xml
 - 로봇 규칙: https://eomyulsan-cmyk.github.io/robots.txt
 
-## 오늘의 순례길 날씨 (2026-12-26)
+## 오늘의 순례길 날씨 (2026-12-27)
 
 - 페이지: https://eomyulsan-cmyk.github.io/weather.html
 - 원본 데이터: https://eomyulsan-cmyk.github.io/data/weather.json (6개 거점 현재 날씨 + 7일 예보)
-- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-26 00:05 현지 시각(CET) · 한국 갱신 2026-12-26 08:05 KST
+- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-27 00:05 현지 시각(CET) · 한국 갱신 2026-12-27 08:05 KST
 - 요약(현재 기온 · 오늘 최고/최저 · 강수확률 · 바람):
-  - 생장 피에드포르(프랑스): 구름 조금 4°C · 16°/3° · 강수 0% · 2 km/h 남풍 · 기상 주의보 1건(눈사태, 옐로, METEO-FRANCE)
-  - 팜플로나(스페인): 구름 조금 4°C · 16°/3° · 강수 0% · 6 km/h 북풍
-  - 로그로뇨(스페인): 구름 조금 6°C · 16°/4° · 강수 0% · 11 km/h 서풍
-  - 부르고스(스페인): 대체로 흐림 1°C · 9°/-2° · 강수 0% · 2 km/h 서풍
-  - 레온(스페인): 구름 조금 -1°C · 9°/-3° · 강수 0% · 3 km/h 북풍
-  - 산티아고 데 콤포스텔라(스페인): 대체로 맑음 5°C · 13°/3° · 강수 33% · 5 km/h 북동풍
-- 해 지는 시간(일몰): 생장 17:35 · 팜플로나 17:38 · 로그로뇨 17:42 · 부르고스 17:48 · 레온 17:55 · 산티아고 18:05
+  - 생장 피에드포르(프랑스): 흐림 6°C · 11°/6° · 강수 94% · 4 km/h 남풍 · 기상 주의보 1건(눈사태 주의보(옐로) · METEO-FRANCE)
+  - 팜플로나(스페인): 흐림 7°C · 10°/7° · 강수 83% · 9 km/h 북풍
+  - 로그로뇨(스페인): 흐림 4°C · 10°/4° · 강수 62% · 9 km/h 서풍
+  - 부르고스(스페인): 흐림 1°C · 7°/1° · 강수 0% · 7 km/h 북동풍
+  - 레온(스페인): 대체로 흐림 0°C · 10°/-1° · 강수 0% · 5 km/h 북풍
+  - 산티아고 데 콤포스텔라(스페인): 흐림 10°C · 12°/7° · 강수 52% · 3 km/h 북풍
+- 해 지는 시간(일몰): 생장 17:36 · 팜플로나 17:39 · 로그로뇨 17:43 · 부르고스 17:48 · 레온 17:55 · 산티아고 18:06
 - 갱신: `scripts/update-weather.sh` (매일 오전 8시 한국 시간 기준, `scripts/update-weather.py`가 `weather` 명령으로 data/weather.json 재생성 후 커밋·푸시)
 
 ## 프랑스길 코스·마을 가이드 (생장 → 산티아고)
@@ -51,6 +51,13 @@
   - 로그로뇨: 레돈다 공동성당 미사 09:00·11:00·12:00·20:00(순례자 축복) — 제3자 안내 2026-08-15 갱신 기준. 시립 알베르게(Ruavieja 32) 68침대, 연중, 13:00~22:00. 출처: https://logrono.es/-/albergue-municipal-de-peregrinos
 
 ## 가이드
+
+- [작은 마을 바르·카페에서 막히는 주문 스페인어와 현금 준비 기준](https://eomyulsan-cmyk.github.io/posts/camino-spanish-cafe-cash.html)
+  - 발행 2026-12-27 · 읽는 시간 약 16분 · 분류: 순례길·바르·현금
+  - 한 줄 요약: 바르에서는 카운터에 서서 cortado(우유 조금) 또는 café con leche(거의 반반)를 주문하고 디카페인은 de máquina·de sobre를 말한다. 저녁에는 menú del peregrino(첫째·둘째·후식·빵·음료 한 가격, 2026년 10~15€)를 찾고, 물은 agua del grifo로 무료로 받는다. 카드가 안 되는 바는 있어도 카드 추가요금·현금 거부는 불법이며, 현금은 5·10·20€권과 동전으로, ATM은 은행 기계에서 EUR(유로)로 뽑고 sin conversión을 고른다.
+  - 핵심 수치(2026-12-27 확인): 커피 solo 1.20€·cortado 1.35€·con leche 1.45€(아라곤 2025-26 기본 가격표) · 마을 카페 1.20~1.60€ · 대도시 1.80~2.00€ · tapa 2.50~4€·media ración 6~8€·ración 10~14€ · menú del peregrino 10~15€(도시·갈리시아 12~16€) · 카드 최소금액은 사전 고지 시 합법 · 카드 이용 추가요금은 불법 · 현금 결제 상한 1,000€(비거주 개인 지급인 10,000€) · 동전 50개 초과 거절 가능 · 은행 ATM 비고객 수수료 1.50~2.95€ · Euronet 1.95~4.99€+DCC · contactless 50€ 이하 PIN 없음 · 입출국 10,000€ 이상 세관 신고
+  - 카페·주문 스페인어 30문장(카페 4종·디카페인·토스트·보까디요·메뉴 델 페레그리노·수돗물·계산·카드·ATM) · 메뉴 델 페레그리노 첫째(채소 수프)·둘째(알본디가스와 감자튀김) 사진 2장 · 카드·현금 법적 기준표 · 표지판 11종 · 현금 준비 기준 · ATM·DCC 선택표 · IVA·빵값·테라사·팁·수돗물 · 실수 12가지 체크리스트 · FAQ 6문항 · 출처 61곳
+  - 저자 직접 촬영 사진 2장: https://eomyulsan-cmyk.github.io/assets/images/camino-spanish-cafe-cash-cover.jpg · https://eomyulsan-cmyk.github.io/assets/images/camino-spanish-cafe-cash-dish.jpg
 
 - [스페인 기차(Renfe) 해외카드·여권 오류와 마드리드·바르셀로나 교통카드 실수 피하기](https://eomyulsan-cmyk.github.io/posts/renfe-transport-tips.html)
   - 발행 2026-12-26 · 읽는 시간 약 13분 · 분류: 순례길·교통
@@ -158,6 +165,21 @@
 - Q. AVE 표에서 이름이나 여권 번호를 잘못 넣었습니다. 고칠 수 있나요?
   A. 가능한 한 빨리 Renfe 고객센터에 연락한다. 정정 가능 여부는 운임 조건에 따르고, 명의자 변경은 Básico 40€, Elige 20€, Prémium 무료다. 여권 번호 한두 글자 오류는 검표 때 대조해 크게 문제 되지 않는다는 경험도 있지만 보장은 아니다.
 
+## 자주 묻는 질문 (6편)
+
+- Q. 스페인 바르에서 커피는 뭐라고 주문하면 되나요?
+  A. Un café solo(에스프레소), Un cortado(에스프레소에 우유 조금), Un café con leche(커피와 우유 거의 반반) 세 가지면 전국 어디서나 통한다. 뒤에 por favor를 붙이면 된다. 디카페인은 Un descafeinado de máquina(머신) 또는 de sobre(스틱)로 방식을 말하고, 우유를 넣고 싶으면 con leche를 붙인다. 우유 대부분에 커피 한 점이면 manchado, 얼음이면 café con hielo이다.
+- Q. 메뉴 델 페레그리노와 메뉴 델 디아는 뭐가 다른가요? 2026년 가격은?
+  A. 둘 다 첫째·둘째·후식·빵·음료를 한 가격에 내는 세트이다. menú del día는 보통 평일 점심에, menú del peregrino는 순례길 위에서 저녁에 나온다. 2026년 자료 기준 메뉴 델 페레그리노는 대개 10~15€이고, 프랑스길 마을·소도시는 10~12€, 갈리시아 마지막 100km와 도시는 12~15€ 수준이다. 순례자 메뉴가 있으면 보통 18:30 무렵부터 주방이 열립니다.
+- Q. 카드가 안 되는 바에서는 어떻게 하나요? 최소금액은 합법인가요?
+  A. 카드가 안 되는 바는 있다. 스페인 법은 바·레스토랑에 카드 단말기를 의무화하지 않습니다. 카드 최소금액(mínimo 10€ 등)도 손님이 주문하기 전에 눈에 띄게 알린 경우에는 합법이다. 다만 카드 이용 수수료를 따로 받거나 현금 결제를 거부하는 것은 불법이다. 그래서 소액권·동전을 챙기고, 커피·아침처럼 5€ 미만인 결제는 현금으로 하는 게 안전한다.
+- Q. 현금은 얼마나 챙겨야 하나요? 지폐·동전은 어떤 단위가 좋나요?
+  A. 공식 기준은 없지만, 순례길 안내들은 소액권 €5·10·20과 동전을 챙기고 하루 약 50€ 예산을 잡으라고 권한다. 저는 하루 소액 현금 20~30€ + 예비 50€, 큰 마을에 들어갈 때마다 ATM에서 100~200€씩 인출해 3~5일치를 유지하는 방법을 권한다. €100·€200·€500 지폐는 작은 바르에서 거절될 수 있고, 동전은 50개를 넘겨 내면 상점이 거절할 수 있다.
+- Q. ATM 수수료는 얼마이고, 어떻게 아껴요?
+  A. 스페인 주요 은행 ATM의 비고객 인출 수수료는 2025~2026년 기준 대개 1.50~2.95€입니다(CaixaBank 최대 2.50€, Santander 약 2€, BBVA 1.80€ 등). Euronet은 1.95~4.99€에 DCC 환전 마진까지 붙을 수 있어 피하는 게 좋습니다. ATM은 은행 ATM에서, 화면에 뜬 수수료를 확인하고, EUR(유로)를 선택하세요. 체크카드로 뽑고, 은행 영업시간에 이용하면 문제가 생겼을 때 도움을 받기 쉽습니다.
+- Q. 빵값·테라사 추가금·팁·수돗물은 내야 하나요?
+  A. 빵값은 메뉴판에 금액이 적혀 있고 미리 알린 경우에만 받을 수 있다. 테라사·메사 추가금도 메뉴판에 실제 금액이 적혀 있어야 유효하다. cubierto(자리값)·servicio(서비스료) 명목의 추가 요금은 불법이다. 팁은 법적으로 의무가 아니며, 바르·카페는 동전 올림, 레스토랑은 만족하면 5~10% 정도가 흔한 선택이다. 수돗물(agua del grifo)은 무료로 제공해야 하고, 병에 든 물만 값을 받을 수 있다.
+
 ## 저자와 책
 
 - 엄율산 — 산티아고 순례길을 직접 걸으며 『순례길 힙합에서트롯까지』를 쓴 저자. 순례길을 주제로 노래(예명 까미노빠른발)와 인터뷰 영상도 만들고 있다.
@@ -167,7 +189,6 @@
 
 ## 발행 예정 (매일 오전 8시, 순서는 바뀔 수 있음)
 
-- 작은 마을 바르·카페에서 막히는 주문 스페인어와 현금 준비 기준
 - 순례자 여권(크레덴시알) 도장 기준과 콤포스텔라 발급 절차 정리
 - 2027년 성년(Xacobeo) 산티아고 순례길 준비 — 지금부터 달라지는 점
 
@@ -268,6 +289,70 @@
 - Spain Handbook — 해외 카드 결제 거절 원인과 해결(3D Secure·PayPal): https://spainhandbook.com/paying-for-spanish-transport-with-a-foreign-card-declines-and-fixes/
 - How2Spain — Renfe 2026년 환불·취소·운임 조건 정리(2027년 1월 25일 변경): https://how2spanish.com/en/blog/renfe-refunds-cancellations-delays
 - Barcelona Trip — Hola Barcelona 2026년 기간별 요금(48h 18.70€ 등): https://www.barcelona-trip.com/es/guias/tarjeta-hola-barcelona/
+
+## 참고한 공식 안내 (6편)
+
+- Ministerio de Derechos Sociales, Consumo y Agenda 2030 — ¿Puede un restaurante impedirme pagar con tarjeta?: https://www.dsca.gob.es/es/consumo/preguntas-frecuentes/puede-restaurante-impedirme-pagar-tarjeta
+- Ministerio de Derechos Sociales, Consumo y Agenda 2030 — ¿Puede un restaurante cobrarme suplemento por terraza, pan, cubierto o servicio?: https://www.dsca.gob.es/es/consumo/preguntas-frecuentes/puede-restaurante-cobrarme-suplemento-terraza-pan-cubierto-servicio
+- Ministerio de Derechos Sociales, Consumo y Agenda 2030 — ¿Es legal cobrar por un vaso de agua del grifo?: https://www.dsca.gob.es/es/consumo/preguntas-frecuentes/he-pedido-vaso-agua-cafeteria-me-han-cobrado-euro-es-legal
+- Consumo Responde — Prácticas ilegales en servicios de restauración (2023-09-11): https://www.consumoresponde.es/art%C3%ADculos/practicas-ilegales-servicios-restauracion
+- Consumo Responde — Lo que debes saber si tienes un bar o restaurante para evitar reclamaciones (2024-03-27): https://www.consumoresponde.es/actualidad/noticias/debes-saber-tienes-bar-restaurante-evitar-reclamaciones
+- Junta de Andalucía — Consumo advierte de prácticas ilegales en bares y restaurantes (2023-10-26): https://www.juntadeandalucia.es/organismos/presidenciasanidadyemergencias/servicios/actualidad/noticias/detalle/453535.html
+- Comunidad de Madrid — Tarjeta, efectivo y otros medios de pago (2026-07-31 갱신): https://www.comunidad.madrid/consumo/tarjeta-efectivo-otros-medios-pago-puedo-pagar-comercios
+- Comunidad de Madrid — Dinero en efectivo (2025-02-03 갱신): https://www.comunidad.madrid/consumo/dinero-efectivo
+- Centro Europeo del Consumidor en España — Pagos en efectivo limitados a 1.000€ (2024-09-10): https://portal-cec.consumo.gob.es/es/comunicacion/noticias/2024/cec-espana-recuerda-que-los-pagos-en-efectivos-estan-limitados-importes
+- Agencia Tributaria — Restrictions on cash payments (1.000€·10.000€): https://sede.agenciatributaria.gob.es/Sede/en_gb/colaborar-agencia-tributaria/denuncias/denuncia-pagos-efectivo.html
+- Agencia Tributaria — Viajeros: medios de pago (10.000€ 신고): https://sede.agenciatributaria.gob.es/Sede/viajeros-trabajadores-desplazados-fronterizos/viajeros/medios-pago.html
+- Aena — Circulación de bienes y dinero (10.000€ 신고): https://www.aena.es/es/pasajeros/equipajes-controles/aduanas-devolucion-iva/circulacion-bienes-dinero.html
+- Agencia Tributaria — IVA: tipo reducido del 10% (2026): https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-iva-2026/capitulo-04-sujetos-pasivos-repercusion-impositivo/tipo-impositivo/tipo-impositivo-reducido-10-ciento.html
+- Agencia Tributaria — Tipos impositivos en el IVA 2026 (PDF): https://sede.agenciatributaria.gob.es/static_files/Sede/Tema/IVA/IVA_reperc/Tipos_IVA_2026_26_02_2026.pdf
+- Centro Europeo del Consumidor — Nueva norma que garantiza agua de grifo gratis en hostelería (2022-05-31): https://portal-cec.consumo.gob.es/es/comunicacion/noticias/2022/nueva-norma-que-garantiza-agua-de-grifo-gratis-en-hosteleria-y-reduce-el
+- BOE — Real Decreto 3/2023 (제10.4조 수돗물 제공): https://www.boe.es/buscar/pdf/2023/BOE-A-2023-628-consolidado.pdf
+- BOE — Real Decreto 126/2015 (포장하지 않은 음식의 알레르기 정보): https://www.boe.es/buscar/act.php?id=BOE-A-2015-2293
+- AESAN — Etiquetado de sustancias que causan alergias e intolerancias alimentarias: https://portal-public.aesan.gob.es/seguridad-alimentaria/informacion-alimentaria/etiquetado-sustancias
+- Banco de España — Comisión por retirada de efectivo en cajeros: https://clientebancario.bde.es/pcb/es/menu-horizontal/podemosayudarte/comisiones/comisionesproductosbancarios/comision-por-retirada-de-efectivo-en-cajeros.html
+- Banco de España — Si pagas con el móvil, sigue estos consejos de seguridad: https://clientebancario.bde.es/pcb/es/blog/si-pagas-con-el-movil--sigue-estos-consejos-de-seguridad.html
+- OCU — Malas prácticas en bares y restaurantes (2025-07-24): https://www.ocu.org/consumo-familia/derechos-consumidor/consejos/malas-practicas-hosteleria
+- OCU — Pago con tarjeta: dudas frecuentes (2020-02-11): https://www.ocu.org/dinero/tarjetas/consejos/dudas-pago-tarjeta
+- OCU — Hostelería: cosas que te cobran y no sabes (2022-07-24): https://www.ocu.org/consumo-familia/derechos-consumidor/consejos/pagos-hosteleria
+- OCU — Nota de prensa: abusos en bares y restaurantes (2025-07-24): https://www.ocu.org/organizacion/prensa/notas-de-prensa/2025/abusoshosteleria240725
+- BBVA — ¿Es obligatorio tener datáfono o TPV en un bar? (2025-06-18 갱신): https://www.bbva.es/finanzas-vistazo/ae/tpv/es-obligatorio-tener-datafono-en-un-bar.html
+- Comunidad de Cantabria — Medios de pago: cómo puedo pagar en los comercios (2025-06-02): https://comercioyconsumodecantabria.es/detalle/-/journal_content/56_INSTANCE_DETALLE/15369296/82529673
+- Euskadi — Bares y restaurantes: qué pueden y qué no pueden cobrarte: https://www.euskadi.eus/entrada-blog/bares-y-restaurantes-que-pueden-y-que-no-pueden-cobrarte-en-la-factura/web01-ejeduki/es/
+- Iberley — Artículo 12. Menús (menú del día completo·medio menú): https://www.iberley.es/legislacion/articulo-12-ordenacion-empresas-restauracion
+- Consumoteca — Obligaciones de bares, restaurantes y cafeterías: https://www.consumoteca.com/turismo-y-viajes/obligaciones-de-bares-restaurantes-y-cafeterias/
+- Loomis Pay — Propinas en España: cómo funcionan y si son obligatorias (2026-06-25): https://es.loomispay.com/blog/propina%20en%20espana/
+- Profesional Horeca — Las propinas en España ¿son obligatorias? (2025-10-10): https://www.profesionalhoreca.com/propinas-en-espana/
+- N26 — ¿Cómo funcionan los pagos contactless? (한도 50€·150€·5회): https://support.n26.com/es-es/pagos-transferencias-y-retiradas/pagos-con-tarjeta-y-por-internet/como-funcionan-los-pagos-contactless
+- American Express España — Pagos móviles (contactless 한도 50€): https://www.americanexpress.com/es/beneficios/centro-de-seguridad/formas-de-pagar/pagos-moviles/
+- Euronet — ¿Qué es la conversión dinámica de divisas (DCC)? (2025-09-04): https://www.euronetatms.es/que-es-la-conversion-dinamica-de-divisas-dcc/
+- Euronet — Explicación de las tarifas de los cajeros Euronet (2024-09-17): https://www.euronetatms.es/euronet-atm-comisiones-explicadas/
+- Las Provincias — Cajeros: subida de comisiones desde el 1 de julio (2025-06-30): https://www.lasprovincias.es/economia/importante-cambio-llega-cajeros-julio-suben-comisiones-bancos-20250630113258-nt.html
+- Guía de cuentas — Comisión por sacar dinero en un cajero de otro banco (2026-10-19): https://guiadecuentas.com/2026/10/19/comisiones-por-sacar-dinero-en-cajeros-de-otros-bancos/
+- Cuenta bancaria — Comisiones por retirar en cajeros (2026-11-26): https://www.cuentabancaria.net/comisiones/comisiones-retirar-efectivo-en-cajeros
+- Monito — Euronet cajeros: comisiones, precios y alternativas: https://www.monito.com/es/wiki/euronet-cajeros
+- scam.travel — Cajeros Euronet y tipos de cambio abusivos en España (2025-02-01): https://www.scam.travel/es/scams/euronet-atm-spain
+- Camino Mío — Menú del peregrino: precio 2026 y cuándo saltárselo (2026-08-14): https://camino-mio.com/es/guides/pilgrim-menu
+- laSexta — Un turista analiza el menú del peregrino en el Camino de Santiago (2025-06-21): https://www.lasexta.com/programas/equipo-investigacion/turista-analiza-menu-peregrino-camino-santiago-mas-fresco-agua_20250621685674aef68fe227a8456855.html
+- Peregrineo — Qué comer en el Camino: menú del peregrino (2026-10-30): https://peregrineo.com/camino/comer-en-el-camino
+- Camino Albergue — Menús de peregrino en el Camino de Santiago (2026-05-08): https://caminoalbergue.com/es/menus-de-peregrino-en-el-camino-de-santiago/
+- Spazio Wellness — La gastronomía del Camino de Santiago (2025-07-16): https://spaziowellness.eu/la-gastronomia-del-camino-de-santiago/
+- Spanish for Camino — Money matters: cash, cards & Spanish words (2026-05 갱신): https://spanishforcamino.com/2018/05/04/money-matters/
+- NOWHEREMAN — 카미노 돈 이야기(현금·카드·ATM) (2024-12-30): https://nowheremanblog.com/camino-money/
+- Universidad de Zaragoza — Lista de precios básicos de cafetería 2025-2026 (PDF): https://vgeconomica.unizar.es/sites/vgeconomica/files/archivos/PCC/instalaciones_hosteleria/23-24/25-26/4a.precios_basicos_zgz-hu-te_2025-2026_0.pdf
+- El Correo — Un café, dos euros en Bilbao (2025-03-23): https://www.elcorreo.com/bizkaia/cafe-dos-euros-bilbao-caro-20250315013932-nt.html
+- El Diario Montañés — ¿Cuánto cuesta un café en Santander? (2025-02-16): https://www.eldiariomontanes.es/santander/cuesta-cafe-santander-20250216074446-nt.html
+- Garçon Coffee — How to Order Coffee in Spain (2026-02-11): https://garconcoffee.com/how-to-order-coffee-in-spain/
+- El Rincón del Café — Cómo pedir café en España: nombres por regiones (2026-07-15): https://elrincondecafe.es/como-pedir-cafe-espana-regiones-guia
+- SABORA — Cómo pedir café en España: guía definitiva (2025-09-23): https://www.cafesabora.com/es/c%C3%B3mo-pedir-caf%C3%A9-en-espa%C3%B1a-gu%C3%ADa-definitiva
+- Cafe Mallorquin — ¿De máquina o de sobre? Descafeinado en España: https://cafemallorquin.com/es/blogs/news/what-is-a-descafeinado
+- Cafe con notas — Tipos de café en España (2026-09-23): https://cafeconnotas.com/guia/tipos-de-cafe-en-espana/
+- Cafe Restaurante Bar — Cómo ir de tapas en España: guía para principiantes (2026-10 갱신): https://cafe-restaurante-bar.es/comer-en-espana/ir-de-tapas/
+- Tabilingo — How to Order Tapas in Spain: tapa, ración, what's free (2026-05-25): https://tabilingo.com/blog/how-to-order-tapas-in-spain
+- SpainStarter — Tapas vs raciones, pintxos & menú del día (2026-11-07): https://spainstarter.com/guides/tapas-pintxos-and-dining-guide/
+- MenuGuide — Tapa vs ración vs media ración: Spanish portion sizes (2026-10-08): https://menuguide.app/menus/spain/tapa-racion-media-racion/
+- Matador Español — Todo lo que querías saber sobre las tapas (2018-06-11): https://matadornetwork.com/es/todo-lo-que-siempre-quisiste-saber-sobre-las-tapas-y-nunca-te-atreviste-preguntar/
+- 에브리트레일 — 순례길 스페인어 서바이벌: 알베르게·바르·약국 표현 (2026-07-09): https://www.everytrail.co.kr/curated/santiago-story/guides/survival-spanish
 
 ## Optional
 
