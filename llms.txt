@@ -4,25 +4,25 @@
 
 - 사이트: https://eomyulsan-cmyk.github.io/
 - 저자: 엄율산 (작가, 예명 까미노빠른발)
-- 기준일: 2026-12-27
+- 기준일: 2026-12-28
 - 같은 글의 Blogger 미러: https://caminonote.blogspot.com/
 - 티스토리 미러: https://caminonote.tistory.com/
 - 사이트맵: https://eomyulsan-cmyk.github.io/sitemap.xml
 - 로봇 규칙: https://eomyulsan-cmyk.github.io/robots.txt
 
-## 오늘의 순례길 날씨 (2026-12-27)
+## 오늘의 순례길 날씨 (2026-12-28)
 
 - 페이지: https://eomyulsan-cmyk.github.io/weather.html
 - 원본 데이터: https://eomyulsan-cmyk.github.io/data/weather.json (6개 거점 현재 날씨 + 7일 예보)
-- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-27 00:05 현지 시각(CET) · 한국 갱신 2026-12-27 08:05 KST
+- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-28 00:06 현지 시각(CET) · 한국 갱신 2026-12-28 08:06 KST
 - 요약(현재 기온 · 오늘 최고/최저 · 강수확률 · 바람):
-  - 생장 피에드포르(프랑스): 흐림 6°C · 11°/6° · 강수 94% · 4 km/h 남풍 · 기상 주의보 1건(눈사태 주의보(옐로) · METEO-FRANCE)
-  - 팜플로나(스페인): 흐림 7°C · 10°/7° · 강수 83% · 9 km/h 북풍
-  - 로그로뇨(스페인): 흐림 4°C · 10°/4° · 강수 62% · 9 km/h 서풍
-  - 부르고스(스페인): 흐림 1°C · 7°/1° · 강수 0% · 7 km/h 북동풍
-  - 레온(스페인): 대체로 흐림 0°C · 10°/-1° · 강수 0% · 5 km/h 북풍
-  - 산티아고 데 콤포스텔라(스페인): 흐림 10°C · 12°/7° · 강수 52% · 3 km/h 북풍
-- 해 지는 시간(일몰): 생장 17:36 · 팜플로나 17:39 · 로그로뇨 17:43 · 부르고스 17:48 · 레온 17:55 · 산티아고 18:06
+  - 생장 피에드포르(프랑스): 이슬비 10°C · 12°/9° · 강수 90% · 6 km/h 북풍
+  - 팜플로나(스페인): 이슬비 10°C · 11°/9° · 강수 84% · 10 km/h 북풍
+  - 로그로뇨(스페인): 흐림 9°C · 12°/9° · 강수 75% · 17 km/h 서풍
+  - 부르고스(스페인): 흐림 5°C · 10°/4° · 강수 60% · 5 km/h 북풍
+  - 레온(스페인): 흐림 5°C · 13°/2° · 강수 0% · 5 km/h 북서풍 · 기상 주의보 2건(짙은 안개 주의보(옐로) · AEMET)
+  - 산티아고 데 콤포스텔라(스페인): 흐림 10°C · 14°/9° · 강수 0% · 11 km/h 북동풍
+- 해 지는 시간(일몰): 생장 17:36 · 팜플로나 17:39 · 로그로뇨 17:44 · 부르고스 17:49 · 레온 17:56 · 산티아고 18:07
 - 갱신: `scripts/update-weather.sh` (매일 오전 8시 한국 시간 기준, `scripts/update-weather.py`가 `weather` 명령으로 data/weather.json 재생성 후 커밋·푸시)
 
 ## 프랑스길 코스·마을 가이드 (생장 → 산티아고)
@@ -51,6 +51,13 @@
   - 로그로뇨: 레돈다 공동성당 미사 09:00·11:00·12:00·20:00(순례자 축복) — 제3자 안내 2026-08-15 갱신 기준. 시립 알베르게(Ruavieja 32) 68침대, 연중, 13:00~22:00. 출처: https://logrono.es/-/albergue-municipal-de-peregrinos
 
 ## 가이드
+
+- [순례자 여권(크레덴시알) 도장 기준과 콤포스텔라 발급 절차 정리](https://eomyulsan-cmyk.github.io/posts/compostela-credencial.html)
+  - 발행 2026-12-28 · 읽는 시간 약 3분 · 분류: 순례길·크레덴시알
+  - 한 줄 요약: 콤포스텔라는 도보·승마 100km 연속, 자전거 200km 연속(2025년 2월부터 같은 공식 노선의 연속 100km, 마지막 단계는 대성당 직전)이면 신청한다. 도보 마지막 100km·자전거 마지막 200km는 날짜 포함 하루 2개 도장(세요)이 필요하고, 사리아는 114.2km, Km. 100,000 비석은 사리아에서 약 14km 앞 빠라델라 페레이로스(A Pena)에 있다. 도착 후 온라인 등록(알파뉴메릭 코드)→루아 까레따스 33에서 QR 대기표→카운터에서 크레덴시알·신분증 제시. 콤포스텔라 무료, 거리 증명서 3€.
+  - 핵심 수치(2026-12-28 확인): 도보·승마 100km 연속 · 자전거 200km 연속 · 스페인 밖 출발 시 스페인 70km 이상 · 마지막 100km(도보) 하루 2개 도장 · 마지막 100km 전 하루 1개 · 사리아 114.2km · 사리아~Km. 100,000 비석 약 14km · 사리아 현지 크레덴시알 2~3€(론세스바예스 3.50€, 그론세 2026-11) · 대한민국 산티아고 순례자 협회 2026-10-18부터 대성당 공식 크레덴시알 국내 신청(협회 5,000원+택배 3,500원=8,500원부터, 2종 13,500원부터) · 콤포스텔라 무료 · Certificado de Distancia 3€ · 운영시간 10:00~18:00(2026-12 기준, 영문 19:00), 12/25·1/1 휴무
+  - 크레덴시알 발급처(대성당 오피시나 델 페레그리노·승인 기관만) · 도장 하루 2개 기준표 · 2025년 2월 개정 100km 규정 · 사리아 출발 · 증명서 3종(콤포스텔라·비엔베니다·디스탄시아) · 온라인 등록·QR 대기표 5단계 · 실수 6가지 · FAQ 6문항 · 출처 25곳
+  - 저자 직접 촬영 사진 2장: https://eomyulsan-cmyk.github.io/assets/images/compostela-credencial-cover.jpg · https://eomyulsan-cmyk.github.io/assets/images/compostela-credencial-sarria.jpg
 
 - [작은 마을 바르·카페에서 막히는 주문 스페인어와 현금 준비 기준](https://eomyulsan-cmyk.github.io/posts/camino-spanish-cafe-cash.html)
   - 발행 2026-12-27 · 읽는 시간 약 16분 · 분류: 순례길·바르·현금
@@ -180,6 +187,21 @@
 - Q. 빵값·테라사 추가금·팁·수돗물은 내야 하나요?
   A. 빵값은 메뉴판에 금액이 적혀 있고 미리 알린 경우에만 받을 수 있다. 테라사·메사 추가금도 메뉴판에 실제 금액이 적혀 있어야 유효하다. cubierto(자리값)·servicio(서비스료) 명목의 추가 요금은 불법이다. 팁은 법적으로 의무가 아니며, 바르·카페는 동전 올림, 레스토랑은 만족하면 5~10% 정도가 흔한 선택이다. 수돗물(agua del grifo)은 무료로 제공해야 하고, 병에 든 물만 값을 받을 수 있다.
 
+## 자주 묻는 질문 (7편)
+
+- Q. 크레덴시알은 어디서 받나요? 한국에서도 되나요?
+  A. 대한민국 산티아고 순례자 협회(caminocorea.org)에서 2026년 10월 18일부터 산티아고 대성당 발급 공식 크레덴시알을 국내 신청할 수 있다. 협회 여권은 최소 후원금 5,000원 + 택배 3,500원, 대성당판 추가 시 2종 13,500원부터다. 현지에서는 오피시나 델 페레그리노, 성당, 알베르게, 승인 협회에서 받는다.
+- Q. 도장은 하루에 몇 개 찍어야 하나요?
+  A. 마지막 100km(도보·승마) 또는 200km(자전거)에서는 날짜 포함 하루 최소 2개다. 그 앞 구간은 하루 1개 이상이면 된다. 사리아에서 시작하면 첫날부터 하루 2개를 찍는다.
+- Q. 사리아에서 시작하면 몇 km이고, 100km 비석은 어디에 있나요?
+  A. 사리아에서 산티아고까지 약 114.2km다. Km. 100,000 비석은 사리아에서 약 14km 간 빠라델라 페레이로스(A Pena) 구간에 있다. 100km를 약 14km 여유 있게 채운다.
+- Q. 2025년에 바뀐 점은 무엇인가요?
+  A. "마지막 100km"가 아니라 같은 공식 노선의 연속 100km를 걸으면 되도록 바뀌었다. 다만 그 100km를 완성하는 마지막 단계는 대성당 직전이어야 하고, 스페인 밖에서 출발했다면 스페인 구간이 70km 이상이어야 한다.
+- Q. 콤포스텔라와 거리 증명서는 뭐가 다른가요? 얼마인가요?
+  A. 콤포스텔라는 종교·영적 순례를 인정하는 무료 라틴어 증서이고, 거리 증명서는 출발일·출발지·km·도착일·노선을 적은 3€짜리 양피지다. 같은 카운터에서 함께 신청하며, 거리 증명서만 단독으로 받지는 않는다.
+- Q. 산티아고에 도착하면 어떻게 받나요?
+  A. 먼저 oficinadelperegrino.com에서 온라인 등록을 하고 알파뉴메릭 코드를 받아 크레덴시알에 적는다. 루아 까레따스 33 사무소에서 QR 대기표를 받고, 번호가 나오면 크레덴시알과 신분증을 낸다. 운영시간은 2026년 12월 기준 10:00~18:00, 12월 25일·1월 1일은 휴무다.
+
 ## 저자와 책
 
 - 엄율산 — 산티아고 순례길을 직접 걸으며 『순례길 힙합에서트롯까지』를 쓴 저자. 순례길을 주제로 노래(예명 까미노빠른발)와 인터뷰 영상도 만들고 있다.
@@ -189,7 +211,6 @@
 
 ## 발행 예정 (매일 오전 8시, 순서는 바뀔 수 있음)
 
-- 순례자 여권(크레덴시알) 도장 기준과 콤포스텔라 발급 절차 정리
 - 2027년 성년(Xacobeo) 산티아고 순례길 준비 — 지금부터 달라지는 점
 
 ## 참고한 공식 안내 (1편)
@@ -353,6 +374,33 @@
 - MenuGuide — Tapa vs ración vs media ración: Spanish portion sizes (2026-10-08): https://menuguide.app/menus/spain/tapa-racion-media-racion/
 - Matador Español — Todo lo que querías saber sobre las tapas (2018-06-11): https://matadornetwork.com/es/todo-lo-que-siempre-quisiste-saber-sobre-las-tapas-y-nunca-te-atreviste-preguntar/
 - 에브리트레일 — 순례길 스페인어 서바이벌: 알베르게·바르·약국 표현 (2026-07-09): https://www.everytrail.co.kr/curated/santiago-story/guides/survival-spanish
+
+## 참고한 공식 안내 (7편)
+
+- Oficina del Peregrino — La Compostela(요건·등록·QR 대기표·본인 방문·무료): https://oficinadelperegrino.com/peregrinacion/la-compostela/
+- Oficina del Peregrino — La Credencial(공식 발급처·16쪽 수첩·용도): https://oficinadelperegrino.com/index.php/peregrinacion/la-credencial/
+- Oficina del Peregrino — Certificado de Distancia(양피지·11~3월 이메일 신청): https://oficinadelperegrino.com/peregrinacion/certificado-de-distancia/
+- Oficina del Peregrino — Certificate of distance(3€·콤포스텔라 무료): https://oficinadelperegrino.com/en/pilgrimage/certificate-of-distance/
+- Oficina del Peregrino — Preguntas frecuentes(2 sellos por día): https://oficinadelperegrino.com/preguntas-frecuentes/
+- Oficina del Peregrino — Caminos Oficiales y la Credencial(2 sellos·유효기간 없음): https://oficinadelperegrino.com/preparacion/planificacion/
+- Oficina del Peregrino — Registro individual(온라인 개별 등록): https://oficinadelperegrino.com/registro-individual/
+- Oficina del Peregrino — Oficina del Peregrino(주소·운영 안내·12/25·1/1 휴무 시 성물실): https://oficinadelperegrino.com/oficina-peregrino/
+- Oficina del Peregrino — Asociaciones autorizadas: https://oficinadelperegrino.com/preparacion/asociaciones-espanolas/ · https://oficinadelperegrino.com/preparacion/asociaciones-en-el-mundo/
+- Xunta de Galicia — La credencial del peregrino y la Compostela(사리아·바르바델로·폰페라다·70km): https://www.caminodesantiago.gal/es/durante-el-camino/informacion-practica/la-credencial-del-peregrino
+- Catedral de Santiago — Certificado de Distancia(2014, 3€): https://catedraldesantiago.es/la-oficina-del-peregrino-de-la-catedral-de-santiago-crea-el-certificado-de-distancia/
+- 대한민국 산티아고 순례자 협회 — 산티아고 대성당 공식 크레덴시알 국내 발급 신청 안내(2026-10-20, 2026-10-18 시행): https://caminocorea.org/%ea%b3%b5%ec%a7%80-%ec%82%ac%ed%8b%88%ec%95%84%ea%b3%a0-%eb%8c%80%ec%84%b1%eb%8b%b9-%ea%b3%b5%ec%8b%9d-%ed%81%ac%eb%a0%88%eb%8d%b4%ec%8b%9c%ec%95%8c-%ea%b5%ad%eb%82%b4-%eb%b0%9c%ea%b8%89-%ec%8b%a0/
+- 대한민국 산티아고 순례자 협회 — 순례자 여권 준비: https://caminocorea.org/%ec%88%9c%eb%a1%80%ec%9e%90-%ec%97%ac%ea%b6%8c-%ec%a4%80%eb%b9%84/
+- santiago.es — La Compostela: requisitos y cómo conseguirla(2026-12-23 갱신, 운영시간 10:00~18:00): https://santiago.es/camino-de-santiago/compostela
+- santiago.es — Etapa Sarria → Portomarín(114.2km·Km 100 위치): https://santiago.es/camino-de-santiago/etapas/sarria-portomarin
+- SarriaTurismo — Camino de Santiago desde Sarria(114km·사리아): https://sarriaturismo.com/camino-de-santiago-sarria/
+- Correos — Dónde comprar la Credencial del peregrino(2026-11-19, 약 3€): https://www.elcaminoconcorreos.com/es/blog/donde-comprar-la-credencial-del-peregrino-para-el-camino-de-santiago
+- El Progreso — La nueva señalización sitúa el km 100 en Paradela(2016): https://www.elprogreso.es/articulo/noticias/la-nueva-senalizacion-del-camino-situa-el-kilometro-100-en-paradela/20160303010000370320.html
+- peregrinodesantiago.es — Mojón del km 100 en Paradela(2026-11-15): https://peregrinodesantiago.es/mojon-kilometro-100-camino-frances-paradela/
+- Camino Mío — Certificado de distancia(2026-12-23): https://camino-mio.com/es/guides/the-distancia-certificate
+- Guía Rutas — Cuánto cuesta hacer el Camino de Santiago 2026/2027(크레덴시알 3€·론세스바예스 3.50€): https://guiarutas.es/caminos/cuanto-cuesta-camino-santiago/
+- CaminoGO — 크레덴시알 받는 곳과 스탬프 찍는 법(2026-12-21): https://caminogo.app/ko/guide/pilgrim-passport-credencial
+- Fresco Tours — The new Pilgrim Credential and requesting your Compostela(QR 등록 절차): https://frescotours.com/the-new-pilgrim-credential-and-requesting-your-compostela/
+- viajecaminodesantiago.com — Cómo registrarse para recoger la Compostela(2026-07-14): https://viajecaminodesantiago.com/consejos-peregrinos/registro-compostela-camino-santiago/
 
 ## Optional
 
