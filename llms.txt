@@ -4,25 +4,25 @@
 
 - 사이트: https://eomyulsan-cmyk.github.io/
 - 저자: 엄율산 (작가, 예명 까미노빠른발)
-- 기준일: 2026-12-28
+- 기준일: 2026-12-29
 - 같은 글의 Blogger 미러: https://caminonote.blogspot.com/
 - 티스토리 미러: https://caminonote.tistory.com/
 - 사이트맵: https://eomyulsan-cmyk.github.io/sitemap.xml
 - 로봇 규칙: https://eomyulsan-cmyk.github.io/robots.txt
 
-## 오늘의 순례길 날씨 (2026-12-28)
+## 오늘의 순례길 날씨 (2026-12-29)
 
 - 페이지: https://eomyulsan-cmyk.github.io/weather.html
 - 원본 데이터: https://eomyulsan-cmyk.github.io/data/weather.json (6개 거점 현재 날씨 + 7일 예보)
-- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-28 00:06 현지 시각(CET) · 한국 갱신 2026-12-28 08:06 KST
+- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-29 00:05 현지 시각(CET) · 한국 갱신 2026-12-29 08:05 KST
 - 요약(현재 기온 · 오늘 최고/최저 · 강수확률 · 바람):
-  - 생장 피에드포르(프랑스): 이슬비 10°C · 12°/9° · 강수 90% · 6 km/h 북풍
-  - 팜플로나(스페인): 이슬비 10°C · 11°/9° · 강수 84% · 10 km/h 북풍
-  - 로그로뇨(스페인): 흐림 9°C · 12°/9° · 강수 75% · 17 km/h 서풍
-  - 부르고스(스페인): 흐림 5°C · 10°/4° · 강수 60% · 5 km/h 북풍
-  - 레온(스페인): 흐림 5°C · 13°/2° · 강수 0% · 5 km/h 북서풍 · 기상 주의보 2건(짙은 안개 주의보(옐로) · AEMET)
-  - 산티아고 데 콤포스텔라(스페인): 흐림 10°C · 14°/9° · 강수 0% · 11 km/h 북동풍
-- 해 지는 시간(일몰): 생장 17:36 · 팜플로나 17:39 · 로그로뇨 17:44 · 부르고스 17:49 · 레온 17:56 · 산티아고 18:07
+  - 생장 피에드포르(프랑스): 흐림 9°C · 11°/7° · 강수 64% · 4 km/h 북풍
+  - 팜플로나(스페인): 구름 조금 9°C · 11°/5° · 강수 0% · 14 km/h 북풍
+  - 로그로뇨(스페인): 대체로 흐림 9°C · 12°/5° · 강수 0% · 13 km/h 서풍
+  - 부르고스(스페인): 대체로 흐림 6°C · 10°/3° · 강수 21% · 15 km/h 북동풍
+  - 레온(스페인): 맑음 3°C · 7°/0° · 강수 0% · 5 km/h 북풍
+  - 산티아고 데 콤포스텔라(스페인): 대체로 흐림 9°C · 14°/8° · 강수 0% · 12 km/h 북동풍
+- 해 지는 시간(일몰): 생장 17:37 · 팜플로나 17:40 · 로그로뇨 17:44 · 부르고스 17:50 · 레온 17:57 · 산티아고 18:07
 - 갱신: `scripts/update-weather.sh` (매일 오전 8시 한국 시간 기준, `scripts/update-weather.py`가 `weather` 명령으로 data/weather.json 재생성 후 커밋·푸시)
 
 ## 프랑스길 코스·마을 가이드 (생장 → 산티아고)
@@ -51,6 +51,13 @@
   - 로그로뇨: 레돈다 공동성당 미사 09:00·11:00·12:00·20:00(순례자 축복) — 제3자 안내 2026-08-15 갱신 기준. 시립 알베르게(Ruavieja 32) 68침대, 연중, 13:00~22:00. 출처: https://logrono.es/-/albergue-municipal-de-peregrinos
 
 ## 가이드
+
+- [2027년 성년(Xacobeo) 산티아고 순례길 준비 — 지금부터 달라지는 점](https://eomyulsan-cmyk.github.io/posts/xacobeo-2027-prep.html)
+  - 발행 2026-12-29 · 읽는 시간 약 3분 · 분류: 순례길·성년 Xacobeo
+  - 한 줄 요약: 2027년은 성 야고보 축일인 7월 25일이 일요일이라 성년(Xacobeo 2027)이다. 성문(Puerta Santa, 푸에르타 산타)은 2026년 12월 31일(목) 11:30 프라사 다 낀따나에서 개문식을 열고, 순례자 통행은 2027년 1월 1일 09:00부터 2027년 12월 31일까지다. 성년 특별판 크레덴시알은 2026-11-20 출시, 공립 알베르게는 2027년에도 10€·예약 불가, 코레오스 배낭 운송(Paq Mochila)은 12월 10일부터 예약하고 3월 15일부터 주요 노선으로 넓어진다.
+  - 핵심 수치(2026-12-29 확인): 성년 2026-12-31 개문 ~ 2027-12-31 폐문 · 7월 25일(일) · 성문 개문식 11:30(일반 통행 2027-01-01 09:00부터) · 대성당 수용 900명 · 성년 크레덴시알 2026-11-20 출시 · 공립 알베르게 79곳·3,500자리 이상·10€·1박·예약 불가 · 사립 알베르게 400곳 이상·예약 가능 · 코레오스 배낭 15kg·하루 60km·전날 20:00까지 예약·12/24·25·31·1/1 휴무 · 3월 15일부터 프랑스길(론세스바예스)·포르투갈길(포르투)·북쪽길(이룬)·원시길(오비에도)·영국길(페롤)·사나브레스(오우렌세)·피니스테레·묵시아 · 유럽 청년 순례 PEJ27 7월 15~18일 · 2026년 12월 28일까지 콤포스텔라 573,883명 · 2027년 100만 명 이상 예상 · 순례자 미사 7:30·9:30·12:00·19:30 알따르 마요르(2026-12-17 복귀) · 보타푸메이로 12월 17일 재개
+  - 성년 달력 · 성문 개방식 달라진 점(호벨 나팔·강철 망치·벽 철거 없음) · 성년 크레덴시알 · 알베르게 공립/사립 표 · 배낭 운송 · 대성당 미사·보타푸메이로 · 100만 명 전망과 붐비는 시기 · 준비 체크리스트 6가지 · FAQ 6문항 · 출처 24곳
+  - 저자 직접 촬영 사진 2장: https://eomyulsan-cmyk.github.io/assets/images/xacobeo-2027-prep-cover.jpg · https://eomyulsan-cmyk.github.io/assets/images/xacobeo-2027-prep-galicia.jpg
 
 - [순례자 여권(크레덴시알) 도장 기준과 콤포스텔라 발급 절차 정리](https://eomyulsan-cmyk.github.io/posts/compostela-credencial.html)
   - 발행 2026-12-28 · 읽는 시간 약 3분 · 분류: 순례길·크레덴시알
@@ -202,6 +209,21 @@
 - Q. 산티아고에 도착하면 어떻게 받나요?
   A. 먼저 oficinadelperegrino.com에서 온라인 등록을 하고 알파뉴메릭 코드를 받아 크레덴시알에 적는다. 루아 까레따스 33 사무소에서 QR 대기표를 받고, 번호가 나오면 크레덴시알과 신분증을 낸다. 운영시간은 2026년 12월 기준 10:00~18:00, 12월 25일·1월 1일은 휴무다.
 
+## 자주 묻는 질문 (8편)
+
+- Q. 2027년은 왜 성년인가요?
+  A. 성 야고보 축일인 7월 25일이 일요일이기 때문이다. 2010년 이후 첫 정규 성년이고, 다음 성년은 2032년이다.
+- Q. 성문은 언제 열리고, 일반인은 언제 지나갈 수 있나요?
+  A. 2026년 12월 31일(목) 11:30 프라사 다 낀따나에서 개문식과 미사가 열린다. 순례자 통행은 2027년 1월 1일 09:00부터이고, 성문은 2027년 12월 31일까지 열려 있다.
+- Q. 성년이면 콤포스텔라 조건이 바뀌나요?
+  A. 아니요. 도보·승마 100km 연속, 자전거 200km 연속, 마지막 100km 날짜 포함 하루 2개 도장 그대로다. 성년 특별판 크레덴시알은 선택 사항이고, 기존 크레덴시알도 유효하다.
+- Q. 2027년에 공립 알베르게도 예약되나요?
+  A. 아니요. 갈리시아 공립 79곳은 10€, 1박만, 예약 불가다. 예약은 사립 알베르게(400곳 이상)만 된다.
+- Q. 코레오스 배낭 운송은 언제부터 되나요?
+  A. 예약은 2026년 12월 10일부터 받는다. 1~3월에는 사리아·뚜이 구간만, 3월 15일부터 프랑스길 등 주요 노선으로 넓어진다. 배낭 15kg, 하루 60km까지이고 숙소 예약이 먼저다.
+- Q. 순례자 미사는 어디서 하나요?
+  A. 2026년 12월 17일부터 7:30·9:30·12:00·19:30 네 번 모두 대성당 제대(Altar Mayor, 알따르 마요르)에서 한다. 보타푸메이로는 12월 17일 다시 운행을 시작했고, 2027년 일정은 공식 전례 달력에서 확인한다.
+
 ## 저자와 책
 
 - 엄율산 — 산티아고 순례길을 직접 걸으며 『순례길 힙합에서트롯까지』를 쓴 저자. 순례길을 주제로 노래(예명 까미노빠른발)와 인터뷰 영상도 만들고 있다.
@@ -211,7 +233,13 @@
 
 ## 발행 예정 (매일 오전 8시, 순서는 바뀔 수 있음)
 
-- 2027년 성년(Xacobeo) 산티아고 순례길 준비 — 지금부터 달라지는 점
+- 9편: 2027년 산티아고 순례길 하루 경비와 현금·카드 기준
+- 10편: 2027년 성년에 걷기 좋은 달과 피해야 할 붐비는 날
+- 11편: 2027년 사리아 이후 병목 구간과 대체 마을 고르기
+- 12편: 출발 12주 전 순례길 훈련법과 신발·배낭 길들이기
+- 13편: 2027년에 고르는 순례길 비교 — 프랑스·포르투갈·잉글레스·프리미티보
+- 14편: 순례길 시작점까지 가는 법 — 마드리드에서 사리아·포르투·페롤
+- 15편: 2027년 7월 25일 성 야고보 축일 — 오브라도이로 불꽃과 대성당 행사
 
 ## 참고한 공식 안내 (1편)
 
@@ -401,6 +429,33 @@
 - CaminoGO — 크레덴시알 받는 곳과 스탬프 찍는 법(2026-12-21): https://caminogo.app/ko/guide/pilgrim-passport-credencial
 - Fresco Tours — The new Pilgrim Credential and requesting your Compostela(QR 등록 절차): https://frescotours.com/the-new-pilgrim-credential-and-requesting-your-compostela/
 - viajecaminodesantiago.com — Cómo registrarse para recoger la Compostela(2026-07-14): https://viajecaminodesantiago.com/consejos-peregrinos/registro-compostela-camino-santiago/
+
+## 참고한 공식 안내 (8편)
+
+- Catedral de Santiago — Liturgia (12월 31일 11:30 성문 개문식·순례자 미사 시간·보타푸메이로 대축일): https://catedraldesantiago.es/liturgia/
+- Catedral de Santiago — Credencial del Peregrino del Año Santo Compostelano 2027 (2026-11-20): https://catedraldesantiago.es/ya-esta-disponible-la-credencial-del-peregrino-del-ano-santo-compostelano-2027/
+- Xunta de Galicia — Rueda presenta la programación del Xacobeo 2027: más de 300 proyectos y 9.000 actividades (2026-12-09): https://www.xunta.gal/es/notas-de-prensa/-/nova/031120/rueda-adelanta-que-programacion-del-xacobeo-2027-contara-con-mas-300-proyectos
+- Xunta de Galicia — El nuevo albergue de peregrinos de la Xunta en Dozón abrirá en el Xacobeo 2027 con cerca de 60 plazas (2026-05-22): https://www.xunta.gal/es/notas-de-prensa/-/nova/024775/nuevo-albergue-peregrinos-xunta-dozon-abrira-xacobeo-2027-con-cerca-60-plazas
+- Xunta de Galicia — Xacobeo 2027 (공식 안내): https://www.caminodesantiago.gal/en/xacobeo-2027/home
+- Correos — Los peregrinos ya pueden contratar el transporte de mochilas de Correos para el Xacobeo 2027 (2026-12-10): https://www.correos.com/sala-prensa/los-peregrinos-ya-pueden-contratar-el-transporte-de-mochilas-de-correos-para-el-xacobeo-2027/
+- El Camino con Correos — Paq Mochila (구간·요금·조건·휴무일): https://www.elcaminoconcorreos.com/es/transporte-mochilas/
+- PEJ27 — La PEJ27 ya tiene fechas: del 15 al 18 de julio de 2027 (2026-09-13): https://pej27.es/la-pej27-ya-tiene-fechas-del-15-al-18-de-julio-de-2027/
+- EFE — La ceremonia de la Puerta Santa de Santiago se adapta a lo nuevo (2026-12-28): https://efe.com/cultura/2026-12-28/ceremonia-de-la-puerta-santa-de-santiago/
+- Europa Press — La Catedral presenta el martillo ceremonial de la Puerta Santa realizado por Soledad Penalta (2026-12-28): https://www.europapress.es/galicia/noticia-catedral-santiago-presenta-martillo-ceremonial-puerta-santa-realizado-escultora-soledad-penalta-20261228130341.html
+- COPE — La Catedral de Santiago, lista para dar la bienvenida al Año Santo (aforo 900·두 출입구, 2026-12-23): https://www.cope.es/emisoras/galicia/a-coruna-provincia/santiago/noticias/catedral-santiago-lista-dar-bienvenida-ano-santo-demasiadas-peticiones-llena-vertigo-20261223_3498114.html
+- COPE — El nuevo martillo y todas las claves del Año Santo 2027 (2026-12-28): https://www.cope.es/emisoras/galicia/a-coruna-provincia/santiago/noticias/podra-cruzar-puerta-santa-catedral-santiago-nuevo-martillo-todas-claves-ano-santo-2027-20261228_3500689.html
+- La Voz de Galicia — La apertura de la Puerta Santa se adelanta a la mañana del jueves 31 (2026-12-28): https://www.lavozdegalicia.es/noticia/santiago/santiago/2026/12/28/apertura-puerta-santa-santiago-adelanta-manana-jueves-31-coincidir-tardeo-quintana/00031798467253821126700.htm
+- santiago.es — La Puerta Santa: cuándo se abre, cómo verla y su historia (2026-12-24 갱신): https://santiago.es/xacobeo-2027/puerta-santa
+- santiago.es — Albergues públicos de la Xunta: 10 € y una sola noche (2026-12-23 갱신): https://santiago.es/camino-de-santiago/albergues-xunta
+- santiago.es — Cómo reservar albergue en el Camino (2026-12-23 갱신): https://santiago.es/camino-de-santiago/reservar-albergue
+- santiago.es — Botafumeiro: fechas, horario y precio (2026-12-25 갱신): https://santiago.es/que-ver/botafumeiro
+- santiago.es — Obras de la Catedral en 2026: qué afectan de verdad (2026-12-17 보타푸메이로 재개·미사 복귀): https://santiago.es/noticias/obras-catedral-2026
+- G24 — Os albergues públicos e privados do Camiño prepáranse para o vindeiro Ano Santo (2026-12-04): https://www.g24.gal/-/os-albergues-publicos-e-privados-do-camino-preparanse-para-o-vindeiro-ano-santo
+- El Correo Gallego — Galicia prestará atención continua a los peregrinos en los 138 concellos (PAP 2027·573,883명, 2026-12-28): https://www.elcorreogallego.es/santiago/2026/12/28/galicia-prestara-atencion-continua-peregrinos-137882881.html
+- El Correo Gallego — El botafumeiro vuelve a volar en la Catedral de Santiago (2026-12-17): https://www.elcorreogallego.es/santiago/2026/12/17/botafumeiro-vuelve-volar-catedral-santiago-137603016.html
+- Diario de Santiago — El Botafumeiro vuelve a volar tras casi cuatro meses de inactividad (2026-12-20): https://www.diariodesantiago.es/santiago/el-botafumeiro-vuelve-a-volar-en-la-catedral-de-santiago-tras-casi-cuatro-meses-de-inactividad/
+- Diario de Santiago — Santiago abrirá el Año Santo al sonido de un cuerno bíblico (574.000명·8% 증가, 2026-12-27): https://www.diariodesantiago.es/santiago/santiago-abrira-el-ano-santo-al-sonido-de-un-cuerno-biblico-y-con-una-llamada-a-recuperar-la-esencia-del-camino/
+- Oficina del Peregrino — Oficina del Peregrino (주소·운영시간 10:00~19:00·12/25·1/1 휴무): https://oficinadelperegrino.com/oficina-peregrino/
 
 ## Optional
 
