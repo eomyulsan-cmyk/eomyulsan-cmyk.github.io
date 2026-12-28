@@ -1,0 +1,237 @@
+<div id="article" lang="ko" style="font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;font-size:16px;line-height:1.8;color:#1f2937;word-break:keep-all;overflow-wrap:anywhere;max-width:760px;margin:0 auto;text-align:left;">
+<p style="margin:0 0 6px;font-size:18px;line-height:1.55;font-weight:700;color:#374151;">성문 개방 12월 31일 11:30, 2027년 성년 크레덴시알, 알베르게·배낭 운송·성당 입장, 100만 명 예상까지 2026년 12월 29일 기준</p>
+<p style="margin:0 0 18px;font-size:13px;color:#6b7280;">기준일 <time datetime="2026-12-29">2026-12-29</time> · 글 <a href="#author" style="color:#1d4ed8;text-decoration:underline;">엄율산</a> · 읽는 시간 약 3분 · 2026년 12월 기준</p>
+<div id="tldr" style="margin:0 0 20px;padding:16px 18px;border:1px solid #fcd34d;border-left:5px solid #d97706;border-radius:8px;background:#fffbeb;"><p style="margin:0 0 6px;font-size:13px;font-weight:800;letter-spacing:.08em;color:#92400e;">TL;DR · 3줄 직답</p><p style="margin:0;font-size:16px;font-weight:600;line-height:1.75;color:#1f2937;">2027년은 7월 25일이 일요일이라 성년(<strong>Xacobeo 2027</strong>, 하코베오 2027)입니다. <strong>Puerta Santa</strong>(푸에르타 산타)는 <strong>2026년 12월 31일 11:30</strong> 개문식, 순례자 통행은 <strong>2027년 1월 1일 09:00</strong>부터, 2027년 12월 31일까지 열려 있습니다. 공립 알베르게는 2027년에도 <strong>10€·예약 불가</strong>, 사립만 예약됩니다. 코레오스 배낭 운송은 <strong>12월 10일부터 예약</strong>, 3월 15일부터 주요 노선으로 넓어집니다.</p></div>
+<figure style="margin:0 0 22px;padding:0;"><img src="https://eomyulsan-cmyk.github.io/assets/images/xacobeo-2027-prep-cover.jpg" alt="눈 덮인 숲길을 배낭을 메고 걷는 겨울 순례자" width="1050" height="786" style="width:100%;max-width:100%;height:auto;border-radius:10px;display:block;margin:0 auto;"><figcaption style="margin:8px 0 0;font-size:13px;line-height:1.5;color:#6b7280;text-align:center;">겨울 설경 숲길 — 2027년 성년은 12월 31일 성문 개방으로 시작 · 저자 직접 촬영</figcaption></figure>
+<p style="margin:0 0 12px;">2027년은 성 야고보 축일(7월 25일)이 일요일이라 <strong>성년</strong>입니다. <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Año Santo</code> (아뇨 산토), 갈리시아어로 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Xacobeo 2027</code> (하코베오 2027)입니다. 2010년 이후 <strong>첫 정규 성년</strong>이고 다음은 2032년입니다. 개막은 <strong>2026년 12월 31일(목) 11:30</strong>, <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Puerta Santa</code> (푸에르타 산타) 개문식입니다. 갈리시아 주정부는 2027년 순례자를 <strong>100만 명 이상</strong>으로 봅니다. 3분짜리로 지금부터 달라지는 점을 정리했습니다.</p>
+<nav aria-label="목차" style="margin:0 0 24px;padding:12px 18px;border:1px solid #e5e7eb;border-radius:8px;background:#f9fafb;"><p style="margin:0 0 4px;font-size:14px;font-weight:800;color:#111827;">목차</p><ol style="margin:0;padding-left:20px;font-size:15px;line-height:1.85;"><li style="margin:2px 0;"><a href="#at-a-glance" style="color:#1d4ed8;text-decoration:none;">한눈에 보는 핵심 요약</a></li><li style="margin:2px 0;"><a href="#why-2027" style="color:#1d4ed8;text-decoration:none;">2027년이 성년인 이유와 달력</a></li><li style="margin:2px 0;"><a href="#puerta-santa" style="color:#1d4ed8;text-decoration:none;">12월 31일 성문 개방식 — 달라진 것</a></li><li style="margin:2px 0;"><a href="#credencial-2027" style="color:#1d4ed8;text-decoration:none;">성년 특별판 크레덴시알 — 조건은 그대로</a></li><li style="margin:2px 0;"><a href="#albergues" style="color:#1d4ed8;text-decoration:none;">알베르게 — 공립은 예약 불가, 사립은 예약 중</a></li><li style="margin:2px 0;"><a href="#paq-mochila" style="color:#1d4ed8;text-decoration:none;">코레오스 배낭 운송 2027 — 12월 10일 예약 시작</a></li><li style="margin:2px 0;"><a href="#catedral" style="color:#1d4ed8;text-decoration:none;">대성당 미사·보타푸메이로</a></li><li style="margin:2px 0;"><a href="#crowded" style="color:#1d4ed8;text-decoration:none;">100만 명 예상 — 언제 붐비나</a></li><li style="margin:2px 0;"><a href="#checklist" style="color:#1d4ed8;text-decoration:none;">지금부터 준비 체크리스트</a></li><li style="margin:2px 0;"><a href="#faq" style="color:#1d4ed8;text-decoration:none;">자주 묻는 질문 (FAQ)</a></li><li style="margin:2px 0;"><a href="#author" style="color:#1d4ed8;text-decoration:none;">저자 소개</a></li><li style="margin:2px 0;"><a href="#sources" style="color:#1d4ed8;text-decoration:none;">참고한 공식 안내</a></li></ol></nav>
+<h2 id="at-a-glance" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">한눈에 보는 핵심 요약</h2>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 16px;border:1px solid #e5e7eb;border-radius:8px;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;min-width:450px;">
+<thead><tr><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">항목</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">2027년 기준</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">비고</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">성년 기간</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">2026-12-31(목) 개문 ~ 2027-12-31(금)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">7월 25일(일)이 야고보 축일</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">성문 개방</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">2026-12-31 <strong>11:30</strong> 개문식 · <strong>2027-01-01 09:00</strong>부터 통행</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Praza da Quintana</code> (쁘라사 다 낀따나)</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">성년 크레덴시알</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">2026-11-20 출시 · 승인 기관·순례자 사무소</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">기존 크레덴시알도 그대로 유효</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">공립 알베르게</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>10€ · 예약 불가 · 1박</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">갈리시아 79곳 · 3,500자리 이상</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">배낭 운송</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">예약 접수 중 · <strong>3월 15일</strong>부터 주요 노선</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">1~3월은 사리아·뚜이 구간만</td></tr>
+</tbody></table></div>
+<ul style="margin:8px 0 14px;padding-left:22px;"><li style="margin:6px 0;"><strong>성년</strong>은 7월 25일이 일요일인 해에만 열립니다. 다음 성년은 <strong>2032년</strong>입니다.</li><li style="margin:6px 0;">성년 표어는 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Al ver la estrella se llenaron de inmensa alegría</code> (알 베르 라 에스트레야, 세 예나론 데 인멘사 알레그리아) — 마태오 복음 2장 10절입니다.</li></ul>
+<h2 id="why-2027" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">2027년이 성년인 이유와 달력</h2>
+<p style="margin:0 0 12px;"><strong>2027년 7월 25일이 일요일</strong>이라 성년이 됩니다. 2010년 이후 첫 정규 성년이고, 2021년 희년이 코로나로 2022년까지 이어진 특별한 해였으니 정규 성년으로는 17년 만입니다.</p>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 16px;border:1px solid #e5e7eb;border-radius:8px;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;min-width:440px;">
+<thead><tr><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">날짜</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">일정</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">2026-12-31(목) 11:30</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">성문 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Puerta Santa</code> (푸에르타 산타) 개문식 · 미사</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">2027-01-01(금) 09:00</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">성문 일반 통행 시작</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">2027-07-15(목)~18(일)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">유럽 청년 순례 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">PEJ27</code></td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">2027-07-25(일)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">성 야고보 축일</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">2027-12-31(금)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">성문 폐문 · 성년 종료</td></tr>
+</tbody></table></div>
+<ul style="margin:8px 0 14px;padding-left:22px;"><li style="margin:6px 0;"><strong>개막은 12월 31일</strong>: 예년에는 오후 5시쯤 열었는데, 올해는 <strong>오전 11:30</strong>으로 옮겼습니다.</li><li style="margin:6px 0;"><strong>폐문은 12월 31일</strong>: 다음 성년인 2032년까지 문이 닫힙니다.</li></ul>
+<h2 id="puerta-santa" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">12월 31일 성문 개방식 — 달라진 것</h2>
+<p style="margin:0 0 12px;">개문식은 <strong>2026년 12월 31일(목) 11:30</strong>, 대성당 뒤 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Praza da Quintana</code> (쁘라사 다 낀따나)에서 열립니다. 프란시스코 호세 프리에토 대주교가 <strong>세 번 망치로 두드린 뒤</strong> 문을 엽니다.</p>
+<ul style="margin:8px 0 14px;padding-left:22px;"><li style="margin:6px 0;"><strong>새 나팔</strong>: <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">jobel</code> (호벨) — 성경의 희년을 알리던 숫양 뿔 나팔을 음악가 아브라함 꾸뻬이로가 붑니다.</li><li style="margin:6px 0;"><strong>새 망치</strong>: 갈리시아 조각가 솔레다드 페날타가 만든 <strong>33cm 강철 망치</strong>입니다. 예전처럼 벽을 무너뜨리지는 않습니다.</li><li style="margin:6px 0;"><strong>교황 메시지</strong>: 교황 레오 14세의 메시지를 읽고, 이어서 대주교 주례로 미사를 봅니다. 교황 방문은 아직 확정되지 않았습니다.</li><li style="margin:6px 0;"><strong>일반 통행</strong>: 개문식 당일은 행사가 끝날 때까지 바깥 철문이 닫힙니다. 순례자는 <strong>2027년 1월 1일 09:00</strong>부터 성문을 지날 수 있습니다.</li><li style="margin:6px 0;"><strong>참석</strong>: 12월 28일 기준 광장 초대권·좌석·중계는 공식 발표가 없습니다. 12월의 산티아고는 6~11°C에 비가 많으니 우비를 챙기세요.</li><li style="margin:6px 0;"><strong>대성당 입장</strong>: 안전상 수용 인원은 <strong>900명</strong>입니다. 성년 동안 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Puerta de Platerías</code> (푸에르타 데 플라떼리아스)는 <strong>미사</strong>, <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Puerta Santa</code> (푸에르타 산타)는 <strong>사도 무덤 방문·사도 포옹</strong>용으로 나뉩니다.</li><li style="margin:6px 0;"><strong>전대사 조건</strong>: 성문 통과가 아니라 <strong>성당 방문·기도·고해·영성체</strong>입니다(고해·영성체는 방문 전후 15일 이내).</li></ul>
+<h2 id="credencial-2027" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">성년 특별판 크레덴시알 — 조건은 그대로</h2>
+<p style="margin:0 0 12px;">대성당이 <strong>2026년 11월 20일</strong> 성년 기념판 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Credencial del Peregrino</code> (크레덴시알 델 페레그리노)를 내놓았습니다.</p>
+<ul style="margin:8px 0 14px;padding-left:22px;"><li style="margin:6px 0;"><strong>어디서 받나</strong>: 산티아고 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Oficina del Peregrino</code> (오피시나 델 페레그리노, Rúa Carretas 33) 또는 대성당이 승인한 <strong>본당·꼬프라디아·순례자 협회</strong>입니다. 한국은 대한민국 산티아고 순례자 협회(caminocorea.org)에 문의하세요.</li><li style="margin:6px 0;"><strong>기존 여권도 유효</strong>: 2027년판은 같은 규격의 특별판이고, 예전에 받은 크레덴시알도 유효기간이 없어 그대로 씁니다.</li><li style="margin:6px 0;"><strong>조건은 그대로</strong>: 도보·승마 100km 연속, 자전거 200km 연속, 마지막 100km는 날짜 포함 <strong>하루 2개 도장</strong> <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">sello</code> (세요)입니다.</li><li style="margin:6px 0;"><strong>미리 신청</strong>: 성년에는 협회에 신청이 몰립니다. 성수기(5~9월)에 간다면 <strong>출발 1~2개월 전</strong>에 받아 두세요.</li></ul>
+<h2 id="albergues" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">알베르게 — 공립은 예약 불가, 사립은 예약 중</h2>
+<p style="margin:0 0 12px;">2027년에도 갈리시아 공립 알베르게 규칙은 같습니다.</p>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 16px;border:1px solid #e5e7eb;border-radius:8px;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;min-width:600px;">
+<thead><tr><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">구분</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">규모</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">예약</th><th style="padding:10px 12px;text-align:left;background:#f1f5f9;border-bottom:2px solid #cbd5e1;font-weight:700;color:#111827;white-space:nowrap;">요금·규칙</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">갈리시아 공립 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Xunta</code> (순따)</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">79곳 · 3,500자리 이상</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>불가</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>10€</strong> · 1박만 · 도보 순례자 우선</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">사립 알베르게</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">400곳 이상</td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;"><strong>가능</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top;">업소별 · 2027년 예약 이미 시작</td></tr>
+</tbody></table></div>
+<ul style="margin:8px 0 14px;padding-left:22px;"><li style="margin:6px 0;"><strong>공립</strong>: 12월 초 기준 2027년에 예약제로 바뀐다는 발표가 없습니다. 도착 순서대로 자리를 주니 <strong>도착 시간을 앞당기고</strong> 다음 마을을 대안으로 적어 두세요.</li><li style="margin:6px 0;"><strong>사립</strong>: 갈리시아 사립 알베르게 협회(AGALBER)는 "2027년 예약이 이미 시작됐고 성수기에 몰렸다"고 합니다. <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Bookalbergue</code> (북알베르게)와 업소 왓츠앱을 함께 쓰세요.</li><li style="margin:6px 0;"><strong>새 숙소</strong>: <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Vía de la Plata</code> (비아 데 라 쁠라따)의 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Dozón</code> (똬손)에 <strong>58자리</strong> 공립 알베르게가 2027년 성수기 문을 엽니다.</li><li style="margin:6px 0;"><strong>투자</strong>: 갈리시아 주정부는 최근 몇 년간 순례길 유지·표지판·알베르게에 <strong>2억 유로 이상</strong>을 썼습니다. 2027년 프로그램은 <strong>300개 프로젝트·9,000개 행사</strong>입니다.</li></ul>
+<h2 id="paq-mochila" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">코레오스 배낭 운송 2027 — 12월 10일 예약 시작</h2>
+<p style="margin:0 0 12px;">스페인 우체국 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Correos</code> (꼬레오스)의 배낭 운송 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Paq Mochila</code> (빡 모칠라)가 <strong>2026년 12월 10일</strong>부터 2027년 예약을 받습니다.</p>
+<ul style="margin:8px 0 14px;padding-left:22px;"><li style="margin:6px 0;"><strong>1~3월</strong>: <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Sarria</code> (사리아)·<code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Tui</code> (뚜이) → 산티아고 구간만 운영합니다.</li><li style="margin:6px 0;"><strong>3월 15일부터</strong>: <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Camino Francés</code> (까미노 프란세스, 론세스바예스), <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Camino Portugués</code> (까미노 뽀르뚜게스, 포르투), <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Camino del Norte</code> (까미노 델 노르테, 이룬), <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Camino Primitivo</code> (까미노 프리미띠보, 오비에도), <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Camino Inglés</code> (까미노 잉글레스, 페롤), <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Camino Sanabrés</code> (까미노 사나브레스, 오우렌세), 피니스테레·묵시아로 넓어집니다.</li><li style="margin:6px 0;"><strong>이메일 요청</strong>: <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Camino Francés</code>의 솜포르트 출발과 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Camino de Invierno</code> (까미노 데 인비에르노, 폰페라다)는 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">paqmochila@correos.com</code>로 따로 요청합니다.</li><li style="margin:6px 0;"><strong>조건</strong>: 배낭·캐리어 <strong>15kg</strong>, 하루 <strong>60km</strong>까지, 전날 20:00까지 예약, 오전 8시 수거 → 오후 2시 30분까지 다음 숙소. <strong>숙소 예약이 먼저</strong>입니다.</li><li style="margin:6px 0;"><strong>휴무</strong>: 12월 24·25·31일, 1월 1일은 운송하지 않습니다.</li></ul>
+<h2 id="catedral" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">대성당 미사·보타푸메이로</h2>
+<ul style="margin:8px 0 14px;padding-left:22px;"><li style="margin:6px 0;"><strong>순례자 미사</strong>: <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Misa del Peregrino</code> (미사 델 페레그리노)는 매일 <strong>7:30·9:30·12:00·19:30</strong> 네 번, 2026년 12월 17일부터 다시 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Altar Mayor</code> (알따르 마요르)에서 합니다. 10월 16일~12월 16일 제대 공사 때 옮겼던 것이 끝났습니다.</li><li style="margin:6px 0;"><strong>보타푸메이로</strong>: <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Botafumeiro</code> (보타푸메이로)는 12월 17일 다시 돌기 시작했습니다. 12월 30일 성상 이전 축일과 1월 6일 주현절, 7월 25일 등 대축일에 운행합니다. <strong>2027년 전례 달력은 아직 2026년판</strong>이니 날짜 전에 확인하세요.</li><li style="margin:6px 0;"><strong>관람</strong>: 대성당은 매일 <strong>07:00~21:00</strong>, 배낭을 메고는 들어갈 수 없습니다.</li><li style="margin:6px 0;"><strong>순례자 사무소</strong>: 매일 <strong>10:00~19:00</strong>(공식 안내), <strong>12월 25일·1월 1일 휴무</strong>입니다. 그날 도착하면 성물실에서 받습니다.</li></ul>
+<h2 id="crowded" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">100만 명 예상 — 언제 붐비나</h2>
+<figure style="margin:20px 0 24px;padding:0;"><img src="https://eomyulsan-cmyk.github.io/assets/images/xacobeo-2027-prep-galicia.jpg" alt="갈리시아 초록 숲 터널 사이로 난 순례길 흙길" width="1200" height="491" style="width:100%;max-width:100%;height:auto;border-radius:10px;display:block;margin:0 auto;"><figcaption style="margin:8px 0 0;font-size:13px;line-height:1.5;color:#6b7280;text-align:center;">갈리시아 초록 숲길 — 마지막 100km, 사람이 가장 몰리는 구간 · 저자 직접 촬영</figcaption></figure>
+<ul style="margin:8px 0 14px;padding-left:22px;"><li style="margin:6px 0;"><strong>2026년</strong>: 12월 28일까지 <strong>573,883명</strong>이 콤포스텔라를 받았습니다. 전년 같은 시기보다 8% 많습니다.</li><li style="margin:6px 0;"><strong>2027년</strong>: 갈리시아 주정부는 <strong>100만 명 돌파</strong>를 예상합니다. 2026년 실제 도착은 콤포스텔라를 받지 않은 사람까지 <strong>80만 명 이상</strong>으로 봅니다.</li><li style="margin:6px 0;"><strong>성년 효과</strong>: 2004년 콤포스텔라가 <strong>2.4배</strong>(74,324→179,870장), 2010년은 <strong>1.85배</strong>(147,254→272,135장) 늘었습니다.</li><li style="margin:6px 0;"><strong>붐비는 때</strong>: <strong>7월 15~18일 유럽 청년 순례(PEJ27)</strong>, <strong>7월 25일 축일 전후</strong>, 5~9월입니다. 프랑스길은 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Sarria</code> (사리아) 이후 마지막 100km에 순례자의 60% 이상이 몰립니다.</li><li style="margin:6px 0;"><strong>피하는 팁</strong>: 5·6월, 9·10월이 비교적 낫습니다. 산티아고 숙소와 사리아~산티아고 구간 숙소를 <strong>먼저</strong> 잡으세요.</li><li style="margin:6px 0;"><strong>안전</strong>: 갈리시아는 2027년 1월 1일~12월 31일 138개 지자체에 순례자 안전 계획(PAP 2027)을 돌립니다.</li></ul>
+<h2 id="checklist" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">지금부터 준비 체크리스트</h2>
+<ul style="margin:8px 0 16px;padding-left:4px;list-style:none;"><li style="margin:6px 0;">☐ 성년 크레덴시알 신청 — 출발 1~2개월 전, 2~3월에 몰림</li><li style="margin:6px 0;">☐ 산티아고 숙소·사립 알베르게 먼저 예약 — 특히 7월 24~26일</li><li style="margin:6px 0;">☐ 공립 알베르게는 예약 불가 — 일찍 도착, 다음 마을 대안 적어 두기</li><li style="margin:6px 0;">☐ 배낭 운송은 숙소 정한 뒤 코레오스에 예약 — 3월 15일 전 노선 확인</li><li style="margin:6px 0;">☐ 7월 15~18일 PEJ27과 7월 25일 주간은 피하거나 각오하기</li><li style="margin:6px 0;">☐ 2027년 대성당 미사·보타푸메이로 일정은 공식 페이지에서 다시 확인</li></ul>
+<h2 id="faq" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">자주 묻는 질문 (FAQ)</h2>
+<h3 style="margin:24px 0 8px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q1. 2027년은 왜 성년인가요?</h3>
+<p style="margin:0 0 12px;">성 야고보 축일인 7월 25일이 일요일이기 때문입니다. 2010년 이후 첫 정규 성년이고, 다음 성년은 2032년입니다.</p>
+<h3 style="margin:24px 0 8px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q2. 성문은 언제 열리고, 일반인은 언제 지나갈 수 있나요?</h3>
+<p style="margin:0 0 12px;">2026년 12월 31일(목) 11:30 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Praza da Quintana</code> (쁘라사 다 낀따나)에서 개문식과 미사가 열립니다. 순례자 통행은 2027년 1월 1일 09:00부터이고, 성문은 2027년 12월 31일까지 열려 있습니다.</p>
+<h3 style="margin:24px 0 8px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q3. 성년이면 콤포스텔라 조건이 바뀌나요?</h3>
+<p style="margin:0 0 12px;">아니요. 도보·승마 100km 연속, 자전거 200km 연속, 마지막 100km 날짜 포함 하루 2개 도장 그대로입니다. 성년 특별판 크레덴시알은 선택 사항이고, 기존 크레덴시알도 유효합니다.</p>
+<h3 style="margin:24px 0 8px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q4. 2027년에 공립 알베르게도 예약되나요?</h3>
+<p style="margin:0 0 12px;">아니요. 갈리시아 공립 79곳은 10€, 1박만, 예약 불가입니다. 예약은 사립 알베르게(400곳 이상)만 됩니다.</p>
+<h3 style="margin:24px 0 8px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q5. 코레오스 배낭 운송은 언제부터 되나요?</h3>
+<p style="margin:0 0 12px;">예약은 2026년 12월 10일부터 받습니다. 1~3월에는 사리아·뚜이 구간만, 3월 15일부터 프랑스길 등 주요 노선으로 넓어집니다. 배낭 15kg, 하루 60km까지이고 숙소 예약이 먼저입니다.</p>
+<h3 style="margin:24px 0 8px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q6. 순례자 미사는 어디서 하나요?</h3>
+<p style="margin:0 0 12px;">2026년 12월 17일부터 7:30·9:30·12:00·19:30 네 번 모두 대성당 제대 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">Altar Mayor</code> (알따르 마요르)에서 합니다. 보타푸메이로는 12월 17일 다시 운행을 시작했고, 2027년 일정은 공식 전례 달력에서 확인하세요.</p>
+<h2 id="author" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">저자 소개</h2>
+<div style="margin:12px 0 20px;padding:18px 20px;border:1px solid #e5e7eb;border-radius:10px;background:#f8fafc;"><p style="margin:0 0 14px;font-size:16px;">엄율산 — 산티아고 순례길을 직접 걸으며 『순례길 힙합에서트롯까지』를 쓴 저자입니다. 순례길을 주제로 노래(예명 까미노빠른발)와 인터뷰 영상도 만들고 있습니다.</p><div style="padding:14px 16px;border:1px solid #e2e8f0;border-radius:8px;background:#ffffff;"><p style="margin:0 0 8px;font-size:17px;line-height:1.5;font-weight:800;color:#111827;">『순례길 힙합에서트롯까지』</p><ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;">부크크(Bookk) POD · 2025년 10월 21일 출간 · 176쪽 · 정가 14,500원</li><li style="margin:6px 0;">ISBN 9791112076304</li><li style="margin:6px 0;">교보문고: <a href="https://product.kyobobook.co.kr/detail/S000219190874" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://product.kyobobook.co.kr/detail/S000219190874</a></li><li style="margin:6px 0;">영풍문고·알라딘·예스24에서도 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">순례길 힙합에서트롯까지</code>로 검색하면 찾을 수 있습니다.</li></ul><p style="margin:0;"><a href="https://product.kyobobook.co.kr/detail/S000219190874" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:9px 16px;border-radius:8px;background:#b91c1c;color:#ffffff;text-decoration:none;font-weight:700;font-size:15px;">교보문고에서 『순례길 힙합에서트롯까지』 보기 →</a></p></div></div>
+<p style="margin:0 0 14px;"><strong>기준일:</strong> 2026-12-29. 운영시간·요금·절차는 바뀔 수 있습니다. 방문 전에 순례자 사무소 공식 페이지를 한 번 더 확인하세요.</p>
+<h2 id="sources" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">참고한 공식 안내</h2>
+<ul style="margin:8px 0 14px;padding-left:22px;"><li style="margin:6px 0;">Catedral de Santiago — Liturgia (12월 31일 11:30 성문 개문식·순례자 미사 시간·보타푸메이로 대축일): <a href="https://catedraldesantiago.es/liturgia/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://catedraldesantiago.es/liturgia/</a></li><li style="margin:6px 0;">Catedral de Santiago — Credencial del Peregrino del Año Santo Compostelano 2027 (2026-11-20): <a href="https://catedraldesantiago.es/ya-esta-disponible-la-credencial-del-peregrino-del-ano-santo-compostelano-2027/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://catedraldesantiago.es/ya-esta-disponible-la-credencial-del-peregrino-del-ano-santo-compostelano-2027/</a></li><li style="margin:6px 0;">Xunta de Galicia — Rueda presenta la programación del Xacobeo 2027: más de 300 proyectos y 9.000 actividades (2026-12-09): <a href="https://www.xunta.gal/es/notas-de-prensa/-/nova/031120/rueda-adelanta-que-programacion-del-xacobeo-2027-contara-con-mas-300-proyectos" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.xunta.gal/es/notas-de-prensa/-/nova/031120/rueda-adelanta-que-programacion-del-xacobeo-2027-contara-con-mas-300-proyectos</a></li><li style="margin:6px 0;">Xunta de Galicia — El nuevo albergue de peregrinos de la Xunta en Dozón abrirá en el Xacobeo 2027 con cerca de 60 plazas (2026-05-22): <a href="https://www.xunta.gal/es/notas-de-prensa/-/nova/024775/nuevo-albergue-peregrinos-xunta-dozon-abrira-xacobeo-2027-con-cerca-60-plazas" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.xunta.gal/es/notas-de-prensa/-/nova/024775/nuevo-albergue-peregrinos-xunta-dozon-abrira-xacobeo-2027-con-cerca-60-plazas</a></li><li style="margin:6px 0;">Xunta de Galicia — Xacobeo 2027 (공식 안내): <a href="https://www.caminodesantiago.gal/en/xacobeo-2027/home" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.caminodesantiago.gal/en/xacobeo-2027/home</a></li><li style="margin:6px 0;">Correos — Los peregrinos ya pueden contratar el transporte de mochilas de Correos para el Xacobeo 2027 (2026-12-10): <a href="https://www.correos.com/sala-prensa/los-peregrinos-ya-pueden-contratar-el-transporte-de-mochilas-de-correos-para-el-xacobeo-2027/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.correos.com/sala-prensa/los-peregrinos-ya-pueden-contratar-el-transporte-de-mochilas-de-correos-para-el-xacobeo-2027/</a></li><li style="margin:6px 0;">El Camino con Correos — Paq Mochila (구간·요금·조건·휴무일): <a href="https://www.elcaminoconcorreos.com/es/transporte-mochilas/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.elcaminoconcorreos.com/es/transporte-mochilas/</a></li><li style="margin:6px 0;">PEJ27 — La PEJ27 ya tiene fechas: del 15 al 18 de julio de 2027 (2026-09-13): <a href="https://pej27.es/la-pej27-ya-tiene-fechas-del-15-al-18-de-julio-de-2027/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://pej27.es/la-pej27-ya-tiene-fechas-del-15-al-18-de-julio-de-2027/</a></li><li style="margin:6px 0;">EFE — La ceremonia de la Puerta Santa de Santiago se adapta a lo nuevo (2026-12-28): <a href="https://efe.com/cultura/2026-12-28/ceremonia-de-la-puerta-santa-de-santiago/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://efe.com/cultura/2026-12-28/ceremonia-de-la-puerta-santa-de-santiago/</a></li><li style="margin:6px 0;">Europa Press — La Catedral presenta el martillo ceremonial de la Puerta Santa realizado por Soledad Penalta (2026-12-28): <a href="https://www.europapress.es/galicia/noticia-catedral-santiago-presenta-martillo-ceremonial-puerta-santa-realizado-escultora-soledad-penalta-20261228130341.html" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.europapress.es/galicia/noticia-catedral-santiago-presenta-martillo-ceremonial-puerta-santa-realizado-escultora-soledad-penalta-20261228130341.html</a></li><li style="margin:6px 0;">COPE — La Catedral de Santiago, lista para dar la bienvenida al Año Santo (aforo 900·두 출입구, 2026-12-23): <a href="https://www.cope.es/emisoras/galicia/a-coruna-provincia/santiago/noticias/catedral-santiago-lista-dar-bienvenida-ano-santo-demasiadas-peticiones-llena-vertigo-20261223_3498114.html" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.cope.es/emisoras/galicia/a-coruna-provincia/santiago/noticias/catedral-santiago-lista-dar-bienvenida-ano-santo-demasiadas-peticiones-llena-vertigo-20261223_3498114.html</a></li><li style="margin:6px 0;">COPE — El nuevo martillo y todas las claves del Año Santo 2027 (2026-12-28): <a href="https://www.cope.es/emisoras/galicia/a-coruna-provincia/santiago/noticias/podra-cruzar-puerta-santa-catedral-santiago-nuevo-martillo-todas-claves-ano-santo-2027-20261228_3500689.html" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.cope.es/emisoras/galicia/a-coruna-provincia/santiago/noticias/podra-cruzar-puerta-santa-catedral-santiago-nuevo-martillo-todas-claves-ano-santo-2027-20261228_3500689.html</a></li><li style="margin:6px 0;">La Voz de Galicia — La apertura de la Puerta Santa se adelanta a la mañana del jueves 31 (2026-12-28): <a href="https://www.lavozdegalicia.es/noticia/santiago/santiago/2026/12/28/apertura-puerta-santa-santiago-adelanta-manana-jueves-31-coincidir-tardeo-quintana/00031798467253821126700.htm" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.lavozdegalicia.es/noticia/santiago/santiago/2026/12/28/apertura-puerta-santa-santiago-adelanta-manana-jueves-31-coincidir-tardeo-quintana/00031798467253821126700.htm</a></li><li style="margin:6px 0;">santiago.es — La Puerta Santa: cuándo se abre, cómo verla y su historia (2026-12-24 갱신): <a href="https://santiago.es/xacobeo-2027/puerta-santa" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://santiago.es/xacobeo-2027/puerta-santa</a></li><li style="margin:6px 0;">santiago.es — Albergues públicos de la Xunta: 10 € y una sola noche (2026-12-23 갱신): <a href="https://santiago.es/camino-de-santiago/albergues-xunta" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://santiago.es/camino-de-santiago/albergues-xunta</a></li><li style="margin:6px 0;">santiago.es — Cómo reservar albergue en el Camino (2026-12-23 갱신): <a href="https://santiago.es/camino-de-santiago/reservar-albergue" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://santiago.es/camino-de-santiago/reservar-albergue</a></li><li style="margin:6px 0;">santiago.es — Botafumeiro: fechas, horario y precio (2026-12-25 갱신): <a href="https://santiago.es/que-ver/botafumeiro" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://santiago.es/que-ver/botafumeiro</a></li><li style="margin:6px 0;">santiago.es — Obras de la Catedral en 2026: qué afectan de verdad (2026-12-17 보타푸메이로 재개·미사 복귀): <a href="https://santiago.es/noticias/obras-catedral-2026" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://santiago.es/noticias/obras-catedral-2026</a></li><li style="margin:6px 0;">G24 — Os albergues públicos e privados do Camiño prepáranse para o vindeiro Ano Santo (2026-12-04): <a href="https://www.g24.gal/-/os-albergues-publicos-e-privados-do-camino-preparanse-para-o-vindeiro-ano-santo" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.g24.gal/-/os-albergues-publicos-e-privados-do-camino-preparanse-para-o-vindeiro-ano-santo</a></li><li style="margin:6px 0;">El Correo Gallego — Galicia prestará atención continua a los peregrinos en los 138 concellos (PAP 2027·573,883명, 2026-12-28): <a href="https://www.elcorreogallego.es/santiago/2026/12/28/galicia-prestara-atencion-continua-peregrinos-137882881.html" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.elcorreogallego.es/santiago/2026/12/28/galicia-prestara-atencion-continua-peregrinos-137882881.html</a></li><li style="margin:6px 0;">El Correo Gallego — El botafumeiro vuelve a volar en la Catedral de Santiago (2026-12-17): <a href="https://www.elcorreogallego.es/santiago/2026/12/17/botafumeiro-vuelve-volar-catedral-santiago-137603016.html" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.elcorreogallego.es/santiago/2026/12/17/botafumeiro-vuelve-volar-catedral-santiago-137603016.html</a></li><li style="margin:6px 0;">Diario de Santiago — El Botafumeiro vuelve a volar tras casi cuatro meses de inactividad (2026-12-20): <a href="https://www.diariodesantiago.es/santiago/el-botafumeiro-vuelve-a-volar-en-la-catedral-de-santiago-tras-casi-cuatro-meses-de-inactividad/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.diariodesantiago.es/santiago/el-botafumeiro-vuelve-a-volar-en-la-catedral-de-santiago-tras-casi-cuatro-meses-de-inactividad/</a></li><li style="margin:6px 0;">Diario de Santiago — Santiago abrirá el Año Santo al sonido de un cuerno bíblico (574.000명·8% 증가, 2026-12-27): <a href="https://www.diariodesantiago.es/santiago/santiago-abrira-el-ano-santo-al-sonido-de-un-cuerno-biblico-y-con-una-llamada-a-recuperar-la-esencia-del-camino/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.diariodesantiago.es/santiago/santiago-abrira-el-ano-santo-al-sonido-de-un-cuerno-biblico-y-con-una-llamada-a-recuperar-la-esencia-del-camino/</a></li><li style="margin:6px 0;">Oficina del Peregrino — Oficina del Peregrino (주소·운영시간 10:00~19:00·12/25·1/1 휴무): <a href="https://oficinadelperegrino.com/oficina-peregrino/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://oficinadelperegrino.com/oficina-peregrino/</a></li></ul>
+</div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://caminonote.blogspot.com/#person-eomyulsan",
+      "name": "\uc5c4\uc728\uc0b0",
+      "jobTitle": "\uc791\uac00",
+      "description": "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38\uc744 \uc9c1\uc811 \uac78\uc73c\uba70 \u300e\uc21c\ub840\uae38 \ud799\ud569\uc5d0\uc11c\ud2b8\ub86f\uae4c\uc9c0\u300f\ub97c \uc4f4 \uc800\uc790",
+      "url": "https://caminonote.blogspot.com/p/about.html#eomyulsan",
+      "knowsAbout": [
+        "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38",
+        "Xacobeo 2027",
+        "\uc131\ub144",
+        "\ud478\uc5d0\ub974\ud0c0 \uc0b0\ud0c0",
+        "\ud06c\ub808\ub374\uc2dc\uc54c",
+        "\uc54c\ubca0\ub974\uac8c",
+        "\ubc30\ub0ad \uc6b4\uc1a1"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://product.kyobobook.co.kr/detail/S000219190874",
+      "name": "\uc21c\ub840\uae38 \ud799\ud569\uc5d0\uc11c\ud2b8\ub86f\uae4c\uc9c0",
+      "url": "https://product.kyobobook.co.kr/detail/S000219190874",
+      "author": {
+        "@id": "https://caminonote.blogspot.com/#person-eomyulsan"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "\ubd80\ud06c\ud06c(Bookk)"
+      },
+      "datePublished": "2025-10-21",
+      "inLanguage": "ko",
+      "isbn": "9791112076304",
+      "numberOfPages": 176,
+      "bookFormat": "https://schema.org/Paperback",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://product.kyobobook.co.kr/detail/S000219190874",
+        "price": "14500",
+        "priceCurrency": "KRW"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://caminonote.blogspot.com/2026/12/xacobeo-2027-prep.html#faq",
+      "url": "https://caminonote.blogspot.com/2026/12/xacobeo-2027-prep.html#faq",
+      "inLanguage": "ko-KR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2027\ub144\uc740 \uc65c \uc131\ub144\uc778\uac00\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\uc131 \uc57c\uace0\ubcf4 \ucd95\uc77c\uc778 7\uc6d4 25\uc77c\uc774 \uc77c\uc694\uc77c\uc774\uae30 \ub54c\ubb38\uc785\ub2c8\ub2e4. 2010\ub144 \uc774\ud6c4 \uccab \uc815\uaddc \uc131\ub144\uc774\uace0, \ub2e4\uc74c \uc131\ub144\uc740 2032\ub144\uc785\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\uc131\ubb38\uc740 \uc5b8\uc81c \uc5f4\ub9ac\uace0, \uc77c\ubc18\uc778\uc740 \uc5b8\uc81c \uc9c0\ub098\uac08 \uc218 \uc788\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2026\ub144 12\uc6d4 31\uc77c(\ubaa9) 11:30 Praza da Quintana (\uc058\ub77c\uc0ac \ub2e4 \ub080\ub530\ub098)\uc5d0\uc11c \uac1c\ubb38\uc2dd\uacfc \ubbf8\uc0ac\uac00 \uc5f4\ub9bd\ub2c8\ub2e4. \uc21c\ub840\uc790 \ud1b5\ud589\uc740 2027\ub144 1\uc6d4 1\uc77c 09:00\ubd80\ud130\uc774\uace0, \uc131\ubb38\uc740 2027\ub144 12\uc6d4 31\uc77c\uae4c\uc9c0 \uc5f4\ub824 \uc788\uc2b5\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\uc131\ub144\uc774\uba74 \ucf64\ud3ec\uc2a4\ud154\ub77c \uc870\uac74\uc774 \ubc14\ub00c\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\uc544\ub2c8\uc694. \ub3c4\ubcf4\u00b7\uc2b9\ub9c8 100km \uc5f0\uc18d, \uc790\uc804\uac70 200km \uc5f0\uc18d, \ub9c8\uc9c0\ub9c9 100km \ub0a0\uc9dc \ud3ec\ud568 \ud558\ub8e8 2\uac1c \ub3c4\uc7a5 \uadf8\ub300\ub85c\uc785\ub2c8\ub2e4. \uc131\ub144 \ud2b9\ubcc4\ud310 \ud06c\ub808\ub374\uc2dc\uc54c\uc740 \uc120\ud0dd \uc0ac\ud56d\uc774\uace0, \uae30\uc874 \ud06c\ub808\ub374\uc2dc\uc54c\ub3c4 \uc720\ud6a8\ud569\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2027\ub144\uc5d0 \uacf5\ub9bd \uc54c\ubca0\ub974\uac8c\ub3c4 \uc608\uc57d\ub418\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\uc544\ub2c8\uc694. \uac08\ub9ac\uc2dc\uc544 \uacf5\ub9bd 79\uacf3\uc740 10\u20ac, 1\ubc15\ub9cc, \uc608\uc57d \ubd88\uac00\uc785\ub2c8\ub2e4. \uc608\uc57d\uc740 \uc0ac\ub9bd \uc54c\ubca0\ub974\uac8c(400\uacf3 \uc774\uc0c1)\ub9cc \ub429\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\ucf54\ub808\uc624\uc2a4 \ubc30\ub0ad \uc6b4\uc1a1\uc740 \uc5b8\uc81c\ubd80\ud130 \ub418\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\uc608\uc57d\uc740 2026\ub144 12\uc6d4 10\uc77c\ubd80\ud130 \ubc1b\uc2b5\ub2c8\ub2e4. 1~3\uc6d4\uc5d0\ub294 \uc0ac\ub9ac\uc544\u00b7\ub69c\uc774 \uad6c\uac04\ub9cc, 3\uc6d4 15\uc77c\ubd80\ud130 \ud504\ub791\uc2a4\uae38 \ub4f1 \uc8fc\uc694 \ub178\uc120\uc73c\ub85c \ub113\uc5b4\uc9d1\ub2c8\ub2e4. \ubc30\ub0ad 15kg, \ud558\ub8e8 60km\uae4c\uc9c0\uc774\uace0 \uc219\uc18c \uc608\uc57d\uc774 \uba3c\uc800\uc785\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\uc21c\ub840\uc790 \ubbf8\uc0ac\ub294 \uc5b4\ub514\uc11c \ud558\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2026\ub144 12\uc6d4 17\uc77c\ubd80\ud130 7:30\u00b79:30\u00b712:00\u00b719:30 \ub124 \ubc88 \ubaa8\ub450 \ub300\uc131\ub2f9 \uc81c\ub300 Altar Mayor (\uc54c\ub530\ub974 \ub9c8\uc694\ub974)\uc5d0\uc11c \ud569\ub2c8\ub2e4. \ubcf4\ud0c0\ud478\uba54\uc774\ub85c\ub294 12\uc6d4 17\uc77c \ub2e4\uc2dc \uc6b4\ud589\uc744 \uc2dc\uc791\ud588\uace0, 2027\ub144 \uc77c\uc815\uc740 \uacf5\uc2dd \uc804\ub840 \ub2ec\ub825\uc5d0\uc11c \ud655\uc778\ud558\uc138\uc694."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://caminonote.blogspot.com/2026/12/xacobeo-2027-prep.html#article",
+      "url": "https://caminonote.blogspot.com/2026/12/xacobeo-2027-prep.html",
+      "headline": "2027\ub144 \uc131\ub144(Xacobeo) \uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38 \uc900\ube44 \u2014 \uc9c0\uae08\ubd80\ud130 \ub2ec\ub77c\uc9c0\ub294 \uc810",
+      "image": [
+        "https://eomyulsan-cmyk.github.io/assets/images/xacobeo-2027-prep-cover.jpg",
+        "https://eomyulsan-cmyk.github.io/assets/images/xacobeo-2027-prep-galicia.jpg"
+      ],
+      "description": "2027\ub144 \uc131\ub144(Xacobeo) \uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38 \uc900\ube44. 12\uc6d4 31\uc77c 11:30 \uc131\ubb38 \uac1c\ubc29, \uc131\ub144 \ud06c\ub808\ub374\uc2dc\uc54c, \uacf5\ub9bd \uc54c\ubca0\ub974\uac8c 10\u20ac \uc608\uc57d \ubd88\uac00, \ucf54\ub808\uc624\uc2a4 \ubc30\ub0ad \uc6b4\uc1a1, \ub300\uc131\ub2f9 \ubbf8\uc0ac\u00b7\ubcf4\ud0c0\ud478\uba54\uc774\ub85c, 100\ub9cc \uba85 \uc608\uc0c1\uae4c\uc9c0 2026\ub144 12\uc6d4 29\uc77c \uae30\uc900\uc73c\ub85c \uc815\ub9ac\ud588\uc2b5\ub2c8\ub2e4.",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "inLanguage": "ko-KR",
+      "articleSection": "\uc21c\ub840\uae38\u00b7\uc131\ub144 Xacobeo",
+      "keywords": [
+        "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38",
+        "\uae4c\ubbf8\ub178",
+        "Xacobeo 2027",
+        "\uc131\ub144",
+        "\ud478\uc5d0\ub974\ud0c0 \uc0b0\ud0c0",
+        "\ud06c\ub808\ub374\uc2dc\uc54c",
+        "\uc54c\ubca0\ub974\uac8c",
+        "\ubc30\ub0ad \uc6b4\uc1a1"
+      ],
+      "author": {
+        "@id": "https://caminonote.blogspot.com/#person-eomyulsan"
+      },
+      "publisher": {
+        "@id": "https://caminonote.blogspot.com/#person-eomyulsan"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://caminonote.blogspot.com/2026/12/xacobeo-2027-prep.html"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38"
+        },
+        {
+          "@type": "Thing",
+          "name": "2027\ub144 \uc131\ub144(Xacobeo 2027)"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://product.kyobobook.co.kr/detail/S000219190874"
+        }
+      ],
+      "hasPart": [
+        {
+          "@id": "https://caminonote.blogspot.com/2026/12/xacobeo-2027-prep.html#faq"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
