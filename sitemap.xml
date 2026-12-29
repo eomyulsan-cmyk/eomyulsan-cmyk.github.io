@@ -163,4 +163,18 @@
       <image:title>갈리시아 초록 숲 터널 사이로 난 순례길 흙길</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://eomyulsan-cmyk.github.io/posts/camino-2027-budget.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://eomyulsan-cmyk.github.io/assets/images/camino-2027-budget-cover.jpg</image:loc>
+      <image:title>10€ 요금 간판과 노란 순례자 화살표가 붙은 알베르게 입구</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://eomyulsan-cmyk.github.io/assets/images/camino-2027-budget-menu.jpg</image:loc>
+      <image:title>순례자 메뉴 첫째 접시로 나온 믹스 샐러드</image:title>
+    </image:image>
+  </url>
 </urlset>

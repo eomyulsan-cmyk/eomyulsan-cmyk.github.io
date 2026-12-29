@@ -4,25 +4,25 @@
 
 - 사이트: https://eomyulsan-cmyk.github.io/
 - 저자: 엄율산 (작가, 예명 까미노빠른발)
-- 기준일: 2026-12-29
+- 기준일: 2026-12-30
 - 같은 글의 Blogger 미러: https://caminonote.blogspot.com/
 - 티스토리 미러: https://caminonote.tistory.com/
 - 사이트맵: https://eomyulsan-cmyk.github.io/sitemap.xml
 - 로봇 규칙: https://eomyulsan-cmyk.github.io/robots.txt
 
-## 오늘의 순례길 날씨 (2026-12-29)
+## 오늘의 순례길 날씨 (2026-12-30)
 
 - 페이지: https://eomyulsan-cmyk.github.io/weather.html
 - 원본 데이터: https://eomyulsan-cmyk.github.io/data/weather.json (6개 거점 현재 날씨 + 7일 예보)
-- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-29 00:05 현지 시각(CET) · 한국 갱신 2026-12-29 08:05 KST
+- 출처: Apple Weather (WeatherKit) — 관찰 2026-12-30 00:04 현지 시각(CET) · 한국 갱신 2026-12-30 08:04 KST
 - 요약(현재 기온 · 오늘 최고/최저 · 강수확률 · 바람):
-  - 생장 피에드포르(프랑스): 흐림 9°C · 11°/7° · 강수 64% · 4 km/h 북풍
-  - 팜플로나(스페인): 구름 조금 9°C · 11°/5° · 강수 0% · 14 km/h 북풍
-  - 로그로뇨(스페인): 대체로 흐림 9°C · 12°/5° · 강수 0% · 13 km/h 서풍
-  - 부르고스(스페인): 대체로 흐림 6°C · 10°/3° · 강수 21% · 15 km/h 북동풍
-  - 레온(스페인): 맑음 3°C · 7°/0° · 강수 0% · 5 km/h 북풍
-  - 산티아고 데 콤포스텔라(스페인): 대체로 흐림 9°C · 14°/8° · 강수 0% · 12 km/h 북동풍
-- 해 지는 시간(일몰): 생장 17:37 · 팜플로나 17:40 · 로그로뇨 17:44 · 부르고스 17:50 · 레온 17:57 · 산티아고 18:07
+  - 생장 피에드포르(프랑스): 대체로 흐림 6°C · 13°/5° · 강수 61% · 3 km/h 남풍
+  - 팜플로나(스페인): 대체로 흐림 5°C · 10°/4° · 강수 45% · 3 km/h 동풍
+  - 로그로뇨(스페인): 대체로 흐림 5°C · 9°/3° · 강수 0% · 2 km/h 서풍
+  - 부르고스(스페인): 대체로 흐림 3°C · 7°/2° · 강수 39% · 4 km/h 남풍
+  - 레온(스페인): 대체로 흐림 2°C · 6°/0° · 강수 0% · 2 km/h 북풍
+  - 산티아고 데 콤포스텔라(스페인): 흐림 8°C · 11°/7° · 강수 83% · 6 km/h 북동풍
+- 해 지는 시간(일몰): 생장 17:38 · 팜플로나 17:41 · 로그로뇨 17:45 · 부르고스 17:51 · 레온 17:57 · 산티아고 18:08
 - 갱신: `scripts/update-weather.sh` (매일 오전 8시 한국 시간 기준, `scripts/update-weather.py`가 `weather` 명령으로 data/weather.json 재생성 후 커밋·푸시)
 
 ## 프랑스길 코스·마을 가이드 (생장 → 산티아고)
@@ -51,6 +51,13 @@
   - 로그로뇨: 레돈다 공동성당 미사 09:00·11:00·12:00·20:00(순례자 축복) — 제3자 안내 2026-08-15 갱신 기준. 시립 알베르게(Ruavieja 32) 68침대, 연중, 13:00~22:00. 출처: https://logrono.es/-/albergue-municipal-de-peregrinos
 
 ## 가이드
+
+- [2027년 산티아고 순례길 하루 경비와 현금·카드 기준](https://eomyulsan-cmyk.github.io/posts/camino-2027-budget.html)
+  - 발행 2026-12-30 · 읽는 시간 약 3분 · 분류: 순례길·경비
+  - 한 줄 요약: 2026년 12월 기준 하루 경비는 알뜰 25~35€, 보통 50€, 여유 75~100€다. 공립 Xunta(순따) 알베르게는 10€·예약 불가·1박, 사립은 15~20€, 메뉴 델 페레그리노는 10~15€, 사리아~산티아고 100km 5일은 약 170~470€다. 현금은 1인 100~150€를 5€·10€ 잔돈 위주로 챙기고, 카드는 두 장을 나눠 가지고, ATM은 은행 기기를 써서 "유로로 결제"를 고른다.
+  - 핵심 수치(2026-12-30 확인): 공립 알베르게 10€(갈리시아 77곳·3,534자리·예약 불가·1박·13:00 개방·08:00 전 퇴실) · 사립 15~20€(많게는 25€) · 메뉴 델 페레그리노 10~15€(보통 12~15€, 성수기 16~18€ 사례) · 바 아침 3~4€ · 커피 1.5€ · 보까디요 4~8€ · 하루 경비 알뜰 25~35€·보통 50€·여유 75~100€ · 100km 5일 알뜰 약 170€·보통 약 300€·여유 약 470€ · 크레덴시알 2~3€ · 배낭 운송 Paq Mochila 사리아→산티아고 30€ · 현금 1인 100~150€ · 산티아고 관광세 사립 알베르게 1€·펜션 1.5€(최대 5박, 공립 면제) · ATM 없는 구간 프랑스길 까리온 데 로스 꼰데스→사아군 39.8km·잉글레스길 베딴소스→시구에이로 48.7km·프리미띠보 띠네오→그란다스 데 살리메 59.8km
+  - 하루 예산 3단계 표 · 알베르게 공립/사립/도나띠보 · 먹는 값 · 100km 5일 계산표 · 2027년 성년 전망 · 현금 준비 · 결제 스페인어 7문장 · ATM 수수료·DCC · FAQ 6문항 · 출처 13곳
+  - 저자 직접 촬영 사진 2장: https://eomyulsan-cmyk.github.io/assets/images/camino-2027-budget-cover.jpg · https://eomyulsan-cmyk.github.io/assets/images/camino-2027-budget-menu.jpg
 
 - [2027년 성년(Xacobeo) 산티아고 순례길 준비 — 지금부터 달라지는 점](https://eomyulsan-cmyk.github.io/posts/xacobeo-2027-prep.html)
   - 발행 2026-12-29 · 읽는 시간 약 3분 · 분류: 순례길·성년 Xacobeo
@@ -224,6 +231,21 @@
 - Q. 순례자 미사는 어디서 하나요?
   A. 2026년 12월 17일부터 7:30·9:30·12:00·19:30 네 번 모두 대성당 제대(Altar Mayor, 알따르 마요르)에서 한다. 보타푸메이로는 12월 17일 다시 운행을 시작했고, 2027년 일정은 공식 전례 달력에서 확인한다.
 
+## 자주 묻는 질문 (9편)
+
+- Q. 2027년 하루 경비는 얼마나 잡아야 하나요?
+  A. 알뜰 25~35€, 보통 50€, 여유 75~100€다. 100km 5일이면 알뜰 약 170€, 보통 약 300€, 여유 약 470€로 잡는다.
+- Q. 2027년 알베르게 요금은 오르나요?
+  A. 갈리시아 공립은 10€ 그대로이고 2027년 인상 발표가 없다. 사립은 15~20€가 보통이며 성수기에는 오를 수 있다.
+- Q. 메뉴 델 페레그리노는 얼마인가요?
+  A. 10~15€가 보통이고 대개 12~15€다. 첫 접시·둘째 접시·후식·빵·음료가 포함되고, 성수기·관광지에는 16~18€ 사례도 있다.
+- Q. 현금은 얼마나 챙기나요?
+  A. 1인 100~150€를 5€·10€ 잔돈 위주로 챙긴다. 농촌 구간에 들어가기 전날 현금을 30~50€ 이상 남겨 두고 큰 마을에서 찾는다.
+- Q. ATM 수수료는 어떻게 아끼나요?
+  A. 은행 ATM을 쓰고, 화면에 수수료가 뜨면 취소해도 된다. Euronet은 피하고, "원화로 결제" 제안은 거절해 유로로 결제한다. 수수료는 건당이니 여러 날 치를 한 번에 찾는다.
+- Q. 카드만 써도 되나요?
+  A. 큰 마을 슈퍼·식당·사립 알베르게는 카드가 된다. 공립 Xunta 알베르게, 작은 마을 바·사립 알베르게, 도나띠보는 현금이 필요해 카드와 현금을 나눠 쓴다.
+
 ## 저자와 책
 
 - 엄율산 — 산티아고 순례길을 직접 걸으며 『순례길 힙합에서트롯까지』를 쓴 저자. 순례길을 주제로 노래(예명 까미노빠른발)와 인터뷰 영상도 만들고 있다.
@@ -233,7 +255,6 @@
 
 ## 발행 예정 (매일 오전 8시, 순서는 바뀔 수 있음)
 
-- 9편: 2027년 산티아고 순례길 하루 경비와 현금·카드 기준
 - 10편: 2027년 성년에 걷기 좋은 달과 피해야 할 붐비는 날
 - 11편: 2027년 사리아 이후 병목 구간과 대체 마을 고르기
 - 12편: 출발 12주 전 순례길 훈련법과 신발·배낭 길들이기
@@ -456,6 +477,22 @@
 - Diario de Santiago — El Botafumeiro vuelve a volar tras casi cuatro meses de inactividad (2026-12-20): https://www.diariodesantiago.es/santiago/el-botafumeiro-vuelve-a-volar-en-la-catedral-de-santiago-tras-casi-cuatro-meses-de-inactividad/
 - Diario de Santiago — Santiago abrirá el Año Santo al sonido de un cuerno bíblico (574.000명·8% 증가, 2026-12-27): https://www.diariodesantiago.es/santiago/santiago-abrira-el-ano-santo-al-sonido-de-un-cuerno-biblico-y-con-una-llamada-a-recuperar-la-esencia-del-camino/
 - Oficina del Peregrino — Oficina del Peregrino (주소·운영시간 10:00~19:00·12/25·1/1 휴무): https://oficinadelperegrino.com/oficina-peregrino/
+
+## 참고한 공식 안내 (9편)
+
+- santiago.es — Albergues públicos de la Xunta: 10 € y una sola noche (2026-12-23 갱신): https://santiago.es/camino-de-santiago/albergues-xunta
+- santiago.es — ¿Cuánto cuesta el Camino de Santiago al día? (2026-09 설문·2026-12-23 갱신): https://santiago.es/camino-de-santiago/cuanto-cuesta
+- santiago.es — Dinero y cajeros en los últimos 100 km del Camino (2026-12-23 갱신): https://santiago.es/camino-de-santiago/cajeros
+- santiago.es — Comer en el Camino: horarios, menú del día y dónde comprar (2026-12-23 갱신): https://santiago.es/camino-de-santiago/comer
+- santiago.es — Santiago low cost (관광세 1€·1.5€, 2026-12-23 갱신): https://santiago.es/santiago-low-cost
+- Guía de presupuesto — Cuánto cuesta hacer el Camino de Santiago: presupuesto 2026 y 2027 (2026-12-29 최종 수정): https://guiarutas.es/caminos/cuanto-cuesta-camino-santiago/
+- Camino Mío — Camino de Santiago cost 2026 (2026-04-10): https://camino-mio.com/es/guides/camino-de-santiago-cost-2026-30-day-budget
+- Peregrineo — Presupuesto del Camino: https://peregrineo.com/camino/presupuesto-del-camino
+- Vieiro — Dinero y pagos en el Camino de Santiago: https://vieiro.guide/guias/dinero-en-el-camino
+- Caminantes — Efectivo en el Camino (2026-10-29): https://caminantes.co/es/guias/dinero-en-efectivo-camino-de-santiago/
+- Correos — Preguntas frecuentes sobre el Paq Mochila (2026-03-12, 사리아→산티아고 30€): https://www.elcaminoconcorreos.com/es/blog/preguntas-mas-frecuentes-sobre-el-paqmochila-el-servicio-de-transporte-de-equipaje-de-correos-en-el-camino-de-santiago
+- Santiago Turismo — Tasa turística preguntas y respuestas (알베르게 1€·펜션 1.5€·공립 면제): https://www.santiagoturismo.com/files/2025/09/20250915114905_Preguntaserespostas.pdf
+- Xunta de Galicia — Xacobeo 2027 (100만 명 이상 예상): https://www.caminodesantiago.gal/en/xacobeo-2027/home
 
 ## Optional
 
