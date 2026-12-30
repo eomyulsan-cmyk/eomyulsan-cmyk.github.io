@@ -1,9 +1,0 @@
-<!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><title>copy 10</title><meta name="robots" content="noindex,nofollow"></head><body>
-<button id="ca" onclick="cp('.tmp-10-tistory-a.txt')">A 복사</button>
-<button id="cb" onclick="cp('.tmp-10-tistory-b.txt')">B 복사</button>
-<button id="cc" onclick="cp('.tmp-10-blogger.txt')">Blogger 복사</button>
-<pre id="st">ready</pre>
-<script>
-async function cp(f){ const r=await fetch(f+'?t='+Date.now()); const t=await r.text(); const ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); let ok=false; try{ ok=document.execCommand('copy'); }catch(e){} ta.remove(); document.getElementById('st').textContent='copied '+ok+' '+t.length+' '+f; }
-</script></body></html>
