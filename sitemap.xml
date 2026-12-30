@@ -177,4 +177,18 @@
       <image:title>순례자 메뉴 첫째 접시로 나온 믹스 샐러드</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://eomyulsan-cmyk.github.io/posts/camino-2027-when-to-walk.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://eomyulsan-cmyk.github.io/assets/images/camino-2027-when-to-walk-cover.jpg</image:loc>
+      <image:title>유채꽃밭 사이 직선 순례길과 파란 하늘</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://eomyulsan-cmyk.github.io/assets/images/camino-2027-when-to-walk-winter.jpg</image:loc>
+      <image:title>눈 덮인 겨울 오 세브레이로 능선과 울타리</image:title>
+    </image:image>
+  </url>
 </urlset>
