@@ -1,0 +1,185 @@
+
+<h2 id="faq" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">자주 묻는 질문 (FAQ)</h2>
+<h3 style="margin:24px 0 8px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q1. 출발 몇 주 전부터 훈련해야 하나요?</h3>
+<p style="margin:0 0 12px;">8~12주가 보통입니다. 평균 체력이면 12주면 충분하고, 운동을 오래 안 했다면 16주를 잡고 기초 단계를 길게 가져갑니다.</p>
+<h3 style="margin:24px 0 8px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q2. 이틀 연속 걷기가 왜 중요한가요?</h3>
+<p style="margin:0 0 12px;">순례길에서 힘든 순간은 가장 긴 하루가 아니라 어제 피로를 안고 다시 걷는 둘째·셋째 날입니다. 주말에 15~18km를 이틀 붙여 걸으면 이걸 미리 겪어 봅니다.</p>
+<h3 style="margin:24px 0 8px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q3. 신발은 얼마나 길들여야 하나요?</h3>
+<p style="margin:0 0 12px;">최소 100km입니다. 두세 번의 이틀 연속 걷기와 한 번의 배낭 착용을 넣습니다. 트레일 러닝화는 500~800km가 수명입니다.</p>
+<h3 style="margin:24px 0 8px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q4. 신발은 한 사이즈 크게 사야 하나요?</h3>
+<p style="margin:0 0 12px;">반 사이즈에서 한 사이즈 크게가 보통입니다. 오후에 걸을 양말을 신고 시착해 엄지 앞 2cm 여유를 봅니다. 내리막에서 발가락이 앞을 차면 안 됩니다.</p>
+<h3 style="margin:24px 0 8px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q5. 배낭은 얼마나 메고 훈련하나요?</h3>
+<p style="margin:0 0 12px;">실제 무게입니다. 몸무게의 10%(물 포함), 최대 8kg을 넘기지 않습니다. 5주 차부터 절반, 7~9주 차부터 실제 무게로 멥니다.</p>
+<h3 style="margin:24px 0 8px;font-size:18px;line-height:1.45;font-weight:700;color:#111827;">Q6. 일정이 12주보다 짧으면 어떻게 하나요?</h3>
+<p style="margin:0 0 12px;">12주 계획을 압축합니다. 다만 마지막 4주의 배낭 메고 이틀 연속 걷기는 건너뛰지 않습니다. 시간이 정말 없으면 출발 후 첫 주를 12~15km로 짧게 나눕니다.</p>
+<h2 id="author" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">저자 소개</h2>
+<div style="margin:12px 0 20px;padding:18px 20px;border:1px solid #e5e7eb;border-radius:10px;background:#f8fafc;"><p style="margin:0 0 14px;font-size:16px;">엄율산 — 산티아고 순례길을 직접 걸으며 『순례길 힙합에서트롯까지』를 쓴 저자입니다. 순례길을 주제로 노래(예명 까미노빠른발)와 인터뷰 영상도 만들고 있습니다.</p><div style="padding:14px 16px;border:1px solid #e2e8f0;border-radius:8px;background:#ffffff;"><p style="margin:0 0 8px;font-size:17px;line-height:1.5;font-weight:800;color:#111827;">『순례길 힙합에서트롯까지』</p><ul style="margin:8px 0 16px;padding-left:22px;"><li style="margin:6px 0;">부크크(Bookk) POD · 2025년 10월 21일 출간 · 176쪽 · 정가 14,500원</li><li style="margin:6px 0;">ISBN 9791112076304</li><li style="margin:6px 0;">교보문고: <a href="https://product.kyobobook.co.kr/detail/S000219190874" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://product.kyobobook.co.kr/detail/S000219190874</a></li><li style="margin:6px 0;">영풍문고·알라딘·예스24에서도 <code style="padding:1px 5px;border-radius:4px;background:#f3f4f6;font-family:Consolas,Menlo,Monaco,monospace;font-size:.93em;color:#b91c1c;">순례길 힙합에서트롯까지</code>로 검색하면 찾을 수 있습니다.</li></ul><p style="margin:0;"><a href="https://product.kyobobook.co.kr/detail/S000219190874" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:9px 16px;border-radius:8px;background:#b91c1c;color:#ffffff;text-decoration:none;font-weight:700;font-size:15px;">교보문고에서 『순례길 힙합에서트롯까지』 보기 →</a></p></div></div>
+<p style="margin:0 0 14px;"><strong>기준일:</strong> 2027-01-02. 훈련 계획과 장비 기준은 체력·건강에 따라 다릅니다. 통증이 이어지면 의사나 물리치료사와 상담하세요.</p>
+<h2 id="sources" style="margin:38px 0 12px;padding:2px 0 8px 12px;border-left:5px solid #b91c1c;border-bottom:1px solid #e5e7eb;font-size:21px;line-height:1.4;font-weight:800;color:#111827;">참고한 공식 안내</h2>
+<ul style="margin:8px 0 14px;padding-left:22px;"><li style="margin:6px 0;">santiago.es — Training for the Camino de Santiago (2026-12-23 갱신): <a href="https://santiago.es/en/camino-de-santiago/training" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://santiago.es/en/camino-de-santiago/training</a></li><li style="margin:6px 0;">Xunta de Galicia — Training needs (Way of Saint James in Galicia 공식): <a href="https://www.caminodesantiago.gal/en/get-ready/physical-and-mental-preparation/training-needs" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.caminodesantiago.gal/en/get-ready/physical-and-mental-preparation/training-needs</a></li><li style="margin:6px 0;">American Pilgrims on the Camino — What to Expect on the Camino: <a href="https://americanpilgrims.org/what-to-expect-on-camino/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://americanpilgrims.org/what-to-expect-on-camino/</a></li><li style="margin:6px 0;">American Pilgrims on the Camino — Preparing for the Camino Francés (Johnnie Walker, PDF): <a href="https://americanpilgrims.org/wp-content/uploads/2023/05/Preparing-for-the-Camino-Frances-2023-with-American-Pilgrims-Intro.pdf" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://americanpilgrims.org/wp-content/uploads/2023/05/Preparing-for-the-Camino-Frances-2023-with-American-Pilgrims-Intro.pdf</a></li><li style="margin:6px 0;">Confraternity of Saint James — How do I train for my Camino?: <a href="https://www.csj.org.uk/faqs/how-do-i-train-for-my-camino" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.csj.org.uk/faqs/how-do-i-train-for-my-camino</a></li><li style="margin:6px 0;">Die Pilgerwege — The 12-week training plan (2026-11-02): <a href="https://www.die-pilgerwege.com/en/downloads/trainingsplan-12-wochen/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.die-pilgerwege.com/en/downloads/trainingsplan-12-wochen/</a></li><li style="margin:6px 0;">Follow the Camino — How to train for the Camino de Santiago (2026-08-13): <a href="https://followthecamino.com/en/how-to-train-for-the-camino-de-santiago/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://followthecamino.com/en/how-to-train-for-the-camino-de-santiago/</a></li><li style="margin:6px 0;">Camino Adventures — 12 Week Camino de Santiago Training Plan (2026-04-10): <a href="https://www.caminoadventures.com/blog/getting-walking-fit-camino/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.caminoadventures.com/blog/getting-walking-fit-camino/</a></li><li style="margin:6px 0;">Camino Mío — Best Shoes for the Camino: Boots or Runners? (2026-06-08): <a href="https://camino-mio.com/guides/hiking-boots-vs-trail-runners" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://camino-mio.com/guides/hiking-boots-vs-trail-runners</a></li><li style="margin:6px 0;">Senderox — Best Shoes for the Camino de Santiago (2026-05-03): <a href="https://senderox.com/best-footwear-camino-de-santiago/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://senderox.com/best-footwear-camino-de-santiago/</a></li><li style="margin:6px 0;">Camino Comfort — Foot Care &amp; Blisters on the Camino: <a href="https://www.caminocomfort.com/en/pilgrim-needs-camino-de-santiago/blisters-and-other-discomforts/foot-care/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.caminocomfort.com/en/pilgrim-needs-camino-de-santiago/blisters-and-other-discomforts/foot-care/</a></li><li style="margin:6px 0;">REI Expert Advice — Backpacks: Fit &amp; Torso Size Guide: <a href="https://www.rei.com/learn/expert-advice/backpacks-adjusting-fit.html" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.rei.com/learn/expert-advice/backpacks-adjusting-fit.html</a></li><li style="margin:6px 0;">My Camino Guide — How to Size and Fit a Backpack for the Camino (2026-07-27): <a href="https://www.mycaminoguide.com/blogs/how-to-size-and-fit-a-backpack-for-the-camino-de-santiago" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.mycaminoguide.com/blogs/how-to-size-and-fit-a-backpack-for-the-camino-de-santiago</a></li><li style="margin:6px 0;">REI Expert Advice — Trekking Poles: How to Use: <a href="https://www.rei.com/learn/expert-advice/how-to-use-trekking-poles.html" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.rei.com/learn/expert-advice/how-to-use-trekking-poles.html</a></li><li style="margin:6px 0;">UIAA Medical Commission — The Use of Hiking Sticks in the Mountains (2021): <a href="https://www.theuiaa.org/documents/mountainmedicine/English_UIAA_MedCom_RecNo11_Hikingsticks2021_V1-1.pdf" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.theuiaa.org/documents/mountainmedicine/English_UIAA_MedCom_RecNo11_Hikingsticks2021_V1-1.pdf</a></li><li style="margin:6px 0;">Camino de Santiago Forum — How many miles to put on your shoes before the Camino (2022-08-15): <a href="https://www.caminodesantiago.me/community/threads/how-many-miles-to-put-on-your-shoes-before-the-camino.76353/" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;text-decoration:underline;word-break:break-all;">https://www.caminodesantiago.me/community/threads/how-many-miles-to-put-on-your-shoes-before-the-camino.76353/</a></li></ul>
+</div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://caminonote.blogspot.com/#person-eomyulsan",
+      "name": "\uc5c4\uc728\uc0b0",
+      "jobTitle": "\uc791\uac00",
+      "description": "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38\uc744 \uc9c1\uc811 \uac78\uc73c\uba70 \u300e\uc21c\ub840\uae38 \ud799\ud569\uc5d0\uc11c\ud2b8\ub86f\uae4c\uc9c0\u300f\ub97c \uc4f4 \uc800\uc790",
+      "url": "https://caminonote.blogspot.com/p/about.html#eomyulsan",
+      "knowsAbout": [
+        "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38",
+        "\uae4c\ubbf8\ub178",
+        "\uc21c\ub840\uae38 \ud6c8\ub828",
+        "12\uc8fc \ud6c8\ub828",
+        "\uc2e0\ubc1c \uae38\ub4e4\uc774\uae30",
+        "\ud2b8\ub808\uc77c \ub7ec\ub2dd\ud654",
+        "\ubc30\ub0ad \ubb34\uac8c",
+        "\ubc30\ub0ad \ud53c\ud305",
+        "\uc774\ud2c0 \uc5f0\uc18d \uac77\uae30",
+        "2027 \uc131\ub144"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://product.kyobobook.co.kr/detail/S000219190874",
+      "name": "\uc21c\ub840\uae38 \ud799\ud569\uc5d0\uc11c\ud2b8\ub86f\uae4c\uc9c0",
+      "url": "https://product.kyobobook.co.kr/detail/S000219190874",
+      "author": {
+        "@id": "https://caminonote.blogspot.com/#person-eomyulsan"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "\ubd80\ud06c\ud06c(Bookk)"
+      },
+      "datePublished": "2025-10-21",
+      "inLanguage": "ko",
+      "isbn": "9791112076304",
+      "numberOfPages": 176,
+      "bookFormat": "https://schema.org/Paperback",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://product.kyobobook.co.kr/detail/S000219190874",
+        "price": "14500",
+        "priceCurrency": "KRW"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://caminonote.blogspot.com/2027/01/camino-2027-training-12weeks.html#faq",
+      "url": "https://caminonote.blogspot.com/2027/01/camino-2027-training-12weeks.html#faq",
+      "inLanguage": "ko-KR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "\ucd9c\ubc1c \uba87 \uc8fc \uc804\ubd80\ud130 \ud6c8\ub828\ud574\uc57c \ud558\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "8~12\uc8fc\uac00 \ubcf4\ud1b5\uc785\ub2c8\ub2e4. \ud3c9\uade0 \uccb4\ub825\uc774\uba74 12\uc8fc\uba74 \ucda9\ubd84\ud558\uace0, \uc6b4\ub3d9\uc744 \uc624\ub798 \uc548 \ud588\ub2e4\uba74 16\uc8fc\ub97c \uc7a1\uace0 \uae30\ucd08 \ub2e8\uacc4\ub97c \uae38\uac8c \uac00\uc838\uac11\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\uc774\ud2c0 \uc5f0\uc18d \uac77\uae30\uac00 \uc65c \uc911\uc694\ud55c\uac00\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\uc21c\ub840\uae38\uc5d0\uc11c \ud798\ub4e0 \uc21c\uac04\uc740 \uac00\uc7a5 \uae34 \ud558\ub8e8\uac00 \uc544\ub2c8\ub77c \uc5b4\uc81c \ud53c\ub85c\ub97c \uc548\uace0 \ub2e4\uc2dc \uac77\ub294 \ub458\uc9f8\u00b7\uc14b\uc9f8 \ub0a0\uc785\ub2c8\ub2e4. \uc8fc\ub9d0\uc5d0 15~18km\ub97c \uc774\ud2c0 \ubd99\uc5ec \uac78\uc73c\uba74 \uc774\uac78 \ubbf8\ub9ac \uacaa\uc5b4 \ubd05\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\uc2e0\ubc1c\uc740 \uc5bc\ub9c8\ub098 \uae38\ub4e4\uc5ec\uc57c \ud558\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\ucd5c\uc18c 100km\uc785\ub2c8\ub2e4. \ub450\uc138 \ubc88\uc758 \uc774\ud2c0 \uc5f0\uc18d \uac77\uae30\uc640 \ud55c \ubc88\uc758 \ubc30\ub0ad \ucc29\uc6a9\uc744 \ub123\uc2b5\ub2c8\ub2e4. \ud2b8\ub808\uc77c \ub7ec\ub2dd\ud654\ub294 500~800km\uac00 \uc218\uba85\uc785\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\uc2e0\ubc1c\uc740 \ud55c \uc0ac\uc774\uc988 \ud06c\uac8c \uc0ac\uc57c \ud558\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\ubc18 \uc0ac\uc774\uc988\uc5d0\uc11c \ud55c \uc0ac\uc774\uc988 \ud06c\uac8c\uac00 \ubcf4\ud1b5\uc785\ub2c8\ub2e4. \uc624\ud6c4\uc5d0 \uac78\uc744 \uc591\ub9d0\uc744 \uc2e0\uace0 \uc2dc\ucc29\ud574 \uc5c4\uc9c0 \uc55e 2cm \uc5ec\uc720\ub97c \ubd05\ub2c8\ub2e4. \ub0b4\ub9ac\ub9c9\uc5d0\uc11c \ubc1c\uac00\ub77d\uc774 \uc55e\uc744 \ucc28\uba74 \uc548 \ub429\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\ubc30\ub0ad\uc740 \uc5bc\ub9c8\ub098 \uba54\uace0 \ud6c8\ub828\ud558\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\uc2e4\uc81c \ubb34\uac8c\uc785\ub2c8\ub2e4. \ubab8\ubb34\uac8c\uc758 10%(\ubb3c \ud3ec\ud568), \ucd5c\ub300 8kg\uc744 \ub118\uae30\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4. 5\uc8fc \ucc28\ubd80\ud130 \uc808\ubc18, 7~9\uc8fc \ucc28\ubd80\ud130 \uc2e4\uc81c \ubb34\uac8c\ub85c \uba65\ub2c8\ub2e4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\uc77c\uc815\uc774 12\uc8fc\ubcf4\ub2e4 \uc9e7\uc73c\uba74 \uc5b4\ub5bb\uac8c \ud558\ub098\uc694?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "12\uc8fc \uacc4\ud68d\uc744 \uc555\ucd95\ud569\ub2c8\ub2e4. \ub2e4\ub9cc \ub9c8\uc9c0\ub9c9 4\uc8fc\uc758 \ubc30\ub0ad \uba54\uace0 \uc774\ud2c0 \uc5f0\uc18d \uac77\uae30\ub294 \uac74\ub108\ub6f0\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4. \uc2dc\uac04\uc774 \uc815\ub9d0 \uc5c6\uc73c\uba74 \ucd9c\ubc1c \ud6c4 \uccab \uc8fc\ub97c 12~15km\ub85c \uc9e7\uac8c \ub098\ub215\ub2c8\ub2e4."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://caminonote.blogspot.com/2027/01/camino-2027-training-12weeks.html#article",
+      "url": "https://caminonote.blogspot.com/2027/01/camino-2027-training-12weeks.html",
+      "headline": "\ucd9c\ubc1c 12\uc8fc \uc804 \uc21c\ub840\uae38 \ud6c8\ub828\ubc95\uacfc \uc2e0\ubc1c\u00b7\ubc30\ub0ad \uae38\ub4e4\uc774\uae30",
+      "image": [
+        "https://eomyulsan-cmyk.github.io/assets/images/camino-2027-training-12weeks-cover.jpg",
+        "https://eomyulsan-cmyk.github.io/assets/images/camino-2027-training-12weeks-backpack.jpg"
+      ],
+      "description": "\ucd9c\ubc1c 12\uc8fc \uc804 2027\ub144 \uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38 \ud6c8\ub828\ubc95. \uc8fc 3~4\ud68c \uac77\uae30\uc640 \uc8fc\ub9d0 \uc774\ud2c0 \uc5f0\uc18d 15~20km \uac77\uae30, \uc2e0\ubc1c 100km \uae38\ub4e4\uc774\uae30\uc640 \ubc18~\ud55c \uc0ac\uc774\uc988 \ub109\ub109\ud55c \ud53c\ud305, \ubc30\ub0ad \ubab8\ubb34\uac8c 10%(\ubb3c \ud3ec\ud568\u00b7\ucd5c\ub300 8kg) \ud53c\ud305\uacfc \ub0b4\ub9ac\ub9c9\u00b7\uc2a4\ud2f1 \uc0ac\uc6a9\uae4c\uc9c0 2027\ub144 1\uc6d4 2\uc77c \uae30\uc900.",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "inLanguage": "ko-KR",
+      "articleSection": "\uc21c\ub840\uae38\u00b7\uc900\ube44",
+      "keywords": [
+        "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38",
+        "\uae4c\ubbf8\ub178",
+        "\uc21c\ub840\uae38 \ud6c8\ub828",
+        "12\uc8fc \ud6c8\ub828",
+        "\uc2e0\ubc1c \uae38\ub4e4\uc774\uae30",
+        "\ud2b8\ub808\uc77c \ub7ec\ub2dd\ud654",
+        "\ubc30\ub0ad \ubb34\uac8c",
+        "\ubc30\ub0ad \ud53c\ud305",
+        "\uc774\ud2c0 \uc5f0\uc18d \uac77\uae30",
+        "2027 \uc131\ub144"
+      ],
+      "author": {
+        "@id": "https://caminonote.blogspot.com/#person-eomyulsan"
+      },
+      "publisher": {
+        "@id": "https://caminonote.blogspot.com/#person-eomyulsan"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://caminonote.blogspot.com/2027/01/camino-2027-training-12weeks.html"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "\uc0b0\ud2f0\uc544\uace0 \uc21c\ub840\uae38"
+        },
+        {
+          "@type": "Thing",
+          "name": "\uc21c\ub840\uae38 12\uc8fc \ud6c8\ub828\uacfc \uc2e0\ubc1c\u00b7\ubc30\ub0ad \uae38\ub4e4\uc774\uae30"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://product.kyobobook.co.kr/detail/S000219190874"
+        }
+      ],
+      "hasPart": [
+        {
+          "@id": "https://caminonote.blogspot.com/2027/01/camino-2027-training-12weeks.html#faq"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
