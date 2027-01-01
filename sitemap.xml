@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://eomyulsan-cmyk.github.io/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -203,6 +203,20 @@
     <image:image>
       <image:loc>https://eomyulsan-cmyk.github.io/assets/images/camino-2027-bottleneck-stages-steps.jpg</image:loc>
       <image:title>포르토마린으로 오르는 긴 돌계단 옆 순례길 표석과 파란 원형 표지</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://eomyulsan-cmyk.github.io/posts/camino-2027-training-12weeks.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://eomyulsan-cmyk.github.io/assets/images/camino-2027-training-12weeks-cover.jpg</image:loc>
+      <image:title>새벽 가로등이 켜진 공원 산책로와 앞쪽 순례자의 뒷모습</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://eomyulsan-cmyk.github.io/assets/images/camino-2027-training-12weeks-backpack.jpg</image:loc>
+      <image:title>용서의 언덕 석조비 앞에 놓인 빨간 배낭</image:title>
     </image:image>
   </url>
 </urlset>
